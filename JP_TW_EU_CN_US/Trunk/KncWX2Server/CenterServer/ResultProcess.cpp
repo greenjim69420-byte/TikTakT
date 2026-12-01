@@ -2157,6 +2157,16 @@ bool KResultProcess::Result_DUNGEON( IN OUT KRoomUserManagerPtr spRoomUserManage
 		{
 			kDungeonUnitInfo.ResetEXP();
 		}
+		{	// NMFINAL 2026-12-01: Nightmare tier = final multiplier on the whole run's EXP and ED (bonus key 101 = rate, x(1 + rate))
+			const float fRiftNm = spRoomUser->GetBonusRate( static_cast< KRoomUserInfo::BONUS_TYPE >( 101 ) );
+			if( fRiftNm > 0.f )
+			{
+				const __int64 iXExp = (__int64)( (double) kDungeonUnitInfo.SumEXP() * fRiftNm );
+				const __int64 iXEd = (__int64)( (double) kDungeonUnitInfo.m_nED * fRiftNm );
+				kDungeonUnitInfo.m_nEventEXP += (int) ( iXExp < 1000000000 ? iXExp : 1000000000 );
+				kDungeonUnitInfo.m_nED += (int) ( iXEd < 1000000000 ? iXEd : 1000000000 );
+			}
+		}
 		{	// EXPLOG3 2026-11-30: per-run EXP breakdown, after the level-cap reset (tools_local\levelcap\code_explog3.py)
 			FILE* fpR = fopen( "exp_debug.txt", "a" );
 			if( NULL != fpR )

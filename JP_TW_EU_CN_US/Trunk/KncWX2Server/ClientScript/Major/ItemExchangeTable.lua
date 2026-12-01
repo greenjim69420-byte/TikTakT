@@ -779,22 +779,10 @@ g_pItemManager:AddItemExchangeData(40017, 1, 91610, 136048, 1, 100, {
 	m_iSourceQuantity = 20,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40016, 1, 135184, 118178, 5, 100, {
-	m_iSourceQuantity = 1000,
-	m_iServerGroupID = -1
-})
-g_pItemManager:AddItemExchangeData(40016, 1, 135184, 118206, 3, 100, {
-	m_iSourceQuantity = 1000,
-	m_iServerGroupID = -1
-})
-g_pItemManager:AddItemExchangeData(40016, 1, 135184, 118252, 2, 100, {
-	m_iSourceQuantity = 2000,
-	m_iServerGroupID = -1
-})
-g_pItemManager:AddItemExchangeData(40016, 1, 135184, 117534, 1, 100, {
-	m_iSourceQuantity = 5000,
-	m_iServerGroupID = -1
-})
+-- NMSHOP2 removed a row paid with Sage's Magic Stones (-> 5 x 118178)
+-- NMSHOP2 removed a row paid with Sage's Magic Stones (-> 3 x 118206)
+-- NMSHOP2 removed a row paid with Sage's Magic Stones (-> 2 x 118252)
+-- NMSHOP2 removed a row paid with Sage's Magic Stones (-> 1 x 117534)
 g_pItemManager:AddItemExchangeData(40016, 1, 701000, 500040, 10, 100, {
 	m_iSourceQuantity = 2000,
 	m_iServerGroupID = -1
@@ -1114,14 +1102,14 @@ g_pItemManager:AddItemExchangeData(40016, 1, 8997001, 163313, 1, 100, {
 	m_iServerGroupID = -1
 })
 g_pItemManager:AddItemExchangeData(40016, 1, 8997001, 163314, 1, 100, {
-	m_iSourceQuantity = 150,
+	m_iSourceQuantity = 500,
 	m_iServerGroupID = -1
 })
 g_pItemManager:AddItemExchangeData(40016, 1, 8997001, 163315, 1, 100, {
-	m_iSourceQuantity = 300,
+	m_iSourceQuantity = 1500,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40016, 1, 8997001, 135184, 1000, 100, {
+g_pItemManager:AddItemExchangeData(40016, 1, 8997001, 135184, 1, 100, {
 	m_iSourceQuantity = 10,
 	m_iServerGroupID = -1
 })
@@ -1213,3 +1201,4 @@ g_pItemManager:AddItemExchangeData(40016, 1, 8997001, 130053, 10, 100, {
 	m_iSourceQuantity = 5,
 	m_iServerGroupID = -1
 })
+-- NMSHOP2 2026-12-01 (tools_local\nightmare\nm_shop2.py): Sage stone 10 -> 1, Amulet Lv.14 500 / Lv.15 1500 shards, Sage-stone-paid rows removed

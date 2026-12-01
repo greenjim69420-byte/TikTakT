@@ -12279,8 +12279,7 @@ void KGSUser::GetRoomUserInfo( OUT KRoomUserInfo& kRoomUserInfo, IN const int iR
 			static const int s_aiNmExp[11] = { 0, 25, 50, 100, 150, 200, 300, 400, 600, 800, 1000 }, s_aiNmDrop[11] = { 0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200 };
 			if( eRoomType == CXSLRoom::RT_DUNGEON && iTier >= 1 && iTier <= 10 && iBase >= 34090 && iBase <= 35850 )
 			{
-				kRoomUserInfo.AddBonusRate( KRoomUserInfo::BT_SOCKET_OPT_EXP_RATE, s_aiNmExp[iTier] / 100.f );
-				kRoomUserInfo.AddBonusRate( KRoomUserInfo::BT_SOCKET_OPT_ED_RATE, s_aiNmExp[iTier] / 100.f );
+				kRoomUserInfo.AddBonusRate( static_cast< KRoomUserInfo::BONUS_TYPE >( 101 ), s_aiNmExp[iTier] / 100.f );	// NMFINAL: final EXP / ED multiplier (CenterServer ResultProcess)
 				kRoomUserInfo.AddBonusRate( static_cast< KRoomUserInfo::BONUS_TYPE >( 100 ), s_aiNmDrop[iTier] / 100.f );
 			}
 			if( iFlat > 0 || iPct > 0 ) kRoomUserInfo.m_kGameStat.m_iBaseHP += iFlat + static_cast<int>( (__int64) kRoomUserInfo.m_kGameStat.m_iBaseHP * iPct / 1000 );
