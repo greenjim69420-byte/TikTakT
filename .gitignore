@@ -1,0 +1,35 @@
+# Big game files (over GitHub's 100 MB limit): they are attached to the GitHub Release instead.
+# REQUIREMENTS.md says where each one goes.
+*.kom
+JP_TW_EU_CN_US/Trunk/KncWX2Server/ClientScript/Major/Item.lua
+
+# Output the game and servers write while running
+client/data/*.log
+client/data/*.dmp
+client/data/ScreenCapture/
+client/data/ChatLog.txt
+client/data/HardwareInfo.txt
+client/data/*_debug*.txt
+client/data/flash_log.txt
+JP_TW_EU_CN_US/Trunk/KncWX2Server/*/log/*
+JP_TW_EU_CN_US/Trunk/KncWX2Server/*/Statistics/*
+JP_TW_EU_CN_US/Trunk/KncWX2Server/*/dump/*
+!JP_TW_EU_CN_US/Trunk/KncWX2Server/*/*/.gitkeep
+*.dmp
+
+# every log the game or the servers write (they can hold IP addresses)
+*.log
+exp_debug.txt
+gs_console.txt
+existfileinfo.txt
+PingLog_*.txt
+particle_error.txt
+load_times.txt
+perf_log*.txt
+state_debug.txt
+stx_debug.txt
+dungeon_debug.txt
+skill_smoke_log.txt
+dlg_clicks.txt
+dlg_dump.txt
+log.htm

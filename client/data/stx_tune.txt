@@ -1,0 +1,13 @@
+ci_scale 0.9
+ci_dy 0.06
+buff_bg_alpha 0.5
+ds_scale 1.0
+ds_map_dx 16
+ds_map_dy 98
+dev_open_craft 0
+aura_badge_scale 2.0
+aura_glow_scale 0.64
+borderless 1
+ds_secret_wip 1
+
+rb_slots_test 10

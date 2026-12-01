@@ -1,0 +1,1 @@
+; STX windows listed here stay classic (2026-11-16). Add a window name (CharMainGage, SkillSlot, QuickSlot, STX_UI_SkillTree) to switch it back to the classic UI.
