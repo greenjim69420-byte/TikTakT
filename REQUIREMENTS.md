@@ -1,6 +1,6 @@
-# Requirements: playing this Elsword build
+# Requirements: playing this TikTakToe-1972-colorized- build
 
-This folder is a ready-to-run copy of a single-player Elsword. It contains the 64-bit game client, the five game servers, and backups of the four databases. It does **not** contain the source code or the build tools. Nothing needs to be compiled; you only install the prerequisites below, restore the databases, and start it.
+This folder is a ready-to-run copy of a single-player TikTakToe-1972-colorized-. It contains the 64-bit game client, the five game servers, and backups of the four databases. It does **not** contain the source code or the build tools. Nothing needs to be compiled; you only install the prerequisites below, restore the databases, and start it.
 
 ## 0. Getting the files
 
@@ -15,11 +15,11 @@ The repository holds everything except the big game files (220 `.kom` files and 
    (`gh auth login`: answer GitHub.com → HTTPS → Yes → Login with a web browser, then paste the code it shows.)
 2. Download the repository into a folder of your choice (close and reopen PowerShell first, so the new tools are found):
    ```powershell
-   gh repo clone jleeios16/TikTakToe-1972-colorized- D:\Games\Elsword
+   gh repo clone jleeios16/TikTakToe-1972-colorized- D:\Games\TikTakToe-1972-colorized-
    ```
 3. Download the big files (about 12 GB; it skips files you already have, so it can be re-run after an interruption):
    ```powershell
-   cd D:\Games\Elsword
+   cd D:\Games\TikTakToe-1972-colorized-
    powershell -ExecutionPolicy Bypass -File download_game_files.ps1
    ```
 
@@ -48,7 +48,7 @@ The servers reach SQL Server through the **"SQL Server" ODBC driver**, which com
 
 ## 3. Folder location
 
-Put this folder anywhere and name it anything, for example `D:\Games\Elsword`. Everything inside finds its files relative to the folder itself.
+Put this folder anywhere and name it anything, for example `D:\Games\TikTakToe-1972-colorized-`. Everything inside finds its files relative to the folder itself.
 
 Keep the folders **inside** it as they are: the servers reach the client's data through the fixed layout `JP_TW_EU_CN_US\Trunk\KncWX2Server\<Server>` → `client\data`. A path with spaces or non-English letters has not been tested; a plain path like the example above is safest.
 
@@ -60,7 +60,7 @@ Keep the folders **inside** it as they are: the servers reach the client's data 
 4. Restore the four databases from the `database` folder. In an administrator PowerShell, set `$d` to the `database` folder of wherever you put the game. The `MOVE` lines put the files in SQL Server 2025's default data folder; check yours under `C:\Program Files\Microsoft SQL Server\`.
 
 ```powershell
-$d = 'D:\Games\Elsword\database'   # your game folder + \database
+$d = 'D:\Games\TikTakToe-1972-colorized-\database'   # your game folder + \database
 $data = 'C:\Program Files\Microsoft SQL Server\MSSQL17.SQLEXPRESS\MSSQL\DATA'
 foreach ($db in 'Account', 'ES_BILLING', 'Game01') {
   sqlcmd -S .\SQLEXPRESS -E -Q "RESTORE DATABASE [$db] FROM DISK = N'$d\$db.bak' WITH REPLACE, MOVE 'Main' TO N'$data\$db.mdf', MOVE 'Main_log' TO N'$data\${db}_log.ldf'"
