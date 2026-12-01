@@ -42,7 +42,7 @@ The repository holds everything except the big game files (220 `.kom` files and 
 | Software | Why | Notes |
 |---|---|---|
 | **Microsoft SQL Server 2025 Express** (or newer) | Holds accounts, characters, inventories and the Item Mall | Free edition. The backups in `database\` were made with SQL Server 2025, so **older versions (2022, 2019 …) cannot restore them.** Instance name must be **`SQLEXPRESS`** (the installer's default for Express). |
-| **Microsoft Visual C++ Redistributable 2015–2022, x64** (latest) | The client and servers need `msvcp140`, `vcruntime140`, `vcruntime140_1` and `mfc140u` | Download "Latest supported Visual C++ Redistributable" (x64) from Microsoft. |
+| **Microsoft Visual C++ Redistributable 2015–2022, BOTH x64 and x86** (latest) | The 64-bit game client needs the x64 one; the five servers are **32-bit** and need the **x86** one (without it they close right after starting) | `winget install --id Microsoft.VCRedist.2015+.x64` and `winget install --id Microsoft.VCRedist.2015+.x86` |
 | **DirectX End-User Runtime (June 2010)** | The client needs the 64-bit `d3dx9_43.dll`, which Windows does not include | Download "DirectX End-User Runtime Web Installer" from Microsoft. |
 | Windows PowerShell 5.1 | The start / stop scripts | Already part of Windows. |
 
@@ -57,7 +57,7 @@ Keep the folders **inside** it as they are: the servers reach the client's data 
 ## 4. SQL Server setup (once)
 
 1. Install SQL Server 2025 Express and keep the instance name `SQLEXPRESS`.
-2. Turn on **mixed-mode login** ("SQL Server and Windows Authentication mode"), enable the **`sa`** login and give it a password of your choice.
+2. Turn on **mixed-mode login** ("SQL Server and Windows Authentication mode"), enable the **`sa`** login (Security → Logins → sa → Properties → Status → Login: **Enabled**) and give it a password of your choice, letters and digits only (`;` `{` `}` `=` break the connection files). Then **restart the SQL Server service** (right-click the server in SQL Server Management Studio → Restart): the login mode only changes after a restart.
 3. Tell the servers that password: run `set_db_password.ps1` in this folder (right-click → "Run with PowerShell", or `powershell -ExecutionPolicy Bypass -File set_db_password.ps1`) and type the `sa` password. It writes it into the servers' database connection files (`*.dsn`), which ship with the placeholder `CHANGE_ME`.
 4. Restore the four databases from the `database` folder. In an administrator PowerShell, set `$d` to the `database` folder of wherever you put the game. The `MOVE` lines put the files in SQL Server 2025's default data folder; check yours under `C:\Program Files\Microsoft SQL Server\`.
 
@@ -102,8 +102,8 @@ The databases start empty except for one account, **`player`**, with no characte
 | Symptom | Likely cause |
 |---|---|
 | The game says it cannot connect / login fails | Servers not running (run `start_game.bat` again), or SQL Server not running |
-| Servers close right after starting | `set_db_password.ps1` was not run or got a different password than `sa` has, mixed-mode login is off, or a database was not restored |
+| Servers close right after starting (with both Visual C++ Redistributables installed) | `set_db_password.ps1` was not run or got a different password than `sa` has, mixed-mode login is off, or a database was not restored |
 | "d3dx9_43.dll was not found" | DirectX End-User Runtime (June 2010) is missing |
-| "MSVCP140.dll / MFC140U.dll was not found" | Visual C++ Redistributable x64 is missing |
+| "MSVCP140.dll / MFC140U.dll was not found", or the servers close right after starting | Visual C++ Redistributable missing: the client needs the x64 one, the servers the **x86** one - install both |
 | RESTORE fails with "version" error | SQL Server older than 2025 |
 | The game hangs on start | A `data*.kom` file is missing or damaged; every file of `client\data` is needed |
