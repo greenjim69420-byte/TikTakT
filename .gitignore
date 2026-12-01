@@ -33,3 +33,7 @@ skill_smoke_log.txt
 dlg_clicks.txt
 dlg_dump.txt
 log.htm
+
+# download_game_files.ps1 working files
+_downloaded.txt
+_download/
