@@ -14,7 +14,7 @@ $root = $PSScriptRoot
 $place = @{ 'server_data036.kom' = 'JP_TW_EU_CN_US\Trunk\KncWX2Server\ServerResource\data036.kom'
             'Item.lua.zip'       = 'JP_TW_EU_CN_US\Trunk\KncWX2Server\ClientScript\Major\Item.lua' }
 $list = Get-Content (Join-Path $root 'game_files.txt') | Where-Object { $_ -and -not $_.StartsWith('#') } | ForEach-Object {
-    $a = $_ -split '\t'; [pscustomobject]@{ Name = $a[0]; Size = [int64]$a[1]; Sha = $a[2]; Placed = [int64]$a[3] } }
+    $a = $_ -split '\t'; [pscustomobject]@{ Name = $a[0]; Size = [int64]$a[1]; Sha = $a[2]; Placed = [int64]$a[3]; PlacedSha = $(if ($a.Count -gt 4) { $a[4] } else { '' }) } }
 $stateFile = Join-Path $root '_downloaded.txt'; $state = @{}
 if (Test-Path $stateFile) { Get-Content $stateFile | ForEach-Object { $a = $_ -split '\t'; if ($a.Count -eq 2) { $state[$a[0]] = $a[1] } } }
 function Save-State { $state.GetEnumerator() | Sort-Object Name | ForEach-Object { "$($_.Name)`t$($_.Value)" } | Set-Content $stateFile -Encoding ASCII }
@@ -23,6 +23,9 @@ foreach ($f in $list) {
     $i++
     $dest = if ($place.ContainsKey($f.Name)) { Join-Path $root $place[$f.Name] } else { Join-Path $root "client\data\$($f.Name)" }
     if ((Test-Path $dest) -and (Get-Item $dest).Length -eq $f.Placed -and $state[$f.Name] -eq $f.Sha) { continue }
+    # placed by hand (e.g. extracted from the game files archive): accept it when its fingerprint matches, without downloading
+    if ($f.PlacedSha -and -not $state.ContainsKey($f.Name) -and (Test-Path $dest) -and (Get-Item $dest).Length -eq $f.Placed -and
+        (Get-FileHash $dest -Algorithm SHA256).Hash.ToLower() -eq $f.PlacedSha) { $state[$f.Name] = $f.Sha; Save-State; continue }
     $n++; "[{0}/{1}] {2} ({3:N0} MB)" -f $i, $list.Count, $f.Name, ($f.Size / 1MB)
     $tmp = Join-Path $root '_download'; New-Item -ItemType Directory -Force $tmp | Out-Null
     $ErrorActionPreference = 'Continue'	# gh prints progress on stderr; the exit code says whether it worked
