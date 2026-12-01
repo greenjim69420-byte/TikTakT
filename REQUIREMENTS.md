@@ -25,7 +25,7 @@ The repository holds everything except the big game files (220 `.kom` files and 
 
    **Faster alternative for step 3:** if you were given a link to the archive `TikTakToe-1972-colorized-_game_files.7z` (11.5 GB), download it, then right-click it → 7-Zip → **Extract files...** and pick the game folder (`D:\Games\TikTakToe-1972-colorized-`). Allow it to overwrite. It holds the same 221 files in their places. Then run `download_game_files.ps1` once anyway: it checks the fingerprint of each extracted file and only downloads what is missing or newer. (7-Zip: `winget install --id 7zip.7zip`.)
 
-**Updates:** run `git pull` in the folder, then `download_game_files.ps1` again. Pulling does not touch your characters (they live in SQL Server), but it can replace settings files in `client\data`.
+**Updates:** run `git pull` in the folder, then `download_game_files.ps1` again, then `run_db_updates.ps1` (database fixes; safe to run every time). Pulling does not touch your characters (they live in SQL Server), but it can replace settings files in `client\data`.
 
 ## 1. Computer
 
@@ -70,6 +70,12 @@ foreach ($db in 'Account', 'ES_BILLING', 'Game01') {
 sqlcmd -S .\SQLEXPRESS -E -Q "RESTORE DATABASE [Statistics] FROM DISK = N'$d\Statistics.bak' WITH REPLACE, MOVE 'Statistics' TO N'$data\Statistics.mdf', MOVE 'Statistics_log' TO N'$data\Statistics_log.ldf'"
 ```
 
+5. Apply the database fixes made after these backups (safe to run again any time):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File run_db_updates.ps1
+```
+
 The SQL Server service must be running whenever you play. It starts with Windows by default.
 
 ## 5. Your account
@@ -106,4 +112,5 @@ The databases start empty except for one account, **`player`**, with no characte
 | "d3dx9_43.dll was not found" | DirectX End-User Runtime (June 2010) is missing |
 | "MSVCP140.dll / MFC140U.dll was not found", or the servers close right after starting | Visual C++ Redistributable missing: the client needs the x64 one, the servers the **x86** one - install both |
 | RESTORE fails with "version" error | SQL Server older than 2025 |
+| Creating a character fails ("no character data" / no response), mostly Laby, Lithia, Noah, Rose, Ain, Lu/Ciel | `run_db_updates.ps1` was not run (the newer characters had no starting items). Run it, then delete the half-made character at character select and create it again |
 | The game hangs on start | A `data*.kom` file is missing or damaged; every file of `client\data` is needed |
