@@ -147707,3 +147707,31 @@ g_pCX2SocketItem:AddSocketData_LUA({
 	TYPE = SOCKET_DATA_TYPE.SDT_DEFENCE_NORMAL,
 	STAT = {}
 })
+-- NSATK 2026-12-01 Nightmare Stone Flat Attack (tools_local\nightmare\nm_stones_atk.py)
+g_pCX2SocketItem:AddSocketData_LUA({
+	ID = 507910,
+	DUNGEON_ONLY = True,
+	TYPE = SOCKET_DATA_TYPE.SDT_DEFENCE_NORMAL,
+	STAT = {
+		m_fAtkPhysic = 500,
+		m_fAtkMagic = 500,
+	},
+})
+g_pCX2SocketItem:AddSocketData_LUA({
+	ID = 507930,
+	DUNGEON_ONLY = True,
+	TYPE = SOCKET_DATA_TYPE.SDT_DEFENCE_NORMAL,
+	STAT = {
+		m_fAtkPhysic = 1000,
+		m_fAtkMagic = 1000,
+	},
+})
+g_pCX2SocketItem:AddSocketData_LUA({
+	ID = 507950,
+	DUNGEON_ONLY = True,
+	TYPE = SOCKET_DATA_TYPE.SDT_DEFENCE_NORMAL,
+	STAT = {
+		m_fAtkPhysic = 2000,
+		m_fAtkMagic = 2000,
+	},
+})

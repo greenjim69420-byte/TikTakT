@@ -2426,6 +2426,18 @@ void KInventory::GetEquippedStat( IN const bool bIsDungeon, IN const KStat& kBas
 			SiCXSLSocketItem()->GetSocketOptionStat( kInfo.m_kItemInfo.m_vecItemSocket, bIsDungeon, kBaseStat, fTotalIncHPRate, kSocketOptionStat );
 #endif SERV_USE_PERCENT_IN_OPTION_DATA
 			//}} 
+			{	// NSATK 2026-12-01: Nightmare Stone Flat Attack (options 507910 / 507930 / 507950) x3 on +12 / +13, x5 on +14 / +15 (SOCKETX)
+				const int iNsMul = ( kInfo.m_kItemInfo.m_cEnchantLevel >= 14 ) ? 5 : ( ( kInfo.m_kItemInfo.m_cEnchantLevel >= 12 ) ? 3 : 1 );
+				for( size_t iNs = 0; bIsDungeon && iNsMul > 1 && iNs < kInfo.m_kItemInfo.m_vecItemSocket.size(); ++iNs )
+				{
+					const int iNsId = kInfo.m_kItemInfo.m_vecItemSocket[iNs];
+					if( iNsId != 507910 && iNsId != 507930 && iNsId != 507950 ) continue;
+					const CXSLSocketItem::SocketData* pNs = SiCXSLSocketItem()->GetSocketData( iNsId );
+					if( NULL == pNs ) continue;
+					kSocketOptionStat.m_iAtkPhysic += (int)( pNs->m_Stat.m_fAtkPhysic * ( iNsMul - 1 ) );
+					kSocketOptionStat.m_iAtkMagic += (int)( pNs->m_Stat.m_fAtkMagic * ( iNsMul - 1 ) );
+				}
+			}
 		
 			// ???? ???ϱ?
 			kAddStat.AddStat( kSocketOptionStat );

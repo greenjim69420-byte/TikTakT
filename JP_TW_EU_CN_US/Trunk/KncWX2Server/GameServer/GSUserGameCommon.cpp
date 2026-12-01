@@ -11761,6 +11761,22 @@ int KGSUser::PhoClaim( IN const int iMission, IN const bool bClientDone )
 	return 0;
 }
 
+static int RiftNmShardMul( int iID )	// NMSHARD2 2026-12-01: shard multiplier x10 by dungeon base id (tools_local\nightmare\code_nmshard2.py)
+{
+	switch( iID - iID % 10 )
+	{
+	case 34370: case 34390: case 34410: case 34430: case 34450: case 34470: case 34490: case 34690: return 5;
+	case 34090: case 34100: case 34110: case 34120: case 34160: return 6;
+	case 34320: case 34330: case 34340: case 34350: case 34360: return 8;
+	case 34760: case 34770: case 34780: case 34790: case 34800: case 35080: case 35090: case 35100: case 35340: case 35350: case 35360: case 35690: case 35700: return 13;
+	case 35110: case 35710: case 35800: case 35810: case 35820: case 35830: case 35840: case 35850: return 16;
+	case 34130: case 34140: case 34150: return 15;
+	case 34550: case 34560: return 20;
+	case 34810: case 34820: case 34830: case 34840: return 25;
+	case 35410: case 35420: case 35480: case 35520: case 35530: case 35540: case 35550: case 35560: case 35570: case 35580: case 35590: return 30;
+	}
+	return 10;
+}
 // the DB made the items: reforge stages
 void KGSUser::PhoItems( IN const std::map< UidType, KItemInfo >& mapItem )
 {
@@ -12028,7 +12044,8 @@ IMPL_ON_FUNC( EGS_ITEM_EXT_REQ )
 	{
 		static const int s_aiNmShard[11] = { 0, 1, 2, 3, 5, 8, 12, 18, 26, 36, 50 };
 		const int iTier = kPacket_.m_vecParam.empty() ? 0 : kPacket_.m_vecParam[0];
-		const int iGive = 8997001, iNum = ( iTier >= 1 && iTier <= 10 ) ? s_aiNmShard[iTier] : 0;
+		const int iNmDungeon = kPacket_.m_vecParam.size() > 1 ? kPacket_.m_vecParam[1] : 0;
+		const int iGive = 8997001, iNum = ( iTier >= 1 && iTier <= 10 ) ? max( 1, ( s_aiNmShard[iTier] * RiftNmShardMul( iNmDungeon ) + 5 ) / 10 ) : 0;	// NMSHARD2
 		const CXSLItem::ItemTemplet* pG = SiCXSLItemManager()->GetItemTemplet( iGive );
 		std::map< int, int > mapSpace; mapSpace[ iGive ] = iNum;
 		kAck.m_iResult = 0;
