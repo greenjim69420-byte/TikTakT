@@ -25,7 +25,7 @@ The repository holds everything except the big game files (220 `.kom` files and 
 
    **Faster alternative for step 3:** if you were given a link to the archive `TikTakToe-1972-colorized-_game_files.7z` (11.5 GB), download it, then right-click it → 7-Zip → **Extract files...** and pick the game folder (`D:\Games\TikTakToe-1972-colorized-`). Allow it to overwrite. It holds the same 221 files in their places. Then run `download_game_files.ps1` once anyway: it checks the fingerprint of each extracted file and only downloads what is missing or newer. (7-Zip: `winget install --id 7zip.7zip`.)
 
-**Updates:** run `git pull` in the folder, then `download_game_files.ps1` again, then `run_db_updates.ps1` (database fixes; safe to run every time). Pulling does not touch your characters (they live in SQL Server), but it can replace settings files in `client\data`.
+**Updates:** close the game and double-click **`update.bat`** (it stops the servers, runs `git pull`, `download_game_files.ps1` and `run_db_updates.ps1`). By hand: `git pull` in the folder, then `download_game_files.ps1` again, then `run_db_updates.ps1` (database fixes; safe to run every time). Pulling does not touch your characters (they live in SQL Server), but it can replace settings files in `client\data`.
 
 ## 1. Computer
 
