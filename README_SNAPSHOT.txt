@@ -1,4 +1,4 @@
-﻿Elsword snapshot 2026-12-01 19:39
+﻿Elsword snapshot 2026-12-02 09:44
 Run-only copy: the client, the five servers and the four databases (no source, no tools, no backups).
 To use it:
  1. Put this folder anywhere (any name); keep the folders inside it as they are. See REQUIREMENTS.md.

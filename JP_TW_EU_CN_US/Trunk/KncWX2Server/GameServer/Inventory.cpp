@@ -2332,7 +2332,14 @@ void KInventory::GetEquippedStat( IN const bool bIsDungeon, IN const KStat& kBas
 #ifdef SERV_NEW_ITEM_SYSTEM_2013_05
 		//////////////////////////////////////////////////////////////////////////
 		// 5. ?????? ?âº? ????		
-		if( pItemTemplet->IsCommonItem() == true )
+		extern bool RiftStarterStat( const CXSLItem::ItemTemplet*, char, unsigned char, int, KStat& );	// STARTSCALE 2026-12-01: starter gear scales with level
+		KStat kRiftStarter;
+		if( RiftStarterStat( pItemTemplet, m_pUser->GetUnitType(), m_pUser->GetUnitClass(), (int) m_pUser->GetLevel(), kRiftStarter ) )
+		{
+			kItemBaseStat.Init();
+			kItemBaseStat.AddStat( kRiftStarter );
+		}
+		else if( pItemTemplet->IsCommonItem() == true )
 		{
 			// ?? ???? ???????? ?????Ø¼? 
 			KStatRelationLevel kAddStatRelLevel;

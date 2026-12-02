@@ -21,6 +21,19 @@ public static class L3 {
 }
 "@
 Add-Type -TypeDefinition $src
+# CFGPATH 2026-12-01: the server configs name their script folders by absolute path (SimLayer:AddPath). Point them at THIS game folder,
+# so a copy in another place (e.g. a tester's D:\...) loads its scripts. Only lines that differ are rewritten; encoding / BOM kept.
+foreach ($c in @('CenterServer\config_cn_US_SERVICE.lua','LoginServer\config_lg_US_SERVICE.lua','ChannelServer\config_ch_US_SERVICE.lua','GlobalServer\config_gb_US_SERVICE.lua','GameServer\config_gs_US_SERVICE.lua')) {
+    $f = Join-Path $Root $c; if (-not (Test-Path $f)) { continue }
+    $raw = [IO.File]::ReadAllBytes($f); $bom = $raw.Length -ge 3 -and $raw[0] -eq 0xEF -and $raw[1] -eq 0xBB -and $raw[2] -eq 0xBF
+    $txt = [Text.Encoding]::UTF8.GetString($raw, $(if ($bom) { 3 } else { 0 }), $raw.Length - $(if ($bom) { 3 } else { 0 }))
+    $esc = $Root.TrimEnd('\').Replace('\', '\\')
+    $new = [regex]::Replace($txt, '(?m)^(SimLayer:AddPath\(\s*")[^"]*\\(ServerResource|ClientScript)("\s*\))', { param($m) $m.Groups[1].Value + $esc + '\\' + $m.Groups[2].Value + $m.Groups[3].Value })
+    if ($new -ne $txt) {
+        $out = [Text.Encoding]::UTF8.GetBytes($new); if ($bom) { $out = [byte[]](0xEF,0xBB,0xBF) + $out }
+        [IO.File]::WriteAllBytes($f, $out); "script paths set to this folder: $c"
+    }
+}
 $t0 = Get-Date
 # each server is started once the previous one listens on its TCP port (+2 s settle), instead of the
 # fixed 35/5/5/5 s waits of !Start.bat; the old wait is kept as the upper limit (backup: *.backup_20261116_fixedwaits)

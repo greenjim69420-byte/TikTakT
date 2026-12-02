@@ -542,7 +542,7 @@ function CalculateFinalMoveSpeedPercent(slot0, slot1)
 end
 
 function CalculateFinalJumpSpeedPercent(slot0, slot1)
-	return NewDecrease(CalculateIntermediateJumpSpeedValue(slot0, slot1), 30, 60, 100, 150, 1, 0.8, 0.6, 0.44) -- CAPS3 2026-11-28 (user): max 100%
+	return NewDecrease(CalculateIntermediateJumpSpeedValue(slot0, slot1), 20, 35, 55, 70, 1, 0.8, 0.6, 0.4) -- JUMP50 2026-12-01 (user): max 50% again (was CAPS3 100%)
 end
 
 function CalculateFinalElswordSpecializationAPercent(slot0, slot1)

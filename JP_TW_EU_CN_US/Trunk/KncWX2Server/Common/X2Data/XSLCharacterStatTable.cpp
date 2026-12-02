@@ -2,6 +2,7 @@
 #include "neterror.h"
 #include "XSLItemManager.h"
 #include <math.h>
+#include <algorithm>	// STARTSCALE
 // TRANSWEAPON 2026-11-22: transcended characters (2nd/3rd job, Lv70+) get the weapon part modifier of the newer
 // TRANSCENDENTAL_EQIP_POSITION_RELATIVE_STAT_TABLE (weapon defence 0.08) on Lv70+ weapons. Use level >= 70 stands in
 // for the character level (a weapon cannot be worn above the character level).
@@ -422,4 +423,34 @@ int	CXSLCharacterStatTable::CalcHPStat( IN const float fSecondJobStat, IN const 
 #endif SERV_NEW_ITEM_SYSTEM_2013_05
 //}}
 
-
+// STARTSCALE 2026-12-01 (user): starter (Beginner's Cobo) gear scales with character level: item.lua value at Lv1 -> half of a Void-tier
+// item (use level 95, relation level +25, transcendental part modifier for 2nd / 3rd jobs) at Lv99. Same rule as the client
+// (X2ItemStatCalculator.cpp). tools_local\items_import\code_startscale.py
+static const int s_aiRiftStarter[] = { 111094, 111095, 111096, 111097, 111098, 111099, 111100, 111101, 111102, 111103, 111104, 111105, 111106, 111107, 111108, 111109, 111110, 111111, 111112, 111113, 111114, 111115, 111116, 111117, 111118, 112700, 112701, 112702, 112703, 112704, 112985, 112986, 112987, 112988, 112989, 112991, 112992, 112993, 112994, 112995, 113300, 113301, 113302, 113303, 113304, 113306, 113307, 113308, 113309, 113310, 113312, 113313, 113314, 113315, 113316, 118138, 118139, 118140, 118141, 118142, 118193, 118194, 118195, 118196, 118197, 118324, 118325, 118326, 118327, 118328, 131641, 131642, 131643, 131644, 131645 };
+bool RiftStarterStat( const CXSLItem::ItemTemplet* pT, char cUnitType, unsigned char cUnitClass, int iLevel, KStat& kOut )
+{
+	if( NULL == pT || false == std::binary_search( s_aiRiftStarter, s_aiRiftStarter + sizeof( s_aiRiftStarter ) / sizeof( int ), pT->m_ItemID ) ) return false;
+	const CXSLCharacterStatTable* pTab = SiCXSLCharacterStatTable();
+	const CXSLCharacterStatTable::KCharStatData* pA = pTab->GetAData( cUnitType, cUnitClass );
+	const CXSLCharacterStatTable::KCharStatData* pB = pTab->GetUnitTypeStatData( cUnitType );
+	const CXSLCharacterStatTable::KCharStatData* pC = pTab->GetEqipStatData( pT->m_EqipPosition );
+	if( NULL == pA || NULL == pB || NULL == pC ) return false;
+	if( CXSLUnit::IsSecondChangeJob( static_cast<CXSLUnit::UNIT_CLASS>( cUnitClass ) ) )
+	{
+		std::map< int, CXSLCharacterStatTable::KCharStatData >::const_iterator mitT = s_mapTransEqipStat.find( pT->m_EqipPosition );
+		if( mitT != s_mapTransEqipStat.end() ) pC = &mitT->second;
+	}
+	const float t = ( ( iLevel < 1 ? 1 : ( iLevel > 99 ? 99 : iLevel ) ) - 1 ) / 98.f;
+	const float vHP = (float) pTab->CalcHPStat( pA->m_fBaseHP, pB->m_fBaseHP, pC->m_fBaseHP, 95.f, 25.f );
+	const float vAP = (float) pTab->CalcAtkDefStat( pA->m_fAtkPhysic, pB->m_fAtkPhysic, pC->m_fAtkPhysic, 95.f, 25.f );
+	const float vAM = (float) pTab->CalcAtkDefStat( pA->m_fAtkMagic, pB->m_fAtkMagic, pC->m_fAtkMagic, 95.f, 25.f );
+	const float vDP = (float) pTab->CalcAtkDefStat( pA->m_fDefPhysic, pB->m_fDefPhysic, pC->m_fDefPhysic, 95.f, 25.f );
+	const float vDM = (float) pTab->CalcAtkDefStat( pA->m_fDefMagic, pB->m_fDefMagic, pC->m_fDefMagic, 95.f, 25.f );
+	kOut.Init();
+	kOut.m_iBaseHP		= (int) floor( pT->m_Stat.m_fBaseHP	+ ( 0.5f * vHP - pT->m_Stat.m_fBaseHP )	* t + 0.5f );
+	kOut.m_iAtkPhysic	= (int) floor( pT->m_Stat.m_fAtkPhysic	+ ( 0.5f * vAP - pT->m_Stat.m_fAtkPhysic )	* t + 0.5f );
+	kOut.m_iAtkMagic	= (int) floor( pT->m_Stat.m_fAtkMagic	+ ( 0.5f * vAM - pT->m_Stat.m_fAtkMagic )	* t + 0.5f );
+	kOut.m_iDefPhysic	= (int) floor( pT->m_Stat.m_fDefPhysic	+ ( 0.5f * vDP - pT->m_Stat.m_fDefPhysic )	* t + 0.5f );
+	kOut.m_iDefMagic	= (int) floor( pT->m_Stat.m_fDefMagic	+ ( 0.5f * vDM - pT->m_Stat.m_fDefMagic )	* t + 0.5f );
+	return true;
+}
