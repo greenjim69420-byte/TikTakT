@@ -147735,3 +147735,28 @@ g_pCX2SocketItem:AddSocketData_LUA({
 		m_fAtkMagic = 2000,
 	},
 })
+-- SKIPFIX 2026-12-02 newer options for the SKIPFIX items (tools_local\items_import\skipfix_opts.py)
+g_pCX2SocketItem:AddSocketData_LUA({	ID = 43210,
+	m_fAtkPhysicPiercingRate = 0.05,
+	TYPE = SOCKET_DATA_TYPE.SDT_WEAPON_NORMAL,
+	STAT = {},
+	DUNGEON_ONLY = True
+})
+g_pCX2SocketItem:AddSocketData_LUA({	ID = 43310,
+	m_fAtkMagicPiercingRate = 0.05,
+	TYPE = SOCKET_DATA_TYPE.SDT_WEAPON_NORMAL,
+	STAT = {},
+	DUNGEON_ONLY = True
+})
+g_pCX2SocketItem:AddSocketData_LUA({	ID = 47705,
+	m_fAllSkillDamageIncreaseRate = 0.05,
+	m_fPVPRate = 0.4,
+	TYPE = SOCKET_DATA_TYPE.SDT_WEAPON_NORMAL,
+	STAT = {}
+})
+g_pCX2SocketItem:AddSocketData_LUA({	ID = 47709,
+	m_fAllSkillDamageIncreaseRate = 0.09,
+	m_fPVPRate = 0.4,
+	TYPE = SOCKET_DATA_TYPE.SDT_WEAPON_NORMAL,
+	STAT = {}
+})

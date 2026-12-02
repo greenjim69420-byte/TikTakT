@@ -2,12 +2,13 @@ Bank 0.0818 0.0361
 BuffBox 0.0168 0.8201
 CharInfo 0.0302 0.0787
 CoboExpress 0.5594 0.3861
-Inventory 0.4901 0.0750
-QuickSlot 0.2717 0.8407
-RiftBar2 0.3669 0.9602
+Inventory 0.5010 0.0796
+QuickSlot 0.2521 0.8250
+RiftBar2 0.3659 0.9519
 SkillSlot 0.5315 0.9667
 drag:STX_UI_ElResonance.ElResonancePanel 0.0161 0.0009
 drag:STX_UI_Quest.QuestMainPanel 0.1063 -0.0676
-drag:STX_UI_SkillTree.TopCanvas 0.0126 -0.0976
+drag:STX_UI_SkillTree.TopCanvas 0.1334 -0.0865
 free:CharMainGage.Bundle.CharInfo.Special.Mode 0.2082 0.7000
 free:CharMainGage.Bundle.CharInfo.Special.Path 0.0527 -0.0757
+free:CharMainGage.Bundle.CharInfo.Special.Relic -0.0214 0.0222

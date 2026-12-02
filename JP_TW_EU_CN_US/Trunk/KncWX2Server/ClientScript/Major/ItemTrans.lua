@@ -915308,4 +915308,11749 @@ g_pItemManager:AddItemTempletTrans
        m_Name = "Mirror Del Artifact Ring",
        m_Description = "Identified Master Artifact accessory.\nRight-click: put it on your Master Artifact (same effects; the worn one comes back here).\nOnly for Master Class characters.",
 }
-
+-- SKIPFIX 2026-12-02 (tools_local\items_import: skipped items whose second-layer file exists nowhere, that name cleared)
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42130,
+       m_Name = "Rose's Heart Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42183,
+       m_Name = "Lofty: Anpassen Basic Face",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42234,
+       m_Name = "Rose's Black Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42235,
+       m_Name = "Ain's Black Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42236,
+       m_Name = "적령안 아인",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42237,
+       m_Name = "시크아이 아인",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42238,
+       m_Name = "Ain's Cat Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42239,
+       m_Name = "Lu/Ciel's Star Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42240,
+       m_Name = "Rose's Star Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42241,
+       m_Name = "Ain's Star Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42242,
+       m_Name = "Lu/Ciel's Odd Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42243,
+       m_Name = "Rose's Odd Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42244,
+       m_Name = "Ain's Odd Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42254,
+       m_Name = "이에루 아이 루/시엘",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42257,
+       m_Name = "이에루 아이 로제",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42258,
+       m_Name = "이에루 아이 아인",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42511,
+       m_Name = "Flame Lord Promotion Top Piece",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42569,
+       m_Name = "Awakened Bluhen's Crown (3rd Awakening)",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42684,
+       m_Name = "Minerva Promotion Gloves",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42980,
+       m_Name = "Laby's Odd Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42981,
+       m_Name = "Laby's Star Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42982,
+       m_Name = "Laby's Cat Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42983,
+       m_Name = "Laby's Chic Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42984,
+       m_Name = "Laby's Red Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42985,
+       m_Name = "Laby's Black Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 42986,
+       m_Name = "Laby's Ieru Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43003,
+       m_Name = "Laby Eternity Winner Hyperactive Hair",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43062,
+       m_Name = "Ain's Heart Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43063,
+       m_Name = "Laby's Heart Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43105,
+       m_Name = "Noah Promotion Gloves",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43212,
+       m_Name = "Noah's Odd Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43213,
+       m_Name = "Noah's Star Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43214,
+       m_Name = "Noah's Cat Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43215,
+       m_Name = "Noah's Chic Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43216,
+       m_Name = "Noah's Red Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43217,
+       m_Name = "Noah's Black Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43218,
+       m_Name = "Noah's Ieru Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43364,
+       m_Name = "Lord Azoth Promotion Top Piece",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43459,
+       m_Name = "Turbids Basic Hair",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43490,
+       m_Name = "Noah's Heart Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43688,
+       m_Name = "Schatz Reprise Basic Face",
+       m_Description = "Schatz Reprise Basic Face",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43698,
+       m_Name = "Schatz Reprise Awakening Promotion Face",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43701,
+       m_Name = "Opferung Basic Face",
+       m_Description = "Opferung Basic Face",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43712,
+       m_Name = "Opferung Awakening Promotion Face",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43888,
+       m_Name = "Lithia's Odd Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43889,
+       m_Name = "Lithia's Star Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43890,
+       m_Name = "Lithia's Cat Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43891,
+       m_Name = "Lithia's Chic Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43892,
+       m_Name = "Lithia's Red Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43893,
+       m_Name = "Lithia's Black Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43894,
+       m_Name = "Lithia's Ieru Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 43926,
+       m_Name = "Lithia's Heart Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 89370,
+       m_Name = "Velder Academy Knights Top Piece (Aisha)",
+       m_Description = "An outfit for the elite graduates of the Velder Knight Academy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 89379,
+       m_Name = "Velder Academy Knights Top Piece (Rena)",
+       m_Description = "An outfit for the elite graduates of the Velder Knight Academy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 89380,
+       m_Name = "Velder Academy Knights Bottom Piece (Rena)",
+       m_Description = "An outfit for the elite graduates of the Velder Knight Academy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 89397,
+       m_Name = "Velder Academy Knights Top Piece (Eve)",
+       m_Description = "An outfit for the elite graduates of the Velder Knight Academy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 89415,
+       m_Name = "Velder Academy Knights Top Piece (Ara)",
+       m_Description = "An outfit for the elite graduates of the Velder Knight Academy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 89507,
+       m_Name = "Velder Academy Knights - Black Noble Top Piece (Aisha)",
+       m_Description = "An outfit for the top graduates of the Velder Knight Academy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 89516,
+       m_Name = "Velder Academy Knights - Black Noble Top Piece (Rena)",
+       m_Description = "An outfit for the top graduates of the Velder Knight Academy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 89517,
+       m_Name = "Velder Academy Knights - Black Noble Bottom Piece (Rena)",
+       m_Description = "An outfit for the top graduates of the Velder Knight Academy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 89534,
+       m_Name = "Velder Academy Knights - Black Noble Top Piece (Eve)",
+       m_Description = "An outfit for the top graduates of the Velder Knight Academy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 89552,
+       m_Name = "Velder Academy Knights - Black Noble Top Piece (Ara)",
+       m_Description = "An outfit for the top graduates of the Velder Knight Academy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 89710,
+       m_Name = "Holy Unicorn Horn Crown (Lu)",
+       m_Description = "A shiny crown birthed with the power of Unicorn's Horn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 89818,
+       m_Name = "Henir - Lord of Time and Space Drone (Eve)",
+       m_Description = "An attire for the one who has conquered time and space.\nThe wearer will awaken a new strength.\nSpace-time is limitless. How much power will you conquer? -Glave- ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 135900,
+       m_Name = "(Ciel Dummy) Flames of Judgement - Demonic Dual Weapon",
+       m_Description = "A demonic energy formed in shape of a weapon. The weapon emanates a powerful blazing aura. Only those that are accepted as its true master can unlock its true potential.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 154052,
+       m_Name = "Unlimited Virtue Guns",
+       m_Description = "A special equipment manufactured by Steel.\nThe roughness makes it look suitable for a beating!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168637,
+       m_Name = "Mechanized MK-6 Sickle",
+       m_Description = "An upgraded weapon from Wally’s Underground Research Lab. This allows you to exert stronger powers towards your enemies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168638,
+       m_Name = "Dragonic-Breath Sickle",
+       m_Description = "This piece of weapon is reinforced with the laden breath of fire.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168639,
+       m_Name = "Alterasia TYPE_A Sickle",
+       m_Description = "Alterasia weapons are made stronger from the toxicity. It is very sharp and has an exquisite color with a distinct shape.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168640,
+       m_Name = "Glitter Highlander Sickle",
+       m_Description = "The Glitter weapons were forged with Alchemy and imbued with top formula powers.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168641,
+       m_Name = "Ancient Antique Guardian Sickle",
+       m_Description = "A magical weapon crafted using the finest quality Orichalcum and decorated with detailed ornaments.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168642,
+       m_Name = "Sand Burst Sickle",
+       m_Description = "A weapon made for those who mastered the power to wield the winds of Sander.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168643,
+       m_Name = "Dark Force Destroyer Sickle",
+       m_Description = "A unique weapon sharpened and polished by dark magic. Be careful when using.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168790,
+       m_Name = "Beginner's Mechanized MK-6 Sickle",
+       m_Description = "An upgraded weapon from Wally’s Underground Research Lab. This allows you to exert stronger powers towards your enemies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168791,
+       m_Name = "Beginner's Dragonic-Breath Sickle",
+       m_Description = "This piece of weapon is reinforced with the laden breath of fire.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168792,
+       m_Name = "Beginner's Alterasia TYPE_A Sickle",
+       m_Description = "Alterasia weapons are made stronger from the toxicity. It is very sharp and has an exquisite color with a distinct shape.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168793,
+       m_Name = "Beginner's Glitter Highlander Sickle",
+       m_Description = "The Glitter weapons were forged with Alchemy and imbued with top formula powers.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168794,
+       m_Name = "Beginner's Ancient Antique Guardian Sickle",
+       m_Description = "A magical weapon crafted using the finest quality Orichalcum and decorated with detailed ornaments.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168795,
+       m_Name = "Beginner's Sand Burst Sickle",
+       m_Description = "A weapon made for those who mastered the power to wield the winds of Sander.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168796,
+       m_Name = "Beginner's Dark Force Destroyer Sickle",
+       m_Description = "A unique weapon sharpened and polished by dark magic. Be careful when using.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 168866,
+       m_Name = "Guardian Gladiator Mask (Lithia)",
+       m_Description = "Guardian Gladiator Mask\n\nEquipment left by the previous Gladiator that has been tweaked by Cobo to fit the current gladiators.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 185151,
+       m_Name = "[Luriel] Invisible Accessory (Face Top)",
+       m_Description = "A marvelous accessory that can be worn even though it doesn't have any look.\nRumor had it that it has been a big hit ever since some Emperor worn it.\nBelieve it or not...\n\n*Tip)\nCan make the look of a Face (Top) accessory invisible.\n1)’Register Hanger' in Magic Wardrobe.\n2)’Apply Appearance' to a 'Face (Top)' accessory.\n3)The accessory becomes invisible.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 185152,
+       m_Name = "[Luriel] Invisible Accessory (Face Middle)",
+       m_Description = "A marvelous accessory that can be worn even though it doesn't have any look.\nRumor had it that it has been a big hit ever since some Emperor worn it.\nBelieve it or not...\n\n*Tip)\nCan make the look of a Face (Middle) accessory invisible.\n1)’Register Hanger' in Magic Wardrobe.\n2)’Apply Appearance' to a 'Face (Middle)' accessory.\n3)The accessory becomes invisible.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 185153,
+       m_Name = "[Luriel] Invisible Accessory (Face Bottom)",
+       m_Description = "A marvelous accessory that can be worn even though it doesn't have any look.\nRumor had it that it has been a big hit ever since some Emperor worn it.\nBelieve it or not...\n\n*Tip)\nCan make the look of a Face (Bottom) accessory invisible.\n1)’Register Hanger' in Magic Wardrobe.\n2)’Apply Appearance' to a 'Face (Bottom)' accessory.\n3)The accessory becomes invisible.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 185154,
+       m_Name = "[Luriel] Invisible Accessory (Top Piece)",
+       m_Description = "A marvelous accessory that can be worn even though it doesn't have any look.\nRumor had it that it has been a big hit ever since some Emperor worn it.\nBelieve it or not...\n\n*Tip)\nCan make the look of a Top Piece accessory invisible.\n1)’Register Hanger' in Magic Wardrobe.\n2)’Apply Appearance' to a ‘Top Piece' accessory.\n3)The accessory becomes invisible.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 185155,
+       m_Name = "[Luriel] Invisible Accessory (Arm)",
+       m_Description = "A marvelous accessory that can be worn even though it doesn't have any look.\nRumor had it that it has been a big hit ever since some Emperor worn it.\nBelieve it or not...\n\n*Tip)\nCan make the look of an Arm accessory invisible.\n1)’Register Hanger' in Magic Wardrobe.\n2)’Apply Appearance' to an ‘Arm' accessory.\n3)The accessory becomes invisible.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 185156,
+       m_Name = "[Luriel] Invisible Accessory (Bottom)",
+       m_Description = "A marvelous accessory that can be worn even though it doesn't have any look.\nRumor had it that it has been a big hit ever since some Emperor worn it.\nBelieve it or not...\n\n*Tip)\nCan make the look of a Bottom Piece accessory invisible.\n1)’Register Hanger' in Magic Wardrobe.\n2)’Apply Appearance' to a ‘Bottom Piece' accessory.\n3)The accessory becomes invisible.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 185157,
+       m_Name = "[Luriel] Invisible Accessory (Weapon)",
+       m_Description = "A marvelous accessory that can be worn even though it doesn't have any look.\nRumor had it that it has been a big hit ever since some Emperor worn it.\nBelieve it or not...\n\n*Tip)\nCan make the look of a Weapon accessory invisible.\n1)’Register Hanger' in Magic Wardrobe.\n2)’Apply Appearance' to a ‘Weapon' accessory.\n3)The Weapon becomes invisible.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 190980,
+       m_Name = "Lu's Hedgehog Adventurer",
+       m_Description = "A costume suit given as a reward for saving the Hedgehog in Distress. You will be transformed into a Hedgehog Adventurer",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 283711,
+       m_Name = "Lu's ELS Beach Look Claw (Pink)",
+       m_Description = "Look, Ciel! How amusing! The water comes out if you press here!\n-Lu",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 283723,
+       m_Name = "Ciel's ELS Beach Look Gunblade (Red)",
+       m_Description = "Hm... This looks like a megaphone. It should be useful when I have to look for Lu.\n-Ciel",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 284325,
+       m_Name = "Ciel's Psychic Devil Bottom Piece",
+       m_Description = "A costume made with a unique flare to commemorate Halloween.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 284341,
+       m_Name = "Ciel's Psychic Devil Bottom Piece (A)",
+       m_Description = "A costume made with a unique flare to commemorate Halloween.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 284472,
+       m_Name = "Elesis's Chuseok Hanbok Bottom Piece - Light",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 284478,
+       m_Name = "Elesis's Chuseok Hanbok Bottom Piece - Dark",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 284840,
+       m_Name = "Eve's Steam Fever (Gold) Top Piece",
+       m_Description = "An attire that has used the components of a machine as ornaments. Made with high quality material and the dedication of a master craftsman. It almost feels like you can hear the winding of springs.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 284841,
+       m_Name = "Eve's Steam Fever (Gold) Bottom Piece",
+       m_Description = "An attire that has used the components of a machine as ornaments. Made with high quality material and the dedication of a master craftsman. It almost feels like you can hear the winding of springs.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 284847,
+       m_Name = "Eve's Steam Fever (Silver) Top Piece",
+       m_Description = "An attire that has used the components of a machine as ornaments. Made with high quality material and the dedication of a master craftsman. It almost feels like you can hear the winding of springs.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 284848,
+       m_Name = "Eve's Steam Fever (Silver) Bottom Piece",
+       m_Description = "An attire that has used the components of a machine as ornaments. Made with high quality material and the dedication of a master craftsman. It almost feels like you can hear the winding of springs.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 286122,
+       m_Name = "Add's 'X-MAS' Fairy of Holy Nights Weapon",
+       m_Description = "An outfit made from the image of 'Merheem', the Fairy of Holy Nights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 286130,
+       m_Name = "Add's 'X-MAS' Fairy of Holy Nights Weapon (Warm)",
+       m_Description = "An outfit made from the image of 'Merheem', the Fairy of Holy Nights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 286935,
+       m_Name = "Aisha's Fairy of Dark Clouds Bottom Piece",
+       m_Description = "A costume for messengers of the Grim Reaper. Committed to destroying evil and leading them into the abyss.\n- A freezing dagger passes through a flow of darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 286942,
+       m_Name = "Aisha's Fairy of Dark Clouds (Light) Bottom Piece",
+       m_Description = "A costume for messengers of the Grim Reaper. Committed to destroying evil and leading them into the abyss.\n- A costume made from light allows you to locate the evil hidden in the light.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289039,
+       m_Name = "Chung's Gloomy Night Gloves",
+       m_Description = "An attire colored by moonlight. It beautifully uplifts the spirits of those that foster sadness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289046,
+       m_Name = "Chung's Gloomy Night Gloves (A)",
+       m_Description = "An attire colored by darkness. It beautifully uplifts the spirits of those that foster sadness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289737,
+       m_Name = "Elsword's Core Black Swimwear Top Piece",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289744,
+       m_Name = "Elsword's Natural White Swimwear Top Piece",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289752,
+       m_Name = "Aisha's Core Black Swimwear Bottom Piece",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289759,
+       m_Name = "Aisha's Natural White Swimwear Bottom Piece",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289766,
+       m_Name = "Rena's Core Black Swimwear Bottom Piece",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289767,
+       m_Name = "Rena's Core Black Swimwear Gloves",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289773,
+       m_Name = "Rena's Natural White Swimwear Bottom Piece",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289774,
+       m_Name = "Rena's Natural White Swimwear Gloves",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289779,
+       m_Name = "Raven's Core Black Swimwear Top Piece",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289786,
+       m_Name = "Raven's Natural White Swimwear Top Piece",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289794,
+       m_Name = "Eve's Core Black Swimwear Bottom Piece",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289795,
+       m_Name = "Eve's Core Black Swimwear Gloves",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289801,
+       m_Name = "Eve's Natural White Swimwear Bottom Piece",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289802,
+       m_Name = "Eve's Natural White Swimwear Gloves",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289807,
+       m_Name = "Chung's Core Black Swimwear Top Piece",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289809,
+       m_Name = "Chung's Core Black Swimwear Gloves",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289814,
+       m_Name = "Chung's Natural White Swimwear Top Piece",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289816,
+       m_Name = "Chung's Natural White Swimwear Gloves",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289822,
+       m_Name = "Ara's Core Black Swimwear Bottom Piece",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289823,
+       m_Name = "Ara's Core Black Swimwear Gloves",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289829,
+       m_Name = "Ara's Natural White Swimwear Bottom Piece",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289830,
+       m_Name = "Ara's Natural White Swimwear Gloves",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289835,
+       m_Name = "Elesis's Core Black Swimwear Top Piece",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289837,
+       m_Name = "Elesis's Core Black Swimwear Gloves",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289842,
+       m_Name = "Elesis's Natural White Swimwear Top Piece",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289844,
+       m_Name = "Elesis's Natural White Swimwear Gloves",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289849,
+       m_Name = "Add's Core Black Swimwear Top Piece",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289856,
+       m_Name = "Add's Natural White Swimwear Top Piece",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289864,
+       m_Name = "Lu's Core Black Swimwear Bottom Piece",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289871,
+       m_Name = "Lu's Natural White Swimwear Bottom Piece",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289877,
+       m_Name = "Ciel's Core Black Swimwear Top Piece",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289884,
+       m_Name = "Ciel's Natural White Swimwear Top Piece",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289891,
+       m_Name = "Rose's Core Black Swimwear Top Piece",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289892,
+       m_Name = "Rose's Core Black Swimwear Bottom Piece",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289898,
+       m_Name = "Rose's Natural White Swimwear Top Piece",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 289899,
+       m_Name = "Rose's Natural White Swimwear Bottom Piece",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 292039,
+       m_Name = "Holy Unicorn Bottom Piece (Ain)",
+       m_Description = "Armor infused with the sacred power of the Holy Unicorn. The sacred power of this armor will shield you from the darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 292095,
+       m_Name = "Salvatore Ventus Wing Feather (Ain)",
+       m_Description = "Wing Feather which belonged to the cold wind, Ventus.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 294272,
+       m_Name = "Evil Tracer - Surveillan Wings (Rose)",
+       m_Description = "Wings that embodies Surveillan. It is sealed with Surveillan's energy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 294878,
+       m_Name = "Henir - Lord of Time and Space Top Piece (Ain)",
+       m_Description = "An attire for the one who has conquered time and space.\nThe wearer will awaken a new strength.\nSpace-time is limitless. How much power will you conquer? -Glave- ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 295581,
+       m_Name = "Ain's Core Black Swimwear Top Piece",
+       m_Description = "A chic and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 295587,
+       m_Name = "Ain's Natural White Swimwear Top Piece",
+       m_Description = "A natural and trendy beach look for this summer!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 296937,
+       m_Name = "Thanatos - Death Instinct Bottom Piece (Ain)",
+       m_Description = "An armor that is enchanted with the power of Thanatos, God of Death. Covers the wearer in an aura of doom and suffering.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 298314,
+       m_Name = "Dawn Sovereign: Begint Bottom Piece (Eve)",
+       m_Description = "An armor with the power of the Dawn Sovereign, Begint. The cool lights of dawn proclaims the beginning of time.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 298341,
+       m_Name = "Dawn Sovereign: Begint Bottom Piece (Elesis)",
+       m_Description = "An armor with the power of the Dawn Sovereign, Begint. The cool lights of dawn proclaims the beginning of time.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 298633,
+       m_Name = "Ain's Marching Band Pendulum - Gold",
+       m_Description = "Elrios Marching Band Uniform.\n'We're here to cheer you on.'",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 298640,
+       m_Name = "Ain's Marching Band Pendulum - Silver",
+       m_Description = "Elrios Marching Band Uniform.\n'We're here to cheer you on.'",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299324,
+       m_Name = "Rose's Elrios Detective Academy Guns - Original",
+       m_Description = "A necessary tool for subtle investigation.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299332,
+       m_Name = "Rose's Elrios Detective Academy Guns - Red",
+       m_Description = "A necessary tool for thorough investigation.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299468,
+       m_Name = "[Cobo] Elrios Martial Artist Costume Suit (Aisha)",
+       m_Description = "[Event Item]\nA costume suit for martial artists who practice the same kick 10,000 times.\n\nYou have to try new things while you're traveling. First try this outfit!\n - Ariel",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299469,
+       m_Name = "[Cobo] Elrios Martial Artist Costume Suit (Rena)",
+       m_Description = "[Event Item]\nA costume suit for martial artists who practice the same kick 10,000 times.\n\nYou have to try new things while you're traveling. First try this outfit!\n - Ariel",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299471,
+       m_Name = "[Cobo] Elrios Martial Artist Costume Suit (Eve)",
+       m_Description = "[Event Item]\nA costume suit for martial artists who practice the same kick 10,000 times.\n\nYou have to try new things while you're traveling. First try this outfit!\n - Ariel",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299473,
+       m_Name = "[Cobo] Elrios Martial Artist Costume Suit (Ara)",
+       m_Description = "[Event Item]\nA costume suit for martial artists who practice the same kick 10,000 times.\n\nYou have to try new things while you're traveling. First try this outfit!\n - Ariel",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299474,
+       m_Name = "[Cobo] Elrios Martial Artist Costume Suit (Elesis)",
+       m_Description = "[Event Item]\nA costume suit for martial artists who practice the same kick 10,000 times.\n\nYou have to try new things while you're traveling. First try this outfit!\n - Ariel",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299478,
+       m_Name = "[Cobo] Elrios Martial Artist Costume Suit (Rose)",
+       m_Description = "[Event Item]\nA costume suit for martial artists who practice the same kick 10,000 times.\n\nYou have to try new things while you're traveling. First try this outfit!\n - Ariel",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299546,
+       m_Name = "[Cobo] Winter Plum Blossom Costume Suit (Aisha)",
+       m_Description = "[Event Item]\nA costume suit with a noble aura.\n\nYou have to try new things while you're traveling. First try this outfit!\n - Ariel",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299547,
+       m_Name = "[Cobo] Winter Plum Blossom Costume Suit (Rena)",
+       m_Description = "[Event Item]\nA costume suit with a noble aura.\n\nYou have to try new things while you're traveling. First try this outfit!\n - Ariel",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299549,
+       m_Name = "[Cobo] Winter Plum Blossom Costume Suit (Eve)",
+       m_Description = "[Event Item]\nA costume suit with a noble aura.\n\nYou have to try new things while you're traveling. First try this outfit!\n - Ariel",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299551,
+       m_Name = "[Cobo] Winter Plum Blossom Costume Suit (Ara)",
+       m_Description = "[Event Item]\nA costume suit with a noble aura.\n\nYou have to try new things while you're traveling. First try this outfit!\n - Ariel",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299552,
+       m_Name = "[Cobo] Winter Plum Blossom Costume Suit (Elesis)",
+       m_Description = "[Event Item]\nA costume suit with a noble aura.\n\nYou have to try new things while you're traveling. First try this outfit!\n - Ariel",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299556,
+       m_Name = "[Cobo] Winter Plum Blossom Costume Suit (Rose)",
+       m_Description = "[Event Item]\nA costume suit with a noble aura.\n\nYou have to try new things while you're traveling. First try this outfit!\n - Ariel",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 299582,
+       m_Name = "[Cobo] Elrios Carnival Samba Dancer Costume Suit (Rose)",
+       m_Description = "[Event Item]\nA costume suit with hot passion.\n\nYou have to try new things while you're traveling. First try this outfit!\n - Ariel",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 301046,
+       m_Name = "Radiant Flower: Spirit Bracelet (Lu)",
+       m_Description = "Bracelet emitting life energy to blossom a flower bloom.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303225,
+       m_Name = "Black Mass - Judgement Top Piece (Elsword)",
+       m_Description = "A black attire fit for those active at night. Not many are privileged too see its glory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303252,
+       m_Name = "Black Mass - Judgement Top Piece (Raven)",
+       m_Description = "A black attire fit for those active at night. Not many are privileged too see its glory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303254,
+       m_Name = "Black Mass - Judgement Gloves (Raven)",
+       m_Description = "Are these gloves to keep their hand clean, or to hide away the stain?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303297,
+       m_Name = "Black Mass - Judgement Top Piece (Add)",
+       m_Description = "A black attire fit for those active at night. Not many are privileged too see its glory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303315,
+       m_Name = "Black Mass - Judgement Top Piece (Ciel)",
+       m_Description = "A black attire fit for those active at night. Not many are privileged too see its glory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303333,
+       m_Name = "Black Mass - Judgement Top Piece (Ain)",
+       m_Description = "A black attire fit for those active at night. Not many are privileged too see its glory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303344,
+       m_Name = "Elsword's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303352,
+       m_Name = "Elsword's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303360,
+       m_Name = "Aisha's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303368,
+       m_Name = "Aisha's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303376,
+       m_Name = "Rena's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303384,
+       m_Name = "Rena's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303392,
+       m_Name = "Raven's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303400,
+       m_Name = "Raven's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303408,
+       m_Name = "Eve's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303416,
+       m_Name = "Eve's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303424,
+       m_Name = "Chung's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303432,
+       m_Name = "Chung's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303440,
+       m_Name = "Ara's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303448,
+       m_Name = "Ara's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303456,
+       m_Name = "Elesis's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303464,
+       m_Name = "Elesis's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303472,
+       m_Name = "Add's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303480,
+       m_Name = "Add's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303488,
+       m_Name = "Lu's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303496,
+       m_Name = "Lu's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303504,
+       m_Name = "Ciel's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303512,
+       m_Name = "Ciel's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303520,
+       m_Name = "Rose's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303528,
+       m_Name = "Rose's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303536,
+       m_Name = "Ain's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 303544,
+       m_Name = "Ain's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 305272,
+       m_Name = "[Cobo] Elrios Carnival Samba Dancer Costume Suit (Rose)",
+       m_Description = "[Event Item] Official costume for Elrios Carnival.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 305445,
+       m_Name = "Lu's Cotton Tail Snow Ball Claw - Original",
+       m_Description = "A perfect bunny weapon for this cold winter!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 305451,
+       m_Name = "Lu's Cotton Tail Snow Ball Claw - Midnight",
+       m_Description = "A perfect bunny weapon for this chilling winter!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 305668,
+       m_Name = "Radiant Flower: Spirit Top Piece (Laby)",
+       m_Description = "Symbol of beauty and splendor. An outfit for flower spirits.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 306116,
+       m_Name = "Radiant Flower (Black): Spirit Bracelet (Lu)",
+       m_Description = "Bracelet emitting silent energy that puts all life to rest.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 306146,
+       m_Name = "Radiant Flower (Black): Spirit Top Piece (Laby)",
+       m_Description = "Symbol of restraint and elegance. An outfit for flower spirits.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 307150,
+       m_Name = "Chung's ELSTAR Trainee Cannon - Original",
+       m_Description = "Make sure you're hydrated after practice! I've brought a huge water bottle to share!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 307156,
+       m_Name = "[Ariel] Chung's ELSTAR Trainee Cannon - Mono",
+       m_Description = "[Event Item]\nMake sure you're hydrated after practice! I've brought a huge water bottle to share!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 307950,
+       m_Name = "Glacial Crystal Mirror (Laby)",
+       m_Description = "A mirror made from condensed powerful ice crystals.\nA soft glow emits from the mirror.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 307961,
+       m_Name = "Nasod Battle Suit MK2 Mirror (Laby)",
+       m_Description = "A weapon that was created using the most advanced Nasod's Technologies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 308063,
+       m_Name = "Thanatos - Death Instinct Bottom Piece (Laby)",
+       m_Description = "An armor that is enchanted with the power of Thanatos, God of Death. Covers the wearer in an aura of doom and suffering.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 308493,
+       m_Name = "Rena's Floral Holiday Bottom Piece - Sunrise",
+       m_Description = "A comfortable summer bottom piece.\nThe fresh breeze carries the impression of happiness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 308499,
+       m_Name = "Rena's Floral Holiday Bottom Piece - Sunset",
+       m_Description = "A comfortable summer bottom piece.\nThe cool breeze carries the impression of relaxation.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 308541,
+       m_Name = "Ara's Floral Holiday Bottom Piece - Sunrise",
+       m_Description = "A comfortable summer bottom piece.\nThe fresh breeze carries the impression of happiness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 308547,
+       m_Name = "Ara's Floral Holiday Bottom Piece - Sunset",
+       m_Description = "A comfortable summer bottom piece.\nThe cool breeze carries the impression of relaxation.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 308553,
+       m_Name = "Elesis's Floral Holiday Bottom Piece - Sunrise",
+       m_Description = "A comfortable summer bottom piece.\nThe fresh breeze carries the impression of happiness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 308559,
+       m_Name = "Elesis's Floral Holiday Bottom Piece - Sunset",
+       m_Description = "A comfortable summer bottom piece.\nThe cool breeze carries the impression of relaxation.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 308601,
+       m_Name = "Rose's Floral Holiday Bottom Piece - Sunrise",
+       m_Description = "A comfortable summer bottom piece.\nThe fresh breeze carries the impression of happiness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 308607,
+       m_Name = "Rose's Floral Holiday Bottom Piece - Sunset",
+       m_Description = "A comfortable summer bottom piece.\nThe cool breeze carries the impression of relaxation.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 308777,
+       m_Name = "Nereid: Tidal Gloves (Raven)",
+       m_Description = "It is said that the legendary sea nymph, Nereid, wore this attire.. There is underlying power beyond the peaceful swaying of the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 308885,
+       m_Name = "Laby's Romantic Summer Another Top Piece - Sky Soda",
+       m_Description = "An outfit perfect for the beach.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 308887,
+       m_Name = "Laby's Romantic Summer Another Top Piece - Orange Soda",
+       m_Description = "An outfit perfect for the beach.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 308952,
+       m_Name = "Laby's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 308953,
+       m_Name = "Laby's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309313,
+       m_Name = "Elsword's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309314,
+       m_Name = "Elsword's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309319,
+       m_Name = "Elsword's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309320,
+       m_Name = "Elsword's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309325,
+       m_Name = "Aisha's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309326,
+       m_Name = "Aisha's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309331,
+       m_Name = "Aisha's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309332,
+       m_Name = "Aisha's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309337,
+       m_Name = "Rena's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309338,
+       m_Name = "Rena's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309343,
+       m_Name = "Rena's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309344,
+       m_Name = "Rena's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309349,
+       m_Name = "Raven's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309350,
+       m_Name = "Raven's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309355,
+       m_Name = "Raven's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309356,
+       m_Name = "Raven's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309361,
+       m_Name = "Eve's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309362,
+       m_Name = "Eve's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309367,
+       m_Name = "Eve's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309368,
+       m_Name = "Eve's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309373,
+       m_Name = "Chung's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309374,
+       m_Name = "Chung's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309379,
+       m_Name = "Chung's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309380,
+       m_Name = "Chung's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309385,
+       m_Name = "Ara's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309386,
+       m_Name = "Ara's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309391,
+       m_Name = "Ara's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309392,
+       m_Name = "Ara's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309397,
+       m_Name = "Elesis's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309398,
+       m_Name = "Elesis's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309403,
+       m_Name = "Elesis's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309404,
+       m_Name = "Elesis's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309409,
+       m_Name = "Add's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309410,
+       m_Name = "Add's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309415,
+       m_Name = "Add's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309416,
+       m_Name = "Add's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309421,
+       m_Name = "Lu's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309422,
+       m_Name = "Lu's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309427,
+       m_Name = "Lu's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309428,
+       m_Name = "Lu's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309433,
+       m_Name = "Ciel's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309434,
+       m_Name = "Ciel's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309439,
+       m_Name = "Ciel's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309440,
+       m_Name = "Ciel's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309445,
+       m_Name = "Rose's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309446,
+       m_Name = "Rose's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309451,
+       m_Name = "Rose's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309452,
+       m_Name = "Rose's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309457,
+       m_Name = "Ain's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309458,
+       m_Name = "Ain's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309463,
+       m_Name = "Ain's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309464,
+       m_Name = "Ain's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309469,
+       m_Name = "Laby's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309470,
+       m_Name = "Laby's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309475,
+       m_Name = "Laby's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309476,
+       m_Name = "Laby's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 309888,
+       m_Name = "Miracle Alchemist Hat (Laby)",
+       m_Description = "An alchemist's outfit driven by mystery. Consists of a variety of devices to assist the mental capacity",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310223,
+       m_Name = "Brilliant Knight Top Piece (Elsword)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310232,
+       m_Name = "Brilliant Knight Top Piece (Aisha)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310241,
+       m_Name = "Brilliant Knight Top Piece (Rena)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310250,
+       m_Name = "Brilliant Knight Top Piece (Raven)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310259,
+       m_Name = "Brilliant Knight Top Piece (Eve)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310268,
+       m_Name = "Brilliant Knight Top Piece (Chung)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310277,
+       m_Name = "Brilliant Knight Top Piece (Ara)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310286,
+       m_Name = "Brilliant Knight Top Piece (Elesis)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310295,
+       m_Name = "Brilliant Knight Top Piece (Add)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310304,
+       m_Name = "Brilliant Knight Top Piece (Lu)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310311,
+       m_Name = "Brilliant Knight: Luminous Bangle (Lu)",
+       m_Description = "A bangle created with lightning shards. It sparks with electricity.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310313,
+       m_Name = "Brilliant Knight Top Piece (Ciel)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310322,
+       m_Name = "Brilliant Knight Top Piece (Rose)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310331,
+       m_Name = "Brilliant Knight Top Piece (Ain)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 310340,
+       m_Name = "Brilliant Knight Top Piece (Laby)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 311419,
+       m_Name = "Masquerade - Rose Finch Birdwing (Laby)",
+       m_Description = "Wings decorated with the lucky feathers of a rose finch.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 311903,
+       m_Name = "Divinity of Seven Realms : Supreme Symbol (Lu)",
+       m_Description = "Brilliant symbol of the supreme. No light shall ever compare.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 311912,
+       m_Name = "Divinity of Seven Realms : Supreme Symbol (Ciel)",
+       m_Description = "Brilliant symbol of the supreme. No light shall ever compare.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 311915,
+       m_Name = "Divinity of Seven Realms : Revered Ceremonial Guns (Rose)",
+       m_Description = "Ceremonial weapon of the supreme ruler of the new heavens. No sun shall overpower them.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313118,
+       m_Name = "[Cobo] Blames of Judgement - Sardonic Guns",
+       m_Description = "[Event Item]\nA special weapon you can obtain with the April Fools' bait.\nIf you look closely, it's like someone's screaming 4!!!!! ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313119,
+       m_Name = "(Ciel Dummy) [Cobo] Blames of Judgement - Sardonic Dual Weapon",
+       m_Description = "[Event Item]\nA special weapon you can obtain with the April Fools' bait.\nIf you look closely, it's like someone's screaming 4!!!!! ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313120,
+       m_Name = "[Cobo] Blames of Judgement - Sardonic Pendulum",
+       m_Description = "[Event Item]\nA special weapon you can obtain with the April Fools' bait.\nIf you look closely, it's like someone's screaming 4!!!!! ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313241,
+       m_Name = "Ara's Heart El Magical Bright Bottom Piece - Sol",
+       m_Description = "A mystical bottom piece that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313242,
+       m_Name = "Ara's Heart El Magical Bright Gloves - Sol",
+       m_Description = "Mystical gloves that magically conceal Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313243,
+       m_Name = "Ara's Heart El Magical Bright Shoes - Sol",
+       m_Description = "Mystical shoes that magically conceal Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313244,
+       m_Name = "Ara's Heart El Magical Bright Hair - Sol",
+       m_Description = "Mystical hair that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313247,
+       m_Name = "[Ariel] Ara's Heart El Magical Bright Bottom Piece - Aurora",
+       m_Description = "A mystical bottom piece that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313248,
+       m_Name = "[Ariel] Ara's Heart El Magical Bright Gloves - Aurora",
+       m_Description = "Mystical gloves that magically conceal Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313249,
+       m_Name = "[Ariel] Ara's Heart El Magical Bright Shoes - Aurora",
+       m_Description = "Mystical shoes that magically conceal Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313250,
+       m_Name = "[Ariel] Ara's Heart El Magical Bright Hair - Aurora",
+       m_Description = "Mystical hair that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313253,
+       m_Name = "Elesis's Heart El Magical Bright Bottom Piece - Sol",
+       m_Description = "A mystical bottom piece that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313254,
+       m_Name = "Elesis's Heart El Magical Bright Gloves - Sol",
+       m_Description = "Mystical gloves that magically conceal Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313255,
+       m_Name = "Elesis's Heart El Magical Bright Shoes - Sol",
+       m_Description = "Mystical shoes that magically conceal Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313256,
+       m_Name = "Elesis's Heart El Magical Bright Hair - Sol",
+       m_Description = "Mystical hair that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313259,
+       m_Name = "[Ariel] Elesis's Heart El Magical Bright Bottom Piece - Aurora",
+       m_Description = "A mystical bottom piece that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313260,
+       m_Name = "[Ariel] Elesis's Heart El Magical Bright Gloves - Aurora",
+       m_Description = "Mystical gloves that magically conceal Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313261,
+       m_Name = "[Ariel] Elesis's Heart El Magical Bright Shoes - Aurora",
+       m_Description = "Mystical shoes that magically conceal Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313262,
+       m_Name = "[Ariel] Elesis's Heart El Magical Bright Hair - Aurora",
+       m_Description = "Mystical hair that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313265,
+       m_Name = "Add's Heart El Shining Change Bottom Piece - Moon River",
+       m_Description = "A mystical bottom piece that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313266,
+       m_Name = "Add's Heart El Shining Change Gloves - Moon River",
+       m_Description = "Mystical gloves that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313267,
+       m_Name = "Add's Heart El Shining Change Shoes - Moon River",
+       m_Description = "Mystical shoes that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313268,
+       m_Name = "Add's Heart El Shining Change Hair - Moon River",
+       m_Description = "Mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313271,
+       m_Name = "[Ariel] Add's Heart El Shining Change Bottom Piece - Star River",
+       m_Description = "A mystical bottom piece that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313272,
+       m_Name = "[Ariel] Add's Heart El Shining Change Gloves - Star River",
+       m_Description = "Mystical gloves that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313273,
+       m_Name = "[Ariel] Add's Heart El Shining Change Shoes - Star River",
+       m_Description = "Mystical shoes that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313274,
+       m_Name = "[Ariel] Add's Heart El Shining Change Hair - Star River",
+       m_Description = "Mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313277,
+       m_Name = "Lu's Heart El Shining Change Bottom Piece - Moon River",
+       m_Description = "A mystical bottom piece that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313278,
+       m_Name = "Lu's Heart El Shining Change Gloves - Moon River",
+       m_Description = "Mystical gloves that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313279,
+       m_Name = "Lu's Heart El Shining Change Shoes - Moon River",
+       m_Description = "Mystical shoes that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313280,
+       m_Name = "Lu's Heart El Shining Change Hair - Moon River",
+       m_Description = "Mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313283,
+       m_Name = "[Ariel] Lu's Heart El Shining Change Bottom Piece - Star River",
+       m_Description = "A mystical bottom piece that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313284,
+       m_Name = "[Ariel] Lu's Heart El Shining Change Gloves - Star River",
+       m_Description = "Mystical gloves that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313285,
+       m_Name = "[Ariel] Lu's Heart El Shining Change Shoes - Star River",
+       m_Description = "Mystical shoes that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313286,
+       m_Name = "[Ariel] Lu's Heart El Shining Change Hair - Star River",
+       m_Description = "Mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313289,
+       m_Name = "Ciel's Heart El Shining Change Bottom Piece - Moon River",
+       m_Description = "A mystical bottom piece that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313290,
+       m_Name = "Ciel's Heart El Shining Change Gloves - Moon River",
+       m_Description = "Mystical gloves that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313291,
+       m_Name = "Ciel's Heart El Shining Change Shoes - Moon River",
+       m_Description = "Mystical shoes that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313292,
+       m_Name = "Ciel's Heart El Shining Change Hair - Moon River",
+       m_Description = "Mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313295,
+       m_Name = "[Ariel] Ciel's Heart El Shining Change Bottom Piece - Star River",
+       m_Description = "A mystical bottom piece that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313296,
+       m_Name = "[Ariel] Ciel's Heart El Shining Change Gloves - Star River",
+       m_Description = "Mystical gloves that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313297,
+       m_Name = "[Ariel] Ciel's Heart El Shining Change Shoes - Star River",
+       m_Description = "Mystical shoes that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313298,
+       m_Name = "[Ariel] Ciel's Heart El Shining Change Hair - Star River",
+       m_Description = "Mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313301,
+       m_Name = "Rose's Heart El Shining Change Bottom Piece - Moon River",
+       m_Description = "A mystical bottom piece that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313302,
+       m_Name = "Rose's Heart El Shining Change Gloves - Moon River",
+       m_Description = "Mystical gloves that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313303,
+       m_Name = "Rose's Heart El Shining Change Shoes - Moon River",
+       m_Description = "Mystical shoes that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313304,
+       m_Name = "Rose's Heart El Shining Change Hair - Moon River",
+       m_Description = "Mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313307,
+       m_Name = "[Ariel] Rose's Heart El Shining Change Bottom Piece - Star River",
+       m_Description = "A mystical bottom piece that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313308,
+       m_Name = "[Ariel] Rose's Heart El Shining Change Gloves - Star River",
+       m_Description = "Mystical gloves that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313309,
+       m_Name = "[Ariel] Rose's Heart El Shining Change Shoes - Star River",
+       m_Description = "Mystical shoes that magically conceal Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313310,
+       m_Name = "[Ariel] Rose's Heart El Shining Change Hair - Star River",
+       m_Description = "Mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313325,
+       m_Name = "Laby's Heart El Magical Bright Bottom Piece - Sol",
+       m_Description = "A mystical bottom piece that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313326,
+       m_Name = "Laby's Heart El Magical Bright Gloves - Sol",
+       m_Description = "Mystical gloves that magically conceal Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313327,
+       m_Name = "Laby's Heart El Magical Bright Shoes - Sol",
+       m_Description = "Mystical shoes that magically conceal Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313328,
+       m_Name = "Laby's Heart El Magical Bright Hair - Sol",
+       m_Description = "Mystical hair that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313331,
+       m_Name = "[Ariel] Laby's Heart El Magical Bright Bottom Piece - Aurora",
+       m_Description = "A mystical bottom piece that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313332,
+       m_Name = "[Ariel] Laby's Heart El Magical Bright Gloves - Aurora",
+       m_Description = "Mystical gloves that magically conceal Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313333,
+       m_Name = "[Ariel] Laby's Heart El Magical Bright Shoes - Aurora",
+       m_Description = "Mystical shoes that magically conceal Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313334,
+       m_Name = "[Ariel] Laby's Heart El Magical Bright Hair - Aurora",
+       m_Description = "Mystical hair that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313337,
+       m_Name = "Aisha's Heart El Shining Change Another Hair - Moon River",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313338,
+       m_Name = "[Ariel] Aisha's Heart El Shining Change Another Hair - Star River",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313339,
+       m_Name = "Rena's Heart El Magical Bright Another Hair - Sol",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313340,
+       m_Name = "[Ariel] Rena's Heart El Magical Bright Another Hair - Aurora",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313341,
+       m_Name = "Raven's Heart El Shining Change Another Hair - Moon River",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313342,
+       m_Name = "[Ariel] Raven's Heart El Shining Change Another Hair - Star River",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313343,
+       m_Name = "Eve's Heart El Shining Change Another Hair - Moon River",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313344,
+       m_Name = "[Ariel] Eve's Heart El Shining Change Another Hair - Star River",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313347,
+       m_Name = "Ara's Heart El Magical Bright Another Hair - Sol",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313348,
+       m_Name = "[Ariel] Ara's Heart El Magical Bright Another Hair - Aurora",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313349,
+       m_Name = "Elesis's Heart El Magical Bright Another Hair - Sol",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313350,
+       m_Name = "[Ariel] Elesis's Heart El Magical Bright Another Hair - Aurora",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313351,
+       m_Name = "Add's Heart El Shining Change Another Hair - Moon River",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313352,
+       m_Name = "[Ariel] Add's Heart El Shining Change Another Hair - Star River",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313353,
+       m_Name = "Lu's Heart El Shining Change Another Hair - Moon River",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313354,
+       m_Name = "[Ariel] Lu's Heart El Shining Change Another Hair - Star River",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313355,
+       m_Name = "Ciel's Heart El Shining Change Another Hair - Moon River",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313356,
+       m_Name = "[Ariel] Ciel's Heart El Shining Change Another Hair - Star River",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313357,
+       m_Name = "Rose's Heart El Shining Change Another Hair - Moon River",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313358,
+       m_Name = "[Ariel] Rose's Heart El Shining Change Another Hair - Star River",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Shining Change only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313361,
+       m_Name = "Laby's Heart El Magical Bright Another Hair - Sol",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313362,
+       m_Name = "[Ariel] Laby's Heart El Magical Bright Another Hair - Aurora",
+       m_Description = "Another mystical hair that magically conceals Heart El Friend's true identity. It's for Magical Bright only!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313595,
+       m_Name = "Raven's Heart El Magical Bright Blade (Ver. Switch) - Sol",
+       m_Description = "This light...! Magical Make Up! Heart to save the world, Magical Bright (Ver. Switch) is here!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313601,
+       m_Name = "Raven's Heart El Magical Bright Blade (Ver. Switch) - Aurora",
+       m_Description = "This light...! Magical Make Up! Heart to save the world, Magical Bright (Ver. Switch) is here!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313854,
+       m_Name = "Horde of Darkness Top Piece (Elsword)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313863,
+       m_Name = "Horde of Darkness Top Piece (Aisha)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313872,
+       m_Name = "Horde of Darkness Top Piece (Rena)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313881,
+       m_Name = "Horde of Darkness Top Piece (Raven)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313890,
+       m_Name = "Horde of Darkness Top Piece (Eve)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313899,
+       m_Name = "Horde of Darkness Top Piece (Chung)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313908,
+       m_Name = "Horde of Darkness Top Piece (Ara)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313917,
+       m_Name = "Horde of Darkness Top Piece (Elesis)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313926,
+       m_Name = "Horde of Darkness Top Piece (Add)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313935,
+       m_Name = "Horde of Darkness Top Piece (Lu)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313944,
+       m_Name = "Horde of Darkness Top Piece (Ciel)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313953,
+       m_Name = "Horde of Darkness Top Piece (Rose)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313962,
+       m_Name = "Horde of Darkness Top Piece (Ain)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 313971,
+       m_Name = "Horde of Darkness Top Piece (Laby)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314010,
+       m_Name = "Elsword's Aqua Festa Sword - White Coral",
+       m_Description = "When you go to the beach, you have to try all the activities there! Let's go canoeing! Loser is buying ice cream for everyone!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314016,
+       m_Name = "Elsword's Aqua Festa Sword - Blue Sky",
+       m_Description = "When you go to the beach, you have to try all the activities there! Let's go canoeing! Loser is buying ice cream for everyone!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314034,
+       m_Name = "Rena's Aqua Festa Bow - White Coral",
+       m_Description = "Everyone! You should unpack properly before you jump in the water!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314040,
+       m_Name = "Rena's Aqua Festa Bow - Blue Sky",
+       m_Description = "Everyone! You should unpack properly before you jump in the water!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314046,
+       m_Name = "Raven's Aqua Festa Blade - White Coral",
+       m_Description = "A canoe race? I accept. For your information, my favorite ice cream is coconut ice cream.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314052,
+       m_Name = "Raven's Aqua Festa Blade - Blue Sky",
+       m_Description = "A canoe race? I accept. For your information, my favorite ice cream is coconut ice cream.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314058,
+       m_Name = "Eve's Aqua Festa Drone - White Coral",
+       m_Description = "I'm ready to play beach volleyball. You won't be able to score a point against me.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314064,
+       m_Name = "Eve's Aqua Festa Drone - Blue Sky",
+       m_Description = "I'm ready to play beach volleyball. You won't be able to score a point against me.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314070,
+       m_Name = "Chung's Aqua Festa Cannon - White Coral",
+       m_Description = "Wait! Everyone! You forgot to take the canoe!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314076,
+       m_Name = "Chung's Aqua Festa Cannon - Blue Sky",
+       m_Description = "Wait! Everyone! You forgot to take the canoe!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314094,
+       m_Name = "Elesis's Aqua Festa Claymore - White Coral",
+       m_Description = "Too slow, Elsword! I guess you're buying me cherry ice cream!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314100,
+       m_Name = "Elesis's Aqua Festa Claymore - Blue Sky",
+       m_Description = "Too slow, Elsword! I guess you're buying me cherry ice cream!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314118,
+       m_Name = "Lu's Aqua Festa Claw - White Coral",
+       m_Description = "Stop splashing water at me! Grrr, why won't these flippers work for me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314124,
+       m_Name = "Lu's Aqua Festa Claw - Blue Sky",
+       m_Description = "Stop splashing water at me! Grrr, why won't these flippers work for me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314130,
+       m_Name = "Ciel's Aqua Festa Gunblade - White Coral",
+       m_Description = "Run away if you can! My water guns are faster than the speed of light. If you manage to run away safely, I will make you a parfait.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314136,
+       m_Name = "Ciel's Aqua Festa Gunblade - Blue Sky",
+       m_Description = "Run away if you can! My water guns are faster than the speed of light. If you manage to run away safely, I will make you a parfait.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314142,
+       m_Name = "Rose's Aqua Festa Guns - White Coral",
+       m_Description = "A water gun fight? I will make sure to give it my all. You won't get away that easy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314148,
+       m_Name = "Rose's Aqua Festa Guns - Blue Sky",
+       m_Description = "A water gun fight? I will make sure to give it my all. You won't get away that easy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314166,
+       m_Name = "Laby's Aqua Festa Mirror - White Coral",
+       m_Description = "If you go splash! in the water, you have to wave your arms and say save me! Then Laby and Nisha will go save you! Hehee!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314172,
+       m_Name = "Laby's Aqua Festa Mirror - Blue Sky",
+       m_Description = "If you go splash! in the water, you have to wave your arms and say save me! Then Laby and Nisha will go save you! Hehee!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314180,
+       m_Name = "Aisha's Aqua Festa Another Hair - White Coral",
+       m_Description = "A light hairstyle, tied back with a bandana. The refreshing sound of the waves, the blue sky is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314181,
+       m_Name = "Aisha's Aqua Festa Another Hair - Blue Sky",
+       m_Description = "A light hairstyle, tied back with a bandana. The sand beneath my feet, the wide ocean is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314182,
+       m_Name = "Rena's Aqua Festa Another Hair - White Coral",
+       m_Description = "A light hairstyle, tied back with a bandana. The refreshing sound of the waves, the blue sky is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314183,
+       m_Name = "Rena's Aqua Festa Another Hair - Blue Sky",
+       m_Description = "A light hairstyle, tied back with a bandana. The sand beneath my feet, the wide ocean is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314184,
+       m_Name = "Raven's Aqua Festa Another Hair - White Coral",
+       m_Description = "A light hairstyle, tied back with a bandana. The refreshing sound of the waves, the blue sky is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314185,
+       m_Name = "Raven's Aqua Festa Another Hair - Blue Sky",
+       m_Description = "A light hairstyle, tied back with a bandana. The sand beneath my feet, the wide ocean is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314186,
+       m_Name = "Eve's Aqua Festa Another Hair - White Coral",
+       m_Description = "A light hairstyle, tied back with a bandana. The refreshing sound of the waves, the blue sky is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314187,
+       m_Name = "Eve's Aqua Festa Another Hair - Blue Sky",
+       m_Description = "A light hairstyle, tied back with a bandana. The sand beneath my feet, the wide ocean is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314190,
+       m_Name = "Ara's Aqua Festa Another Hair - White Coral",
+       m_Description = "A light hairstyle, tied back with a bandana. The refreshing sound of the waves, the blue sky is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314191,
+       m_Name = "Ara's Aqua Festa Another Hair - Blue Sky",
+       m_Description = "A light hairstyle, tied back with a bandana. The sand beneath my feet, the wide ocean is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314192,
+       m_Name = "Elesis's Aqua Festa Another Hair - White Coral",
+       m_Description = "A light hairstyle, tied back with a bandana. The refreshing sound of the waves, the blue sky is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314193,
+       m_Name = "Elesis's Aqua Festa Another Hair - Blue Sky",
+       m_Description = "A light hairstyle, tied back with a bandana. The sand beneath my feet, the wide ocean is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314194,
+       m_Name = "Add's Aqua Festa Another Hair - White Coral",
+       m_Description = "A light hairstyle, tied back with a bandana. The refreshing sound of the waves, the blue sky is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314195,
+       m_Name = "Add's Aqua Festa Another Hair - Blue Sky",
+       m_Description = "A light hairstyle, tied back with a bandana. The sand beneath my feet, the wide ocean is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314196,
+       m_Name = "Lu's Aqua Festa Another Hair - White Coral",
+       m_Description = "A light hairstyle, tied back with a bandana. The refreshing sound of the waves, the blue sky is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314197,
+       m_Name = "Lu's Aqua Festa Another Hair - Blue Sky",
+       m_Description = "A light hairstyle, tied back with a bandana. The sand beneath my feet, the wide ocean is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314198,
+       m_Name = "Ciel's Aqua Festa Another Hair - White Coral",
+       m_Description = "A light hairstyle, tied back with a bandana. The refreshing sound of the waves, the blue sky is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314199,
+       m_Name = "Ciel's Aqua Festa Another Hair - Blue Sky",
+       m_Description = "A light hairstyle, tied back with a bandana. The sand beneath my feet, the wide ocean is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314200,
+       m_Name = "Rose's Aqua Festa Another Hair - White Coral",
+       m_Description = "A light hairstyle, tied back with a bandana. The refreshing sound of the waves, the blue sky is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314201,
+       m_Name = "Rose's Aqua Festa Another Hair - Blue Sky",
+       m_Description = "A light hairstyle, tied back with a bandana. The sand beneath my feet, the wide ocean is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314204,
+       m_Name = "Laby's Aqua Festa Another Hair - White Coral",
+       m_Description = "A light hairstyle, tied back with a bandana. The refreshing sound of the waves, the blue sky is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 314205,
+       m_Name = "Laby's Aqua Festa Another Hair - Blue Sky",
+       m_Description = "A light hairstyle, tied back with a bandana. The sand beneath my feet, the wide ocean is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 315179,
+       m_Name = "Eligos Top Piece (Elsword)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 315189,
+       m_Name = "Eligos Top Piece (Aisha)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 315199,
+       m_Name = "Eligos Top Piece (Rena)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 315209,
+       m_Name = "Eligos Top Piece (Raven)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 315219,
+       m_Name = "Eligos Top Piece (Eve)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 315229,
+       m_Name = "Eligos Top Piece (Chung)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 315239,
+       m_Name = "Eligos Top Piece (Ara)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 315249,
+       m_Name = "Eligos Top Piece (Elesis)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 315259,
+       m_Name = "Eligos Top Piece (Add)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 315269,
+       m_Name = "Eligos Top Piece (Lu)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 315279,
+       m_Name = "Eligos Top Piece (Ciel)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 315289,
+       m_Name = "Eligos Top Piece (Rose)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 315299,
+       m_Name = "Eligos Top Piece (Ain)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 315309,
+       m_Name = "Eligos Top Piece (Laby)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 316930,
+       m_Name = "Nasod Battle Suit Bottom Piece (Noah)",
+       m_Description = "A battle suit that was created using the Nasod's Technologies. Protects the wearer while also unleashing their full potential.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 316957,
+       m_Name = "Horde of Darkness Top Piece (Noah)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 316987,
+       m_Name = "Celestial Master Galaxian Sickle (Noah)",
+       m_Description = "A weapon full of the galactic magic.\nThe galactic power can be a great help since there's always a danger lurking when you venture into an unknown star.\nThe Celestial Master, the first interstellar traveler, has named the weapon 'Galaxian' to thank the galaxy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 317349,
+       m_Name = "White Mass - Judgement Top Piece (Elsword)",
+       m_Description = "An attire fit for a different purpose. Not many are privileged to see its glory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 317376,
+       m_Name = "White Mass - Judgement Top Piece (Raven)",
+       m_Description = "An attire fit for a different purpose. Not many are privileged to see its glory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 317378,
+       m_Name = "White Mass - Judgement Gloves (Raven)",
+       m_Description = "Are these gloves to keep their hand clean, or to hide away the stain?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 317421,
+       m_Name = "White Mass - Judgement Top Piece (Add)",
+       m_Description = "An attire fit for a different purpose. Not many are privileged to see its glory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 317439,
+       m_Name = "White Mass - Judgement Top Piece (Ciel)",
+       m_Description = "An attire fit for a different purpose. Not many are privileged to see its glory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 317457,
+       m_Name = "White Mass - Judgement Top Piece (Ain)",
+       m_Description = "An attire fit for a different purpose. Not many are privileged to see its glory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 317466,
+       m_Name = "White Mass - Judgement Top Piece (Laby)",
+       m_Description = "An attire fit for a different purpose. Not many are privileged to see its glory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 317801,
+       m_Name = "Eligos Top Piece (Noah)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318070,
+       m_Name = "Elsword's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318076,
+       m_Name = "Elsword's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318082,
+       m_Name = "Aisha's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318083,
+       m_Name = "Aisha's Colorful Bloom Bottom Piece - Color Pop",
+       m_Description = "A sporty bottom piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318088,
+       m_Name = "Aisha's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318089,
+       m_Name = "Aisha's Colorful Bloom Bottom Piece - City Pop",
+       m_Description = "A sporty bottom piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318094,
+       m_Name = "Rena's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318095,
+       m_Name = "Rena's Colorful Bloom Bottom Piece - Color Pop",
+       m_Description = "A sporty bottom piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318100,
+       m_Name = "Rena's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318101,
+       m_Name = "Rena's Colorful Bloom Bottom Piece - City Pop",
+       m_Description = "A sporty bottom piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318106,
+       m_Name = "Raven's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318112,
+       m_Name = "Raven's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318118,
+       m_Name = "Eve's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318119,
+       m_Name = "Eve's Colorful Bloom Bottom Piece - Color Pop",
+       m_Description = "A sporty bottom piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318124,
+       m_Name = "Eve's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318125,
+       m_Name = "Eve's Colorful Bloom Bottom Piece - City Pop",
+       m_Description = "A sporty bottom piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318130,
+       m_Name = "Chung's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318136,
+       m_Name = "Chung's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318142,
+       m_Name = "Ara's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318143,
+       m_Name = "Ara's Colorful Bloom Bottom Piece - Color Pop",
+       m_Description = "A sporty bottom piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318148,
+       m_Name = "Ara's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318149,
+       m_Name = "Ara's Colorful Bloom Bottom Piece - City Pop",
+       m_Description = "A sporty bottom piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318154,
+       m_Name = "Elesis's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318155,
+       m_Name = "Elesis's Colorful Bloom Bottom Piece - Color Pop",
+       m_Description = "A sporty bottom piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318160,
+       m_Name = "Elesis's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318161,
+       m_Name = "Elesis's Colorful Bloom Bottom Piece - City Pop",
+       m_Description = "A sporty bottom piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318166,
+       m_Name = "Add's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318172,
+       m_Name = "Add's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318178,
+       m_Name = "Lu's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318179,
+       m_Name = "Lu's Colorful Bloom Bottom Piece - Color Pop",
+       m_Description = "A sporty bottom piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318184,
+       m_Name = "Lu's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318185,
+       m_Name = "Lu's Colorful Bloom Bottom Piece - City Pop",
+       m_Description = "A sporty bottom piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318190,
+       m_Name = "Ciel's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318196,
+       m_Name = "Ciel's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318201,
+       m_Name = "Rose's Colorful Bloom Guns - Color Pop",
+       m_Description = "A selfie stick that allows you to take pictures of flowers that shine in iridescent light of spring colors. It shines brilliantly from skylight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318202,
+       m_Name = "Rose's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318203,
+       m_Name = "Rose's Colorful Bloom Bottom Piece - Color Pop",
+       m_Description = "A sporty bottom piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318207,
+       m_Name = "Rose's Colorful Bloom Guns - City Pop",
+       m_Description = "A selfie stick that allows you to take pictures of flowers that shine in iridescent city lights. It shines brilliantly from city light.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318208,
+       m_Name = "Rose's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318209,
+       m_Name = "Rose's Colorful Bloom Bottom Piece - City Pop",
+       m_Description = "A sporty bottom piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318214,
+       m_Name = "Ain's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318220,
+       m_Name = "Ain's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318226,
+       m_Name = "Laby's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318227,
+       m_Name = "Laby's Colorful Bloom Bottom Piece - Color Pop",
+       m_Description = "A sporty bottom piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318232,
+       m_Name = "Laby's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318233,
+       m_Name = "Laby's Colorful Bloom Bottom Piece - City Pop",
+       m_Description = "A sporty bottom piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318238,
+       m_Name = "Noah's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318244,
+       m_Name = "Noah's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318865,
+       m_Name = "Noah's Elternal Wedding Top Piece- White",
+       m_Description = "A costume specially made to bless matches made in heaven.\nWhenever someone wears this costume, their lover's love will deepen.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318866,
+       m_Name = "Noah's Elternal Wedding Bottom Piece- White",
+       m_Description = "A costume specially made to bless matches made in heaven.\nWhenever someone wears this costume, their lover's love will deepen.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318872,
+       m_Name = "Noah's Elternal Wedding Top Piece - Purple Black",
+       m_Description = "A costume specially made to bless matches made in heaven.\nWhenever someone wears this costume, their lover's love will deepen.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318873,
+       m_Name = "Noah's Elternal Wedding Bottom Piece - Purple Black",
+       m_Description = "A costume specially made to bless matches made in heaven.\nWhenever someone wears this costume, their lover's love will deepen.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318883,
+       m_Name = "Elsword's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318889,
+       m_Name = "Elsword's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318895,
+       m_Name = "Aisha's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318896,
+       m_Name = "Aisha's Antique Library Bottom Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318901,
+       m_Name = "Aisha's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318902,
+       m_Name = "Aisha's Antique Library Bottom Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318907,
+       m_Name = "Rena's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318908,
+       m_Name = "Rena's Antique Library Bottom Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318913,
+       m_Name = "Rena's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318914,
+       m_Name = "Rena's Antique Library Bottom Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318919,
+       m_Name = "Raven's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318925,
+       m_Name = "Raven's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318931,
+       m_Name = "Eve's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318932,
+       m_Name = "Eve's Antique Library Bottom Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318937,
+       m_Name = "Eve's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318938,
+       m_Name = "Eve's Antique Library Bottom Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318943,
+       m_Name = "Chung's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318949,
+       m_Name = "Chung's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318955,
+       m_Name = "Ara's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318956,
+       m_Name = "Ara's Antique Library Bottom Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318961,
+       m_Name = "Ara's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318962,
+       m_Name = "Ara's Antique Library Bottom Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318967,
+       m_Name = "Elesis's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318968,
+       m_Name = "Elesis's Antique Library Bottom Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318973,
+       m_Name = "Elesis's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318974,
+       m_Name = "Elesis's Antique Library Bottom Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318979,
+       m_Name = "Add's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318985,
+       m_Name = "Add's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318991,
+       m_Name = "Lu's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318992,
+       m_Name = "Lu's Antique Library Bottom Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318997,
+       m_Name = "Lu's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 318998,
+       m_Name = "Lu's Antique Library Bottom Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319003,
+       m_Name = "Ciel's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319009,
+       m_Name = "Ciel's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319015,
+       m_Name = "Rose's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319016,
+       m_Name = "Rose's Antique Library Bottom Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319021,
+       m_Name = "Rose's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319022,
+       m_Name = "Rose's Antique Library Bottom Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319027,
+       m_Name = "Ain's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319033,
+       m_Name = "Ain's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319039,
+       m_Name = "Laby's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319040,
+       m_Name = "Laby's Antique Library Bottom Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319045,
+       m_Name = "Laby's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319046,
+       m_Name = "Laby's Antique Library Bottom Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319051,
+       m_Name = "Noah's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319057,
+       m_Name = "Noah's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319255,
+       m_Name = "Rosa Lethe Top Piece (Chung)",
+       m_Description = "A dancer's top piece that shines the light of the soul. The red sleeves waves and paints the final night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319282,
+       m_Name = "Rosa Lethe Top Piece (Add)",
+       m_Description = "A dancer's top piece that shines the light of the soul. The red sleeves waves and paints the final night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319345,
+       m_Name = "Noah's Blossom Bird Top Piece - Garden Party",
+       m_Description = "A graceful top piece that allows you to be the center of the party.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319347,
+       m_Name = "Noah's Blossom Bird Gloves - Garden Party",
+       m_Description = "Fancy gloves that allows you to be the center of the party.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319348,
+       m_Name = "Noah's Blossom Bird Shoes - Garden Party",
+       m_Description = "Shiny Shoes that allows you to be the center of the party.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319351,
+       m_Name = "Noah's Blossom Bird Top Piece - Evening Party",
+       m_Description = "A graceful top piece that allows you to be the center of the party.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319353,
+       m_Name = "Noah's Blossom Bird Gloves - Evening Party",
+       m_Description = "Fancy gloves that allows you to be the center of the party.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319354,
+       m_Name = "Noah's Blossom Bird Shoes - Evening Party",
+       m_Description = "Shiny Shoes that allows you to be the center of the party.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319373,
+       m_Name = "Elsword's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319374,
+       m_Name = "Elsword's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319379,
+       m_Name = "Elsword's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319380,
+       m_Name = "Elsword's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319385,
+       m_Name = "Aisha's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319386,
+       m_Name = "Aisha's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319391,
+       m_Name = "Aisha's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319392,
+       m_Name = "Aisha's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319397,
+       m_Name = "Rena's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319398,
+       m_Name = "Rena's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319403,
+       m_Name = "Rena's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319404,
+       m_Name = "Rena's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319409,
+       m_Name = "Raven's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319410,
+       m_Name = "Raven's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319415,
+       m_Name = "Raven's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319416,
+       m_Name = "Raven's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319421,
+       m_Name = "Eve's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319422,
+       m_Name = "Eve's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319427,
+       m_Name = "Eve's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319428,
+       m_Name = "Eve's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319433,
+       m_Name = "Chung's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319434,
+       m_Name = "Chung's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319439,
+       m_Name = "Chung's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319440,
+       m_Name = "Chung's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319445,
+       m_Name = "Ara's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319446,
+       m_Name = "Ara's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319451,
+       m_Name = "Ara's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319452,
+       m_Name = "Ara's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319457,
+       m_Name = "Elesis's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319458,
+       m_Name = "Elesis's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319463,
+       m_Name = "Elesis's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319464,
+       m_Name = "Elesis's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319469,
+       m_Name = "Add's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319470,
+       m_Name = "Add's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319475,
+       m_Name = "Add's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319476,
+       m_Name = "Add's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319481,
+       m_Name = "Lu's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319482,
+       m_Name = "Lu's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319487,
+       m_Name = "Lu's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319488,
+       m_Name = "Lu's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319493,
+       m_Name = "Ciel's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319494,
+       m_Name = "Ciel's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319499,
+       m_Name = "Ciel's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319500,
+       m_Name = "Ciel's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319505,
+       m_Name = "Rose's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319506,
+       m_Name = "Rose's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319511,
+       m_Name = "Rose's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319512,
+       m_Name = "Rose's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319517,
+       m_Name = "Ain's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319518,
+       m_Name = "Ain's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319523,
+       m_Name = "Ain's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319524,
+       m_Name = "Ain's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319529,
+       m_Name = "Laby's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319530,
+       m_Name = "Laby's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319535,
+       m_Name = "Laby's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319536,
+       m_Name = "Laby's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319683,
+       m_Name = "Noah's Aqua Festa Top Piece - White Coral",
+       m_Description = "A light top piece, perfect for enjoying a cool summer break. The refreshing sound of the waves, the blue sky is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319689,
+       m_Name = "Noah's Aqua Festa Top Piece - Blue Sky",
+       m_Description = "A light top piece, perfect for enjoying a cool summer break. The sand beneath my feet, the wide ocean is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319694,
+       m_Name = "Noah's Aqua Festa Another Hair - White Coral",
+       m_Description = "A light hairstyle, tied back with a bandana. The refreshing sound of the waves, the blue sky is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319695,
+       m_Name = "Noah's Aqua Festa Another Hair - Blue Sky",
+       m_Description = "A light hairstyle, tied back with a bandana. The sand beneath my feet, the wide ocean is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319702,
+       m_Name = "Elsword's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319708,
+       m_Name = "Elsword's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319714,
+       m_Name = "Aisha's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319720,
+       m_Name = "Aisha's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319726,
+       m_Name = "Rena's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319732,
+       m_Name = "Rena's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319738,
+       m_Name = "Raven's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319744,
+       m_Name = "Raven's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319750,
+       m_Name = "Eve's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319756,
+       m_Name = "Eve's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319762,
+       m_Name = "Chung's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319768,
+       m_Name = "Chung's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319774,
+       m_Name = "Ara's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319780,
+       m_Name = "Ara's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319786,
+       m_Name = "Elesis's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319792,
+       m_Name = "Elesis's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319798,
+       m_Name = "Add's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319804,
+       m_Name = "Add's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319810,
+       m_Name = "Lu's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319816,
+       m_Name = "Lu's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319822,
+       m_Name = "Ciel's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319828,
+       m_Name = "Ciel's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319834,
+       m_Name = "Rose's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319840,
+       m_Name = "Rose's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319846,
+       m_Name = "Ain's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319852,
+       m_Name = "Ain's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319858,
+       m_Name = "Laby's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319864,
+       m_Name = "Laby's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319870,
+       m_Name = "Noah's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 319876,
+       m_Name = "Noah's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320120,
+       m_Name = "Thanatos - Death Instinct Bottom Piece (Noah)",
+       m_Description = "An armor that is enchanted with the power of Thanatos, God of Death. Covers the wearer in an aura of doom and suffering.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320149,
+       m_Name = "Elsword's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320155,
+       m_Name = "Elsword's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320161,
+       m_Name = "Aisha's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320162,
+       m_Name = "Aisha's Sunshine Week Bottom Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white bottom piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320167,
+       m_Name = "Aisha's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320168,
+       m_Name = "Aisha's Sunshine Week Bottom Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black bottom piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320173,
+       m_Name = "Rena's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320174,
+       m_Name = "Rena's Sunshine Week Bottom Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white bottom piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320179,
+       m_Name = "Rena's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320180,
+       m_Name = "Rena's Sunshine Week Bottom Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black bottom piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320185,
+       m_Name = "Raven's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320191,
+       m_Name = "Raven's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320197,
+       m_Name = "Eve's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320198,
+       m_Name = "Eve's Sunshine Week Bottom Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white bottom piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320203,
+       m_Name = "Eve's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320204,
+       m_Name = "Eve's Sunshine Week Bottom Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black bottom piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320209,
+       m_Name = "Chung's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320215,
+       m_Name = "Chung's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320221,
+       m_Name = "Ara's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320222,
+       m_Name = "Ara's Sunshine Week Bottom Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white bottom piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320227,
+       m_Name = "Ara's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320228,
+       m_Name = "Ara's Sunshine Week Bottom Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black bottom piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320233,
+       m_Name = "Elesis's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320234,
+       m_Name = "Elesis's Sunshine Week Bottom Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white bottom piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320239,
+       m_Name = "Elesis's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320240,
+       m_Name = "Elesis's Sunshine Week Bottom Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black bottom piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320245,
+       m_Name = "Add's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320251,
+       m_Name = "Add's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320257,
+       m_Name = "Lu's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320258,
+       m_Name = "Lu's Sunshine Week Bottom Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white bottom piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320263,
+       m_Name = "Lu's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320264,
+       m_Name = "Lu's Sunshine Week Bottom Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black bottom piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320269,
+       m_Name = "Ciel's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320275,
+       m_Name = "Ciel's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320281,
+       m_Name = "Rose's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320282,
+       m_Name = "Rose's Sunshine Week Bottom Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white bottom piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320287,
+       m_Name = "Rose's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320288,
+       m_Name = "Rose's Sunshine Week Bottom Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black bottom piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320293,
+       m_Name = "Ain's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320299,
+       m_Name = "Ain's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320305,
+       m_Name = "Laby's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320306,
+       m_Name = "Laby's Sunshine Week Bottom Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white bottom piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320311,
+       m_Name = "Laby's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320312,
+       m_Name = "Laby's Sunshine Week Bottom Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black bottom piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320317,
+       m_Name = "Noah's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320323,
+       m_Name = "Noah's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320420,
+       m_Name = "Noah's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320428,
+       m_Name = "Noah's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320639,
+       m_Name = "Elsword's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320645,
+       m_Name = "Elsword's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320651,
+       m_Name = "Aisha's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320657,
+       m_Name = "Aisha's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320663,
+       m_Name = "Rena's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320669,
+       m_Name = "Rena's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320675,
+       m_Name = "Raven's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320681,
+       m_Name = "Raven's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320687,
+       m_Name = "Eve's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320693,
+       m_Name = "Eve's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320699,
+       m_Name = "Chung's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320705,
+       m_Name = "Chung's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320711,
+       m_Name = "Ara's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320717,
+       m_Name = "Ara's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320723,
+       m_Name = "Elesis's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320729,
+       m_Name = "Elesis's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320735,
+       m_Name = "Add's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320741,
+       m_Name = "Add's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320747,
+       m_Name = "Lu's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320753,
+       m_Name = "Lu's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320759,
+       m_Name = "Ciel's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320765,
+       m_Name = "Ciel's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320771,
+       m_Name = "Rose's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320777,
+       m_Name = "Rose's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320783,
+       m_Name = "Ain's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320789,
+       m_Name = "Ain's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320795,
+       m_Name = "Laby's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320801,
+       m_Name = "Laby's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320807,
+       m_Name = "Noah's Gentle Chamberlain Top Piece - Adella Black",
+       m_Description = "A top piece for a chamberlain with smooth manners. Let's go out perfectly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320813,
+       m_Name = "Noah's Gentle Chamberlain Top Piece - Elise Blue",
+       m_Description = "A top piece for a chamberlain with well manners. Let's go out neatly dressed.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320986,
+       m_Name = "Eligos (White) Top Piece (Elsword)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 320996,
+       m_Name = "Eligos (White) Top Piece (Aisha)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321006,
+       m_Name = "Eligos (White) Top Piece (Rena)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321016,
+       m_Name = "Eligos (White) Top Piece (Raven)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321026,
+       m_Name = "Eligos (White) Top Piece (Eve)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321036,
+       m_Name = "Eligos (White) Top Piece (Chung)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321046,
+       m_Name = "Eligos (White) Top Piece (Ara)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321056,
+       m_Name = "Eligos (White) Top Piece (Elesis)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321066,
+       m_Name = "Eligos (White) Top Piece (Add)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321076,
+       m_Name = "Eligos (White) Top Piece (Lu)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321086,
+       m_Name = "Eligos (White) Top Piece (Ciel)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321096,
+       m_Name = "Eligos (White) Top Piece (Rose)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321106,
+       m_Name = "Eligos (White) Top Piece (Ain)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321116,
+       m_Name = "Eligos (White) Top Piece (Laby)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321126,
+       m_Name = "Eligos (White) Top Piece (Noah)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321192,
+       m_Name = "Elsword's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321198,
+       m_Name = "Elsword's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321204,
+       m_Name = "Aisha's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321205,
+       m_Name = "Aisha's Street Skater Bottom Piece - B&W",
+       m_Description = "Cool outdoor bottom piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321210,
+       m_Name = "Aisha's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321211,
+       m_Name = "Aisha's Street Skater Bottom Piece - Navy",
+       m_Description = "Chic outdoor bottom piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321216,
+       m_Name = "Rena's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321217,
+       m_Name = "Rena's Street Skater Bottom Piece - B&W",
+       m_Description = "Cool outdoor bottom piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321222,
+       m_Name = "Rena's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321223,
+       m_Name = "Rena's Street Skater Bottom Piece - Navy",
+       m_Description = "Chic outdoor bottom piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321228,
+       m_Name = "Raven's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321234,
+       m_Name = "Raven's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321240,
+       m_Name = "Eve's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321241,
+       m_Name = "Eve's Street Skater Bottom Piece - B&W",
+       m_Description = "Cool outdoor bottom piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321246,
+       m_Name = "Eve's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321247,
+       m_Name = "Eve's Street Skater Bottom Piece - Navy",
+       m_Description = "Chic outdoor bottom piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321252,
+       m_Name = "Chung's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321258,
+       m_Name = "Chung's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321264,
+       m_Name = "Ara's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321265,
+       m_Name = "Ara's Street Skater Bottom Piece - B&W",
+       m_Description = "Cool outdoor bottom piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321270,
+       m_Name = "Ara's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321271,
+       m_Name = "Ara's Street Skater Bottom Piece - Navy",
+       m_Description = "Chic outdoor bottom piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321276,
+       m_Name = "Elesis's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321277,
+       m_Name = "Elesis's Street Skater Bottom Piece - B&W",
+       m_Description = "Cool outdoor bottom piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321282,
+       m_Name = "Elesis's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321283,
+       m_Name = "Elesis's Street Skater Bottom Piece - Navy",
+       m_Description = "Chic outdoor bottom piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321288,
+       m_Name = "Add's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321294,
+       m_Name = "Add's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321300,
+       m_Name = "Lu's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321301,
+       m_Name = "Lu's Street Skater Bottom Piece - B&W",
+       m_Description = "Cool outdoor bottom piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321306,
+       m_Name = "Lu's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321307,
+       m_Name = "Lu's Street Skater Bottom Piece - Navy",
+       m_Description = "Chic outdoor bottom piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321312,
+       m_Name = "Ciel's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321318,
+       m_Name = "Ciel's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321324,
+       m_Name = "Rose's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321325,
+       m_Name = "Rose's Street Skater Bottom Piece - B&W",
+       m_Description = "Cool outdoor bottom piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321330,
+       m_Name = "Rose's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321331,
+       m_Name = "Rose's Street Skater Bottom Piece - Navy",
+       m_Description = "Chic outdoor bottom piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321336,
+       m_Name = "Ain's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321342,
+       m_Name = "Ain's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321348,
+       m_Name = "Laby's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321349,
+       m_Name = "Laby's Street Skater Bottom Piece - B&W",
+       m_Description = "Cool outdoor bottom piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321354,
+       m_Name = "Laby's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321355,
+       m_Name = "Laby's Street Skater Bottom Piece - Navy",
+       m_Description = "Chic outdoor bottom piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321360,
+       m_Name = "Noah's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321366,
+       m_Name = "Noah's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321477,
+       m_Name = "Noah's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321478,
+       m_Name = "Noah's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321483,
+       m_Name = "Noah's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321484,
+       m_Name = "Noah's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321584,
+       m_Name = "Salvatore Ventus Bottom Piece (Noah)",
+       m_Description = "A bottom piece which belonged to the cold wind, Ventus.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321588,
+       m_Name = "Salvatore Ventus Wings Feather (Noah)",
+       m_Description = "Wings Feather which belonged to the cold wind, Ventus.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321611,
+       m_Name = "Elsword's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321617,
+       m_Name = "Elsword's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321623,
+       m_Name = "Aisha's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321624,
+       m_Name = "Aisha's Midnight Witch Bottom Piece - Night",
+       m_Description = "A bottom piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321629,
+       m_Name = "Aisha's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321630,
+       m_Name = "Aisha's Midnight Witch Bottom Piece - Dawn",
+       m_Description = "A bottom piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321635,
+       m_Name = "Rena's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321636,
+       m_Name = "Rena's Midnight Witch Bottom Piece - Night",
+       m_Description = "A bottom piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321641,
+       m_Name = "Rena's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321642,
+       m_Name = "Rena's Midnight Witch Bottom Piece - Dawn",
+       m_Description = "A bottom piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321647,
+       m_Name = "Raven's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321653,
+       m_Name = "Raven's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321659,
+       m_Name = "Eve's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321660,
+       m_Name = "Eve's Midnight Witch Bottom Piece - Night",
+       m_Description = "A bottom piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321665,
+       m_Name = "Eve's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321666,
+       m_Name = "Eve's Midnight Witch Bottom Piece - Dawn",
+       m_Description = "A bottom piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321671,
+       m_Name = "Chung's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321677,
+       m_Name = "Chung's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321683,
+       m_Name = "Ara's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321684,
+       m_Name = "Ara's Midnight Witch Bottom Piece - Night",
+       m_Description = "A bottom piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321689,
+       m_Name = "Ara's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321690,
+       m_Name = "Ara's Midnight Witch Bottom Piece - Dawn",
+       m_Description = "A bottom piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321695,
+       m_Name = "Elesis's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321696,
+       m_Name = "Elesis's Midnight Witch Bottom Piece - Night",
+       m_Description = "A bottom piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321701,
+       m_Name = "Elesis's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321702,
+       m_Name = "Elesis's Midnight Witch Bottom Piece - Dawn",
+       m_Description = "A bottom piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321707,
+       m_Name = "Add's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321713,
+       m_Name = "Add's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321719,
+       m_Name = "Lu's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321720,
+       m_Name = "Lu's Midnight Witch Bottom Piece - Night",
+       m_Description = "A bottom piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321725,
+       m_Name = "Lu's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321726,
+       m_Name = "Lu's Midnight Witch Bottom Piece - Dawn",
+       m_Description = "A bottom piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321731,
+       m_Name = "Ciel's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321737,
+       m_Name = "Ciel's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321743,
+       m_Name = "Rose's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321744,
+       m_Name = "Rose's Midnight Witch Bottom Piece - Night",
+       m_Description = "A bottom piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321749,
+       m_Name = "Rose's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321750,
+       m_Name = "Rose's Midnight Witch Bottom Piece - Dawn",
+       m_Description = "A bottom piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321755,
+       m_Name = "Ain's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321761,
+       m_Name = "Ain's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321767,
+       m_Name = "Laby's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321768,
+       m_Name = "Laby's Midnight Witch Bottom Piece - Night",
+       m_Description = "A bottom piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321773,
+       m_Name = "Laby's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321774,
+       m_Name = "Laby's Midnight Witch Bottom Piece - Dawn",
+       m_Description = "A bottom piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321779,
+       m_Name = "Noah's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321785,
+       m_Name = "Noah's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 321912,
+       m_Name = "Henir - Lord of Time and Space Bottom Piece (Noah)",
+       m_Description = "An attire for the one who has conquered time and space.\nThe wearer will awaken a new strength.\nSpace-time is limitless. How much power will you conquer? -Glave- ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322017,
+       m_Name = "Agent Nous Claw (Lu)",
+       m_Description = "A weapon created for Aurora's special forces. It's a culmination of Nous technology optimized for missions in the bitter cold climate.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322107,
+       m_Name = "Elsword's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322113,
+       m_Name = "Elsword's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322119,
+       m_Name = "Aisha's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322120,
+       m_Name = "Aisha's Chic Leopard Bottom Piece - Wild",
+       m_Description = "A bottom piece of a beast dark as night. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322125,
+       m_Name = "Aisha's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322126,
+       m_Name = "Aisha's Chic Leopard Bottom Piece - Cynical",
+       m_Description = "A bottom piece for a beast as bright as day. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322131,
+       m_Name = "Rena's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322132,
+       m_Name = "Rena's Chic Leopard Bottom Piece - Wild",
+       m_Description = "A bottom piece of a beast dark as night. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322137,
+       m_Name = "Rena's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322138,
+       m_Name = "Rena's Chic Leopard Bottom Piece - Cynical",
+       m_Description = "A bottom piece for a beast as bright as day. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322143,
+       m_Name = "Raven's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322149,
+       m_Name = "Raven's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322155,
+       m_Name = "Eve's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322156,
+       m_Name = "Eve's Chic Leopard Bottom Piece - Wild",
+       m_Description = "A bottom piece of a beast dark as night. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322161,
+       m_Name = "Eve's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322162,
+       m_Name = "Eve's Chic Leopard Bottom Piece - Cynical",
+       m_Description = "A bottom piece for a beast as bright as day. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322167,
+       m_Name = "Chung's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322173,
+       m_Name = "Chung's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322179,
+       m_Name = "Ara's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322180,
+       m_Name = "Ara's Chic Leopard Bottom Piece - Wild",
+       m_Description = "A bottom piece of a beast dark as night. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322185,
+       m_Name = "Ara's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322186,
+       m_Name = "Ara's Chic Leopard Bottom Piece - Cynical",
+       m_Description = "A bottom piece for a beast as bright as day. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322191,
+       m_Name = "Elesis's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322192,
+       m_Name = "Elesis's Chic Leopard Bottom Piece - Wild",
+       m_Description = "A bottom piece of a beast dark as night. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322197,
+       m_Name = "Elesis's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322198,
+       m_Name = "Elesis's Chic Leopard Bottom Piece - Cynical",
+       m_Description = "A bottom piece for a beast as bright as day. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322203,
+       m_Name = "Add's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322209,
+       m_Name = "Add's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322215,
+       m_Name = "Lu's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322216,
+       m_Name = "Lu's Chic Leopard Bottom Piece - Wild",
+       m_Description = "A bottom piece of a beast dark as night. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322221,
+       m_Name = "Lu's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322222,
+       m_Name = "Lu's Chic Leopard Bottom Piece - Cynical",
+       m_Description = "A bottom piece for a beast as bright as day. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322227,
+       m_Name = "Ciel's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322233,
+       m_Name = "Ciel's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322239,
+       m_Name = "Rose's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322240,
+       m_Name = "Rose's Chic Leopard Bottom Piece - Wild",
+       m_Description = "A bottom piece of a beast dark as night. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322245,
+       m_Name = "Rose's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322246,
+       m_Name = "Rose's Chic Leopard Bottom Piece - Cynical",
+       m_Description = "A bottom piece for a beast as bright as day. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322251,
+       m_Name = "Ain's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322257,
+       m_Name = "Ain's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322263,
+       m_Name = "Laby's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322264,
+       m_Name = "Laby's Chic Leopard Bottom Piece - Wild",
+       m_Description = "A bottom piece of a beast dark as night. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322269,
+       m_Name = "Laby's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322270,
+       m_Name = "Laby's Chic Leopard Bottom Piece - Cynical",
+       m_Description = "A bottom piece for a beast as bright as day. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322275,
+       m_Name = "Noah's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 322281,
+       m_Name = "Noah's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 323454,
+       m_Name = "Apostolos Claw (Lu)",
+       m_Description = "A weapon with the power and will of the gods. No one can defy the silent, but absolute prophecy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 323858,
+       m_Name = "Lu's Orange Puppy Coat",
+       m_Description = "An orange coat that resembles a cute fluffy puppy. Let's go on a walk!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324333,
+       m_Name = "Archpriest - Leader of Light Top Piece (Noah)",
+       m_Description = "When the priest's divine power reaches it's peak, the holy aura of light illuminates. The light is a blessing and gives the equipment powerful energy.\nThey have the responsibility to bring peace in the name of the Leader of Light. As their reputation became widespread, people began to praise them, bestowing the title of 'Archpriest'.\n\n-'The Original Archpriest'",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324334,
+       m_Name = "Archpriest - Leader of Light Bottom Piece (Noah)",
+       m_Description = "When the priest's divine power reaches it's peak, the holy aura of light illuminates. The light is a blessing and gives the equipment powerful energy.\nThey have the responsibility to bring peace in the name of the Leader of Light. As their reputation became widespread, people began to praise them, bestowing the title of 'Archpriest'.\n\n-'The Original Archpriest'",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324485,
+       m_Name = "Rose's Joy Duck Park Guns - Early Bird Pass",
+       m_Description = "Sweet ice cream that reminds you of a soft fluffy duck!\nAh! So you can get stamps from each area! I must collect all the stamps!\nZero, map out the most efficient route!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324491,
+       m_Name = "Rose's Joy Duck Park Guns - Night Owl Pass",
+       m_Description = "Sweet ice cream that reminds you of a soft fluffy duck!\nAh! So you can get stamps from each area! I must collect all the stamps!\nZero, map out the most efficient route!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324638,
+       m_Name = "Ocean Pearl Top Piece (Elsword)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324647,
+       m_Name = "Ocean Pearl Top Piece (Aisha)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324656,
+       m_Name = "Ocean Pearl Top Piece (Rena)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324665,
+       m_Name = "Ocean Pearl Top Piece (Raven)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324674,
+       m_Name = "Ocean Pearl Top Piece (Eve)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324683,
+       m_Name = "Ocean Pearl Top Piece (Chung)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324692,
+       m_Name = "Ocean Pearl Top Piece (Ara)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324701,
+       m_Name = "Ocean Pearl Top Piece (Elesis)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324710,
+       m_Name = "Ocean Pearl Top Piece (Add)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324719,
+       m_Name = "Ocean Pearl Top Piece (Lu)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324728,
+       m_Name = "Ocean Pearl Top Piece (Ciel)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324737,
+       m_Name = "Ocean Pearl Top Piece (Rose)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324746,
+       m_Name = "Ocean Pearl Top Piece (Ain)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324755,
+       m_Name = "Ocean Pearl Top Piece (Laby)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 324764,
+       m_Name = "Ocean Pearl Top Piece (Noah)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326096,
+       m_Name = "Lu's Urban Summer-Holic Claw - Midnight",
+       m_Description = "The claw that contains the chic night view of the city. It's so sophisticated!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326102,
+       m_Name = "Lu's Urban Summer-Holic Claw - Midday",
+       m_Description = "The claw that contains the splendid day view of the city. This summer is also fantastic!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326314,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Elsword)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326323,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Aisha)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326332,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Rena)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326341,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Raven)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326350,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Eve)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326359,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Chung)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326368,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Ara)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326377,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Elesis)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326386,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Add)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326395,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Lu)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326404,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Ciel)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326413,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Rose)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326422,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Ain)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326431,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Laby)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326440,
+       m_Name = "Horde of Darkness (Crimson) Top Piece (Noah)",
+       m_Description = "Sovereign's top piece embraided with darkness. The crimson robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 326762,
+       m_Name = "Evil Tracer - Variant Titania Sickle (Noah)",
+       m_Description = "A weapon that embodies Variant Titania. It is sealed with Variant Titania's energy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327117,
+       m_Name = "Flos Magica Top Piece (Elsword)",
+       m_Description = "Top piece of the magician taking care of the rose garden. The black rose decorating the midnight robes symbolizes farewell.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327126,
+       m_Name = "Flos Magica Top Piece (Aisha)",
+       m_Description = "Top Piece of the witch taking care of the rose garden. The pink rose decorating the pure white robes symbolizes love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327135,
+       m_Name = "Flos Magica Top Piece (Rena)",
+       m_Description = "Top Piece of the witch taking care of the rose garden. The pink rose decorating the pure white robes symbolizes love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327144,
+       m_Name = "Flos Magica Top Piece (Raven)",
+       m_Description = "Top piece of the magician taking care of the rose garden. The black rose decorating the midnight robes symbolizes farewell.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327153,
+       m_Name = "Flos Magica Top Piece (Eve)",
+       m_Description = "Top Piece of the witch taking care of the rose garden. The pink rose decorating the pure white robes symbolizes love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327162,
+       m_Name = "Flos Magica Top Piece (Chung)",
+       m_Description = "Top piece of the magician taking care of the rose garden. The black rose decorating the midnight robes symbolizes farewell.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327171,
+       m_Name = "Flos Magica Top Piece (Ara)",
+       m_Description = "Top Piece of the witch taking care of the rose garden. The pink rose decorating the pure white robes symbolizes love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327180,
+       m_Name = "Flos Magica Top Piece (Elesis)",
+       m_Description = "Top Piece of the witch taking care of the rose garden. The pink rose decorating the pure white robes symbolizes love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327189,
+       m_Name = "Flos Magica Top Piece (Add)",
+       m_Description = "Top piece of the magician taking care of the rose garden. The black rose decorating the midnight robes symbolizes farewell.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327198,
+       m_Name = "Flos Magica Top Piece (Lu)",
+       m_Description = "Top Piece of the witch taking care of the rose garden. The pink rose decorating the pure white robes symbolizes love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327207,
+       m_Name = "Flos Magica Top Piece (Ciel)",
+       m_Description = "Top piece of the magician taking care of the rose garden. The black rose decorating the midnight robes symbolizes farewell.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327216,
+       m_Name = "Flos Magica Top Piece (Rose)",
+       m_Description = "Top Piece of the witch taking care of the rose garden. The pink rose decorating the pure white robes symbolizes love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327225,
+       m_Name = "Flos Magica Top Piece (Ain)",
+       m_Description = "Top piece of the magician taking care of the rose garden. The black rose decorating the midnight robes symbolizes farewell.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327234,
+       m_Name = "Flos Magica Top Piece (Laby)",
+       m_Description = "Top Piece of the witch taking care of the rose garden. The pink rose decorating the pure white robes symbolizes love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327243,
+       m_Name = "Flos Magica Top Piece (Noah)",
+       m_Description = "Top piece of the magician taking care of the rose garden. The black rose decorating the midnight robes symbolizes farewell.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 327642,
+       m_Name = "Lapis Arbiter Sickle (Noah)",
+       m_Description = "A weapon imbued with the power of the ruler of gems. Iridescent light spreads blindingly.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329255,
+       m_Name = "Brilliant Knight Top Piece (Noah)",
+       m_Description = "Top Piece of a knight that answered the summoning call. It was created to abide by the code.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329849,
+       m_Name = "Elsword's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329851,
+       m_Name = "Aisha's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329853,
+       m_Name = "Rena's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329855,
+       m_Name = "Raven's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329857,
+       m_Name = "Eve's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329859,
+       m_Name = "Chung's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329861,
+       m_Name = "Ara's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329863,
+       m_Name = "Elesis's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329865,
+       m_Name = "Add's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329867,
+       m_Name = "Lu's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329869,
+       m_Name = "Ciel's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329871,
+       m_Name = "Rose's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329873,
+       m_Name = "Ain's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329875,
+       m_Name = "Laby's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 329877,
+       m_Name = "Noah's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330037,
+       m_Name = "Elsword's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330043,
+       m_Name = "Elsword's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330049,
+       m_Name = "Aisha's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330055,
+       m_Name = "Aisha's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330061,
+       m_Name = "Rena's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330067,
+       m_Name = "Rena's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330073,
+       m_Name = "Raven's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330079,
+       m_Name = "Raven's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330085,
+       m_Name = "Eve's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330091,
+       m_Name = "Eve's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330097,
+       m_Name = "Chung's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330103,
+       m_Name = "Chung's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330109,
+       m_Name = "Ara's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330115,
+       m_Name = "Ara's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330121,
+       m_Name = "Elesis's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330127,
+       m_Name = "Elesis's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330133,
+       m_Name = "Add's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330139,
+       m_Name = "Add's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330144,
+       m_Name = "Lu's Bitter Sweet Claw - Blooming",
+       m_Description = "A claw that taste like sweet love. You can also taste the kick of the cinnamon spice.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330145,
+       m_Name = "Lu's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330150,
+       m_Name = "Lu's Bitter Sweet Claw - Romantica",
+       m_Description = "A claw that taste like bitter memory. The scent of chocolate is sweet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330151,
+       m_Name = "Lu's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330157,
+       m_Name = "Ciel's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330163,
+       m_Name = "Ciel's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330169,
+       m_Name = "Rose's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330175,
+       m_Name = "Rose's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330181,
+       m_Name = "Ain's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330187,
+       m_Name = "Ain's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330193,
+       m_Name = "Laby's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330199,
+       m_Name = "Laby's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330205,
+       m_Name = "Noah's Bitter Sweet Top Piece - Blooming",
+       m_Description = "A bitter sweet top piece that matches perfectly with the start of sweet love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330211,
+       m_Name = "Noah's Bitter Sweet Top Piece - Romantica",
+       m_Description = "A bitter sweet top piece that matches perfectly with the thought of bitter memory.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330290,
+       m_Name = "Elsword's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330296,
+       m_Name = "Elsword's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330302,
+       m_Name = "Aisha's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330308,
+       m_Name = "Aisha's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330314,
+       m_Name = "Rena's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330320,
+       m_Name = "Rena's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330326,
+       m_Name = "Raven's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330332,
+       m_Name = "Raven's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330338,
+       m_Name = "Eve's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330344,
+       m_Name = "Eve's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330350,
+       m_Name = "Chung's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330356,
+       m_Name = "Chung's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330362,
+       m_Name = "Ara's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330368,
+       m_Name = "Ara's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330374,
+       m_Name = "Elesis's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330380,
+       m_Name = "Elesis's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330386,
+       m_Name = "Add's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330392,
+       m_Name = "Add's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330397,
+       m_Name = "Lu's Parametric Ambiance Claw - B&W",
+       m_Description = "Hologram claw that shines brilliantly. Let it resonate through the neon city.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330398,
+       m_Name = "Lu's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330403,
+       m_Name = "Lu's Parametric Ambiance Claw - Pearl",
+       m_Description = "Hologram claw that shines faintly. Let it resonate through the silent city.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330404,
+       m_Name = "Lu's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330410,
+       m_Name = "Ciel's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330416,
+       m_Name = "Ciel's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330422,
+       m_Name = "Rose's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330428,
+       m_Name = "Rose's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330434,
+       m_Name = "Ain's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330440,
+       m_Name = "Ain's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330446,
+       m_Name = "Laby's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330452,
+       m_Name = "Laby's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330458,
+       m_Name = "Noah's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330464,
+       m_Name = "Noah's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330508,
+       m_Name = "Lu's Spring Minuet Outfit",
+       m_Description = "A snappy outfit perfect for the warm weather. My steps feel so light!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330605,
+       m_Name = "Aether Nobilitas Hair (Aisha)",
+       m_Description = "Noble's hair imbued with the power of the dragon. You can feel the noble presence of the blue dragon that rules the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330614,
+       m_Name = "Aether Nobilitas Hair (Rena)",
+       m_Description = "Noble's hair imbued with the power of the dragon. You can feel the noble presence of the blue dragon that rules the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330632,
+       m_Name = "Aether Nobilitas Hair (Eve)",
+       m_Description = "Noble's hair imbued with the power of the dragon. You can feel the noble presence of the blue dragon that rules the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330641,
+       m_Name = "Aether Nobilitas Hair (Chung)",
+       m_Description = "Noble's hair imbued with the power of the dragon. You can feel the noble presence of the blue dragon that rules the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330650,
+       m_Name = "Aether Nobilitas Hair (Ara)",
+       m_Description = "Noble's hair imbued with the power of the dragon. You can feel the noble presence of the blue dragon that rules the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330659,
+       m_Name = "Aether Nobilitas Hair (Elesis)",
+       m_Description = "Noble's hair imbued with the power of the dragon. You can feel the noble presence of the blue dragon that rules the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330668,
+       m_Name = "Aether Nobilitas Hair (Add)",
+       m_Description = "Noble's hair imbued with the power of the dragon. You can feel the noble presence of the blue dragon that rules the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330677,
+       m_Name = "Aether Nobilitas Hair (Lu)",
+       m_Description = "Noble's hair imbued with the power of the dragon. You can feel the noble presence of the blue dragon that rules the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330686,
+       m_Name = "Aether Nobilitas Hair (Ciel)",
+       m_Description = "Noble's hair imbued with the power of the dragon. You can feel the noble presence of the blue dragon that rules the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330695,
+       m_Name = "Aether Nobilitas Hair (Rose)",
+       m_Description = "Noble's hair imbued with the power of the dragon. You can feel the noble presence of the blue dragon that rules the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330704,
+       m_Name = "Aether Nobilitas Hair (Ain)",
+       m_Description = "Noble's hair imbued with the power of the dragon. You can feel the noble presence of the blue dragon that rules the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330713,
+       m_Name = "Aether Nobilitas Hair (Laby)",
+       m_Description = "Noble's hair imbued with the power of the dragon. You can feel the noble presence of the blue dragon that rules the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330722,
+       m_Name = "Aether Nobilitas Hair (Noah)",
+       m_Description = "Noble's hair imbued with the power of the dragon. You can feel the noble presence of the blue dragon that rules the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330745,
+       m_Name = "Elsword's Chiffon Costar Top Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar top piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330751,
+       m_Name = "Elsword's Chiffon Costar Top Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar top piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330758,
+       m_Name = "Aisha's Chiffon Costar Bottom Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar bottom piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330764,
+       m_Name = "Aisha's Chiffon Costar Bottom Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar bottom piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330770,
+       m_Name = "Rena's Chiffon Costar Bottom Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar bottom piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330776,
+       m_Name = "Rena's Chiffon Costar Bottom Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar bottom piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330781,
+       m_Name = "Raven's Chiffon Costar Top Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar top piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330787,
+       m_Name = "Raven's Chiffon Costar Top Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar top piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330794,
+       m_Name = "Eve's Chiffon Costar Bottom Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar bottom piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330800,
+       m_Name = "Eve's Chiffon Costar Bottom Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar bottom piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330805,
+       m_Name = "Chung's Chiffon Costar Top Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar top piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330811,
+       m_Name = "Chung's Chiffon Costar Top Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar top piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330818,
+       m_Name = "Ara's Chiffon Costar Bottom Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar bottom piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330824,
+       m_Name = "Ara's Chiffon Costar Bottom Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar bottom piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330830,
+       m_Name = "Elesis's Chiffon Costar Bottom Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar bottom piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330836,
+       m_Name = "Elesis's Chiffon Costar Bottom Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar bottom piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330841,
+       m_Name = "Add's Chiffon Costar Top Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar top piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330847,
+       m_Name = "Add's Chiffon Costar Top Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar top piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330854,
+       m_Name = "Lu's Chiffon Costar Bottom Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar bottom piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330860,
+       m_Name = "Lu's Chiffon Costar Bottom Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar bottom piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330865,
+       m_Name = "Ciel's Chiffon Costar Top Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar top piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330871,
+       m_Name = "Ciel's Chiffon Costar Top Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar top piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330878,
+       m_Name = "Rose's Chiffon Costar Bottom Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar bottom piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330884,
+       m_Name = "Rose's Chiffon Costar Bottom Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar bottom piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330889,
+       m_Name = "Ain's Chiffon Costar Top Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar top piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330895,
+       m_Name = "Ain's Chiffon Costar Top Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar top piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330902,
+       m_Name = "Laby's Chiffon Costar Bottom Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar bottom piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330908,
+       m_Name = "Laby's Chiffon Costar Bottom Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar bottom piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330913,
+       m_Name = "Noah's Chiffon Costar Top Piece - White Coral",
+       m_Description = "Dazzling Chiffon Costar top piece blown by a refreshing ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 330919,
+       m_Name = "Noah's Chiffon Costar Top Piece - Black Coral",
+       m_Description = "Pleasant Chiffon Costar top piece blown by a cool ocean breeze.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331477,
+       m_Name = "Ain's STAYC Bubble Pendulum - Teenager",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331483,
+       m_Name = "Ain's STAYC Bubble Pendulum - Fresh",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331728,
+       m_Name = "Elsword's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331734,
+       m_Name = "Elsword's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331740,
+       m_Name = "Aisha's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331741,
+       m_Name = "Aisha's Cozy Garden Bottom Piece - Botanic",
+       m_Description = "A gardener's bottom piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331746,
+       m_Name = "Aisha's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331747,
+       m_Name = "Aisha's Cozy Garden Bottom Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's bottom piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331752,
+       m_Name = "Rena's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331753,
+       m_Name = "Rena's Cozy Garden Bottom Piece - Botanic",
+       m_Description = "A gardener's bottom piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331758,
+       m_Name = "Rena's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331759,
+       m_Name = "Rena's Cozy Garden Bottom Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's bottom piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331764,
+       m_Name = "Raven's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331770,
+       m_Name = "Raven's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331776,
+       m_Name = "Eve's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331777,
+       m_Name = "Eve's Cozy Garden Bottom Piece - Botanic",
+       m_Description = "A gardener's bottom piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331782,
+       m_Name = "Eve's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331783,
+       m_Name = "Eve's Cozy Garden Bottom Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's bottom piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331788,
+       m_Name = "Chung's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331794,
+       m_Name = "Chung's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331800,
+       m_Name = "Ara's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331801,
+       m_Name = "Ara's Cozy Garden Bottom Piece - Botanic",
+       m_Description = "A gardener's bottom piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331806,
+       m_Name = "Ara's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331807,
+       m_Name = "Ara's Cozy Garden Bottom Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's bottom piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331812,
+       m_Name = "Elesis's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331813,
+       m_Name = "Elesis's Cozy Garden Bottom Piece - Botanic",
+       m_Description = "A gardener's bottom piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331818,
+       m_Name = "Elesis's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331819,
+       m_Name = "Elesis's Cozy Garden Bottom Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's bottom piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331824,
+       m_Name = "Add's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331830,
+       m_Name = "Add's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331836,
+       m_Name = "Lu's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331837,
+       m_Name = "Lu's Cozy Garden Bottom Piece - Botanic",
+       m_Description = "A gardener's bottom piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331842,
+       m_Name = "Lu's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331843,
+       m_Name = "Lu's Cozy Garden Bottom Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's bottom piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331848,
+       m_Name = "Ciel's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331854,
+       m_Name = "Ciel's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331860,
+       m_Name = "Rose's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331861,
+       m_Name = "Rose's Cozy Garden Bottom Piece - Botanic",
+       m_Description = "A gardener's bottom piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331866,
+       m_Name = "Rose's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331867,
+       m_Name = "Rose's Cozy Garden Bottom Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's bottom piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331872,
+       m_Name = "Ain's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331878,
+       m_Name = "Ain's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331884,
+       m_Name = "Laby's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331885,
+       m_Name = "Laby's Cozy Garden Bottom Piece - Botanic",
+       m_Description = "A gardener's bottom piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331890,
+       m_Name = "Laby's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331891,
+       m_Name = "Laby's Cozy Garden Bottom Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's bottom piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331896,
+       m_Name = "Noah's Cozy Garden Top Piece - Botanic",
+       m_Description = "A gardener's top piece with a scent of fresh grass. What flower should I grow this time?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331902,
+       m_Name = "Noah's Cozy Garden Top Piece - Cottage",
+       m_Description = "A warm and comfortable gardener's top piece. I wonder if you'll like this flower, too?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331909,
+       m_Name = "Aisha's Cozy Garden Another Hair - Botanic",
+       m_Description = "A gardener's hat with a scent of fresh grass. Let's wait for the flower that will soon bloom.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331910,
+       m_Name = "Aisha's Cozy Garden Another Hair - Cottage",
+       m_Description = "A warm and comfortable gardener's hat. I bloomed this flower for you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331911,
+       m_Name = "Rena's Cozy Garden Another Hair - Botanic",
+       m_Description = "A gardener's hat with a scent of fresh grass. Let's wait for the flower that will soon bloom.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331912,
+       m_Name = "Rena's Cozy Garden Another Hair - Cottage",
+       m_Description = "A warm and comfortable gardener's hat. I bloomed this flower for you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331915,
+       m_Name = "Eve's Cozy Garden Another Hair - Botanic",
+       m_Description = "A gardener's hat with a scent of fresh grass. Let's wait for the flower that will soon bloom.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331916,
+       m_Name = "Eve's Cozy Garden Another Hair - Cottage",
+       m_Description = "A warm and comfortable gardener's hat. I bloomed this flower for you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331919,
+       m_Name = "Ara's Cozy Garden Another Hair - Botanic",
+       m_Description = "A gardener's hat with a scent of fresh grass. Let's wait for the flower that will soon bloom.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331920,
+       m_Name = "Ara's Cozy Garden Another Hair - Cottage",
+       m_Description = "A warm and comfortable gardener's hat. I bloomed this flower for you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331921,
+       m_Name = "Elesis's Cozy Garden Another Hair - Botanic",
+       m_Description = "A gardener's hat with a scent of fresh grass. Let's wait for the flower that will soon bloom.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331922,
+       m_Name = "Elesis's Cozy Garden Another Hair - Cottage",
+       m_Description = "A warm and comfortable gardener's hat. I bloomed this flower for you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331925,
+       m_Name = "Lu's Cozy Garden Another Hair - Botanic",
+       m_Description = "A gardener's hat with a scent of fresh grass. Let's wait for the flower that will soon bloom.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331926,
+       m_Name = "Lu's Cozy Garden Another Hair - Cottage",
+       m_Description = "A warm and comfortable gardener's hat. I bloomed this flower for you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331929,
+       m_Name = "Rose's Cozy Garden Another Hair - Botanic",
+       m_Description = "A gardener's hat with a scent of fresh grass. Let's wait for the flower that will soon bloom.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331930,
+       m_Name = "Rose's Cozy Garden Another Hair - Cottage",
+       m_Description = "A warm and comfortable gardener's hat. I bloomed this flower for you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331933,
+       m_Name = "Laby's Cozy Garden Another Hair - Botanic",
+       m_Description = "A gardener's hat with a scent of fresh grass. Let's wait for the flower that will soon bloom.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 331934,
+       m_Name = "Laby's Cozy Garden Another Hair - Cottage",
+       m_Description = "A warm and comfortable gardener's hat. I bloomed this flower for you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332611,
+       m_Name = "Rosa Lethe (Black) Top Piece (Chung)",
+       m_Description = "A dancer's top piece that shines the light of the soul. The red sleeves waves and paints the final night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332638,
+       m_Name = "Rosa Lethe (Black) Top Piece (Add)",
+       m_Description = "A dancer's top piece that shines the light of the soul. The red sleeves waves and paints the final night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332701,
+       m_Name = "Elsword's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332707,
+       m_Name = "Elsword's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332713,
+       m_Name = "Aisha's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332714,
+       m_Name = "Aisha's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332719,
+       m_Name = "Aisha's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332720,
+       m_Name = "Aisha's Novel Academy Bottom Piece - Epilogue",
+       m_Description = "A bottom piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332725,
+       m_Name = "Rena's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332726,
+       m_Name = "Rena's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332731,
+       m_Name = "Rena's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332732,
+       m_Name = "Rena's Novel Academy Bottom Piece - Epilogue",
+       m_Description = "A bottom piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332737,
+       m_Name = "Raven's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332743,
+       m_Name = "Raven's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332749,
+       m_Name = "Eve's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332750,
+       m_Name = "Eve's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332755,
+       m_Name = "Eve's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332756,
+       m_Name = "Eve's Novel Academy Bottom Piece - Epilogue",
+       m_Description = "A bottom piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332761,
+       m_Name = "Chung's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332767,
+       m_Name = "Chung's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332773,
+       m_Name = "Ara's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332774,
+       m_Name = "Ara's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332779,
+       m_Name = "Ara's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332780,
+       m_Name = "Ara's Novel Academy Bottom Piece - Epilogue",
+       m_Description = "A bottom piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332785,
+       m_Name = "Elesis's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332786,
+       m_Name = "Elesis's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332791,
+       m_Name = "Elesis's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332792,
+       m_Name = "Elesis's Novel Academy Bottom Piece - Epilogue",
+       m_Description = "A bottom piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332797,
+       m_Name = "Add's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332803,
+       m_Name = "Add's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332809,
+       m_Name = "Lu's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332810,
+       m_Name = "Lu's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332815,
+       m_Name = "Lu's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332816,
+       m_Name = "Lu's Novel Academy Bottom Piece - Epilogue",
+       m_Description = "A bottom piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332821,
+       m_Name = "Ciel's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332827,
+       m_Name = "Ciel's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332833,
+       m_Name = "Rose's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332834,
+       m_Name = "Rose's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332839,
+       m_Name = "Rose's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332840,
+       m_Name = "Rose's Novel Academy Bottom Piece - Epilogue",
+       m_Description = "A bottom piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332845,
+       m_Name = "Ain's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332851,
+       m_Name = "Ain's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332857,
+       m_Name = "Laby's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332858,
+       m_Name = "Laby's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332863,
+       m_Name = "Laby's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332864,
+       m_Name = "Laby's Novel Academy Bottom Piece - Epilogue",
+       m_Description = "A bottom piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332869,
+       m_Name = "Noah's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 332875,
+       m_Name = "Noah's Novel Academy Top Piece - Epilogue",
+       m_Description = "A top piece for novelist wannabes. Don't you want to know how this story ends?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333479,
+       m_Name = "Elsword's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333485,
+       m_Name = "Elsword's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333491,
+       m_Name = "Aisha's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333492,
+       m_Name = "Aisha's Brand Elfenium Bottom Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333497,
+       m_Name = "Aisha's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333498,
+       m_Name = "Aisha's Brand Elfenium Bottom Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333503,
+       m_Name = "Rena's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333504,
+       m_Name = "Rena's Brand Elfenium Bottom Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333509,
+       m_Name = "Rena's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333510,
+       m_Name = "Rena's Brand Elfenium Bottom Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333515,
+       m_Name = "Raven's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333521,
+       m_Name = "Raven's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333527,
+       m_Name = "Eve's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333528,
+       m_Name = "Eve's Brand Elfenium Bottom Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333533,
+       m_Name = "Eve's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333534,
+       m_Name = "Eve's Brand Elfenium Bottom Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333539,
+       m_Name = "Chung's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333545,
+       m_Name = "Chung's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333551,
+       m_Name = "Ara's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333552,
+       m_Name = "Ara's Brand Elfenium Bottom Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333557,
+       m_Name = "Ara's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333558,
+       m_Name = "Ara's Brand Elfenium Bottom Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333563,
+       m_Name = "Elesis's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333564,
+       m_Name = "Elesis's Brand Elfenium Bottom Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333569,
+       m_Name = "Elesis's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333570,
+       m_Name = "Elesis's Brand Elfenium Bottom Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333575,
+       m_Name = "Add's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333581,
+       m_Name = "Add's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333587,
+       m_Name = "Lu's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333588,
+       m_Name = "Lu's Brand Elfenium Bottom Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333593,
+       m_Name = "Lu's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333594,
+       m_Name = "Lu's Brand Elfenium Bottom Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333599,
+       m_Name = "Ciel's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333605,
+       m_Name = "Ciel's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333611,
+       m_Name = "Rose's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333612,
+       m_Name = "Rose's Brand Elfenium Bottom Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333617,
+       m_Name = "Rose's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333618,
+       m_Name = "Rose's Brand Elfenium Bottom Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333623,
+       m_Name = "Ain's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333629,
+       m_Name = "Ain's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333635,
+       m_Name = "Laby's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333636,
+       m_Name = "Laby's Brand Elfenium Bottom Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333641,
+       m_Name = "Laby's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333642,
+       m_Name = "Laby's Brand Elfenium Bottom Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection bottom piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333647,
+       m_Name = "Noah's Brand Elfenium Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333653,
+       m_Name = "Noah's Brand Elfenium Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW Collection top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333658,
+       m_Name = "Elsword's Brand Elfenium Another Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW collection another top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333659,
+       m_Name = "Elsword's Brand Elfenium Another Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW collection another top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333664,
+       m_Name = "Raven's Brand Elfenium Another Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW collection another top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333665,
+       m_Name = "Raven's Brand Elfenium Another Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW collection another top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333668,
+       m_Name = "Chung's Brand Elfenium Another Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW collection another top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333669,
+       m_Name = "Chung's Brand Elfenium Another Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW collection another top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333674,
+       m_Name = "Add's Brand Elfenium Another Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW collection another top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333675,
+       m_Name = "Add's Brand Elfenium Another Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW collection another top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333678,
+       m_Name = "Ciel's Brand Elfenium Another Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW collection another top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333679,
+       m_Name = "Ciel's Brand Elfenium Another Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW collection another top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333682,
+       m_Name = "Ain's Brand Elfenium Another Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW collection another top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333683,
+       m_Name = "Ain's Brand Elfenium Another Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW collection another top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333686,
+       m_Name = "Noah's Brand Elfenium Another Top Piece - Shadow",
+       m_Description = "Brand Elfenium 2023 FW collection another top piece. Make your day even more special with a chic outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333687,
+       m_Name = "Noah's Brand Elfenium Another Top Piece - Bright",
+       m_Description = "Brand Elfenium 2023 FW collection another top piece. Make your day even more beautiful with a graceful outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333761,
+       m_Name = "Elsword's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333767,
+       m_Name = "Elsword's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333773,
+       m_Name = "Aisha's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333774,
+       m_Name = "Aisha's Winter Preppy Bottom Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333779,
+       m_Name = "Aisha's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333780,
+       m_Name = "Aisha's Winter Preppy Bottom Piece - B&W",
+       m_Description = "The cool chic, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333785,
+       m_Name = "Rena's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333786,
+       m_Name = "Rena's Winter Preppy Bottom Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333791,
+       m_Name = "Rena's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333792,
+       m_Name = "Rena's Winter Preppy Bottom Piece - B&W",
+       m_Description = "The cool chic, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333797,
+       m_Name = "Raven's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333803,
+       m_Name = "Raven's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333809,
+       m_Name = "Eve's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333810,
+       m_Name = "Eve's Winter Preppy Bottom Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333815,
+       m_Name = "Eve's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333816,
+       m_Name = "Eve's Winter Preppy Bottom Piece - B&W",
+       m_Description = "The cool chic, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333821,
+       m_Name = "Chung's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333827,
+       m_Name = "Chung's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333833,
+       m_Name = "Ara's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333834,
+       m_Name = "Ara's Winter Preppy Bottom Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333839,
+       m_Name = "Ara's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333840,
+       m_Name = "Ara's Winter Preppy Bottom Piece - B&W",
+       m_Description = "The cool chic, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333845,
+       m_Name = "Elesis's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333846,
+       m_Name = "Elesis's Winter Preppy Bottom Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333851,
+       m_Name = "Elesis's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333852,
+       m_Name = "Elesis's Winter Preppy Bottom Piece - B&W",
+       m_Description = "The cool chic, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333857,
+       m_Name = "Add's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333863,
+       m_Name = "Add's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333869,
+       m_Name = "Lu's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333870,
+       m_Name = "Lu's Winter Preppy Bottom Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333875,
+       m_Name = "Lu's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333876,
+       m_Name = "Lu's Winter Preppy Bottom Piece - B&W",
+       m_Description = "The cool chic, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333881,
+       m_Name = "Ciel's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333887,
+       m_Name = "Ciel's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333893,
+       m_Name = "Rose's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333894,
+       m_Name = "Rose's Winter Preppy Bottom Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333899,
+       m_Name = "Rose's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333900,
+       m_Name = "Rose's Winter Preppy Bottom Piece - B&W",
+       m_Description = "The cool chic, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333905,
+       m_Name = "Ain's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333911,
+       m_Name = "Ain's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333917,
+       m_Name = "Laby's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333918,
+       m_Name = "Laby's Winter Preppy Bottom Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333923,
+       m_Name = "Laby's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333924,
+       m_Name = "Laby's Winter Preppy Bottom Piece - B&W",
+       m_Description = "The cool chic, preppy winter bottom piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333929,
+       m_Name = "Noah's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 333935,
+       m_Name = "Noah's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334035,
+       m_Name = "Lithia's Gloomy Night Gloves",
+       m_Description = "A dress colored by moonlight. It beautifully uplifts the spirits of those that foster sadness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334040,
+       m_Name = "Lithia's Gloomy Night Top Piece (A)",
+       m_Description = "A dress colored by moonlight. It beautifully uplifts the spirits of those that foster sadness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334209,
+       m_Name = "Lithia's Winter Preppy Top Piece - Burgundy",
+       m_Description = "The perfectly warm, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334215,
+       m_Name = "Lithia's Winter Preppy Top Piece - B&W",
+       m_Description = "The cool chic, preppy winter top piece.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334375,
+       m_Name = "Tourbillon Assemble Pendulum (Ain)",
+       m_Description = "A weapon of the time manager who walks the vast time. The countless memories of aeons will be imbued upon the second hand.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334426,
+       m_Name = "Elsword's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334432,
+       m_Name = "Elsword's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334438,
+       m_Name = "Aisha's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334444,
+       m_Name = "Aisha's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334450,
+       m_Name = "Rena's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334456,
+       m_Name = "Rena's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334462,
+       m_Name = "Raven's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334468,
+       m_Name = "Raven's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334474,
+       m_Name = "Eve's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334480,
+       m_Name = "Eve's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334486,
+       m_Name = "Chung's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334492,
+       m_Name = "Chung's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334498,
+       m_Name = "Ara's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334504,
+       m_Name = "Ara's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334510,
+       m_Name = "Elesis's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334516,
+       m_Name = "Elesis's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334522,
+       m_Name = "Add's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334528,
+       m_Name = "Add's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334534,
+       m_Name = "Lu's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334540,
+       m_Name = "Lu's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334546,
+       m_Name = "Ciel's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334552,
+       m_Name = "Ciel's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334558,
+       m_Name = "Rose's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334564,
+       m_Name = "Rose's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334570,
+       m_Name = "Ain's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334576,
+       m_Name = "Ain's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334582,
+       m_Name = "Laby's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334588,
+       m_Name = "Laby's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334594,
+       m_Name = "Noah's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334600,
+       m_Name = "Noah's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334606,
+       m_Name = "Lithia's Mood Night Top Piece - Blanc",
+       m_Description = "A party to start the new day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334612,
+       m_Name = "Lithia's Mood Night Top Piece - Noir",
+       m_Description = "A party to end the day with happiness, mood night outfit.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 334778,
+       m_Name = "Aether Nobilitas Hair (Lithia)",
+       m_Description = "Noble's hair imbued with the power of the dragon. You can feel the noble presence of the blue dragon that rules the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 335373,
+       m_Name = "Agent Nous (White) Claw (Lu)",
+       m_Description = "A weapon created for Aurora's special forces. It's a culmination of Nous technology optimized for missions in the bitter cold climate.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 335939,
+       m_Name = "Ascending Dragon Pendulum (Ain)",
+       m_Description = "A weapon imbued with the powers of the dragon that protects the skies. Destroy the evil prevalent in the world and ascend to higher heights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 336657,
+       m_Name = "Evil Tracer - Wraith of the Ruins Wings (Lithia)",
+       m_Description = "Made by Evil Tracers using their war trophies, these wings strike monsters with terror at a single glance.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 336699,
+       m_Name = "Lu Blooming Youth - Sky",
+       m_Description = "Brilliant youth under the blue sky.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 336700,
+       m_Name = "Lu Blooming Youth - Blossom",
+       m_Description = "Bright youth under the warm spring sun.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 387392,
+       m_Name = "Empire Reign Pendulum (Ain)",
+       m_Description = "A weapon for the heir to the glory. All for the peace and future of the Empire.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 387928,
+       m_Name = "Ocean Pearl Top Piece (Lithia)",
+       m_Description = "The symbol of wisdom that spreads like waves.\nThe knowledge transparent as water and justice unforgiving like the waves, they seek the truth unchanging like the ocean.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 388019,
+       m_Name = "Lithia's Pure Vacation Another Top Piece - Blue Curacao",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 388020,
+       m_Name = "Lithia's Pure Vacation Another Top Piece - Green Apple",
+       m_Description = "Simple but fashionable Pure Vacation Another Top Piece\nWear this to enjoy your vacation!\nTeehee, so pure!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 388487,
+       m_Name = "Lithia's Street Skater Top Piece - B&W",
+       m_Description = "Cool outdoor top piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 388488,
+       m_Name = "Lithia's Street Skater Bottom Piece - B&W",
+       m_Description = "Cool outdoor bottom piece is a must have for skaters!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 388493,
+       m_Name = "Lithia's Street Skater Top Piece - Navy",
+       m_Description = "Chic outdoor top piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 388494,
+       m_Name = "Lithia's Street Skater Bottom Piece - Navy",
+       m_Description = "Chic outdoor bottom piece. It's trendy among skaters right now!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 388849,
+       m_Name = "Lithia's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 388850,
+       m_Name = "Lithia's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 388855,
+       m_Name = "Lithia's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 388856,
+       m_Name = "Lithia's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389030,
+       m_Name = "Ain Iconic Record Pendulum - Magnus",
+       m_Description = "A pendulum made of pure white feathers and shining metal. It records the truth of the heavens.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389036,
+       m_Name = "Ain Iconic Record Pendulum - Cruel",
+       m_Description = "A pendulum made of dark feathers and cold metal. It records the lofty idols.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389222,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Elsword)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389231,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Aisha)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389240,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Rena)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389249,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Raven)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389258,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Eve)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389267,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Chung)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389276,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Ara)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389285,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Elesis)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389294,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Add)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389303,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Lu)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389312,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Ciel)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389321,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Rose)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389330,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Ain)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389339,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Laby)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389348,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Noah)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389357,
+       m_Name = "Ocean Pearl (Crimson) Top Piece (Lithia)",
+       m_Description = "The symbol of wisdom that pierces as sharply as the silence.\nThey seek the deepest resolutions, oaths etched in blood, and truths as ironclad as crimson lilies.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389558,
+       m_Name = "Elsword's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389564,
+       m_Name = "Elsword's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389570,
+       m_Name = "Aisha's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389571,
+       m_Name = "Aisha's Punk Stomp Bottom Piece - Grave",
+       m_Description = "A bottom piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389576,
+       m_Name = "Aisha's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389577,
+       m_Name = "Aisha's Punk Stomp Bottom Piece - Devil Shot",
+       m_Description = "A bottom piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389582,
+       m_Name = "Rena's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389583,
+       m_Name = "Rena's Punk Stomp Bottom Piece - Grave",
+       m_Description = "A bottom piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389588,
+       m_Name = "Rena's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389589,
+       m_Name = "Rena's Punk Stomp Bottom Piece - Devil Shot",
+       m_Description = "A bottom piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389594,
+       m_Name = "Raven's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389600,
+       m_Name = "Raven's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389606,
+       m_Name = "Eve's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389607,
+       m_Name = "Eve's Punk Stomp Bottom Piece - Grave",
+       m_Description = "A bottom piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389612,
+       m_Name = "Eve's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389613,
+       m_Name = "Eve's Punk Stomp Bottom Piece - Devil Shot",
+       m_Description = "A bottom piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389618,
+       m_Name = "Chung's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389624,
+       m_Name = "Chung's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389630,
+       m_Name = "Ara's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389631,
+       m_Name = "Ara's Punk Stomp Bottom Piece - Grave",
+       m_Description = "A bottom piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389636,
+       m_Name = "Ara's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389637,
+       m_Name = "Ara's Punk Stomp Bottom Piece - Devil Shot",
+       m_Description = "A bottom piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389642,
+       m_Name = "Elesis's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389643,
+       m_Name = "Elesis's Punk Stomp Bottom Piece - Grave",
+       m_Description = "A bottom piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389648,
+       m_Name = "Elesis's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389649,
+       m_Name = "Elesis's Punk Stomp Bottom Piece - Devil Shot",
+       m_Description = "A bottom piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389654,
+       m_Name = "Add's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389660,
+       m_Name = "Add's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389666,
+       m_Name = "Lu's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389667,
+       m_Name = "Lu's Punk Stomp Bottom Piece - Grave",
+       m_Description = "A bottom piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389672,
+       m_Name = "Lu's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389673,
+       m_Name = "Lu's Punk Stomp Bottom Piece - Devil Shot",
+       m_Description = "A bottom piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389678,
+       m_Name = "Ciel's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389684,
+       m_Name = "Ciel's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389690,
+       m_Name = "Rose's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389691,
+       m_Name = "Rose's Punk Stomp Bottom Piece - Grave",
+       m_Description = "A bottom piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389696,
+       m_Name = "Rose's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389697,
+       m_Name = "Rose's Punk Stomp Bottom Piece - Devil Shot",
+       m_Description = "A bottom piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389702,
+       m_Name = "Ain's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389708,
+       m_Name = "Ain's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389714,
+       m_Name = "Laby's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389715,
+       m_Name = "Laby's Punk Stomp Bottom Piece - Grave",
+       m_Description = "A bottom piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389720,
+       m_Name = "Laby's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389721,
+       m_Name = "Laby's Punk Stomp Bottom Piece - Devil Shot",
+       m_Description = "A bottom piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389726,
+       m_Name = "Noah's Punk Stomp Top Piece - Grave",
+       m_Description = "A top piece worn by those that show their unyielding colors. The wild fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 389732,
+       m_Name = "Noah's Punk Stomp Top Piece - Devil Shot",
+       m_Description = "A top piece worn by those that show their unique colors. The fierce fashion grabs one's attention.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 390062,
+       m_Name = "Lithia's Candy Devil Top Piece - Orange",
+       m_Description = "Trick or Treat! May your choice be wise, candy for me, or I'll bring about your demise!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 390068,
+       m_Name = "Lithia's Candy Devil Top Piece - Pink",
+       m_Description = "Trick or Treat! May your choice be wise, candy for me, or I'll bring about your demise!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 390077,
+       m_Name = "Lithia's Demonic Banquet Bottom Piece - Blueberry",
+       m_Description = "A trendy outfit among demons. Dress up stylishly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 390083,
+       m_Name = "Lithia's Demonic Banquet Bottom Piece - Red Velvet",
+       m_Description = "A trendy outfit among demons. Dress up elegantly and enjoy the banquet.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 390096,
+       m_Name = "Lithia's Midnight Witch Top Piece - Night",
+       m_Description = "A top piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 390097,
+       m_Name = "Lithia's Midnight Witch Bottom Piece - Night",
+       m_Description = "A bottom piece of a secretive witch that appears in moon lit night. The witch's laugh echoes through the silent night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 390102,
+       m_Name = "Lithia's Midnight Witch Top Piece - Dawn",
+       m_Description = "A top piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 390103,
+       m_Name = "Lithia's Midnight Witch Bottom Piece - Dawn",
+       m_Description = "A bottom piece of a mystical witch that appears in dewy dawn. The witch's song echoes through the silent dawn.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 390827,
+       m_Name = "Lithia's Antique Library Top Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 390828,
+       m_Name = "Lithia's Antique Library Bottom Piece - Modern Library",
+       m_Description = "Uniform for the librarian stationed at the library's main modern library that contains various books.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 390833,
+       m_Name = "Lithia's Antique Library Top Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 390834,
+       m_Name = "Lithia's Antique Library Bottom Piece - Ancient Library",
+       m_Description = "Uniform for the librarian stationed at the library's secret ancient library that contains many rare tomes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 391287,
+       m_Name = "Lithia's Fiore Capella Melody - Requiem",
+       m_Description = "Late evening, and the beautiful melody that quietly resonates.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 392543,
+       m_Name = "Lithia's Romantic Summer Another Top Piece - Sky Soda",
+       m_Description = "An outfit perfect for the beach.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 392545,
+       m_Name = "Lithia's Romantic Summer Another Top Piece - Orange Soda",
+       m_Description = "An outfit perfect for the beach.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 392927,
+       m_Name = "Lithia's Aqua Festa Another Hair - White Coral",
+       m_Description = "A light hairstyle, tied back with a bandana. The refreshing sound of the waves, the blue sky is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 392928,
+       m_Name = "Lithia's Aqua Festa Another Hair - Blue Sky",
+       m_Description = "A light hairstyle, tied back with a bandana. The sand beneath my feet, the wide ocean is calling me!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 393589,
+       m_Name = "Lithia's Sunshine Week Top Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white top piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 393590,
+       m_Name = "Lithia's Sunshine Week Bottom Piece - Golden Sand",
+       m_Description = "Beneath the harsh sun by the golden beach, the white bottom piece reflects the shining sunlight.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 393595,
+       m_Name = "Lithia's Sunshine Week Top Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black top piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 393596,
+       m_Name = "Lithia's Sunshine Week Bottom Piece - Deep Blue Sea",
+       m_Description = "Amidst the cool wind and the breaking waves, the black bottom piece undulate beneath the waves.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 393607,
+       m_Name = "Lithia's Sailing Day Top Piece - Ocean",
+       m_Description = "A top piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 393608,
+       m_Name = "Lithia's Sailing Day Bottom Piece - Ocean",
+       m_Description = "A bottom piece for marines chasing the blue ocean. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 393613,
+       m_Name = "Lithia's Sailing Day Top Piece - Wave",
+       m_Description = "Top Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 393614,
+       m_Name = "Lithia's Sailing Day Bottom Piece - Wave",
+       m_Description = "Bottom Piece for marines chasing the white waves. A must have item that's very comfortable!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 393690,
+       m_Name = "Crimson Duke Horn",
+       m_Description = "The young duke’s signature horn that hides a crimson secret. I must show dignity in everything. It’s not just an ornament. It’s my symbol.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 393691,
+       m_Name = "Crimson Duke Wings",
+       m_Description = "The young duke’s cutesy wings that hides a crimson secret. Don’t underestimate it. These wings hide away a lot more than you think.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 393692,
+       m_Name = "Crimson Duke Tail",
+       m_Description = "The young duke’s signature tail that hides a crimson secret. Don’t chase after the wagging tail. You won’t see this tail anywhere else.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 394061,
+       m_Name = "Lithia's Parametric Ambiance Top Piece - B&W",
+       m_Description = "Parametric Ambiance top piece for strutting across the neon lights of the city. It's eye-catching even in the brilliant city lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 394067,
+       m_Name = "Lithia's Parametric Ambiance Top Piece - Pearl",
+       m_Description = "Parametric Ambiance top piece for sauntering across the silent city. It's eye-catching even in the dark alley ways.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 394127,
+       m_Name = "Lithia's Colorful Bloom Top Piece - Color Pop",
+       m_Description = "A sporty top piece in the color of the refreshing spring sky. When you wear it outside, the world seems to be full of brilliant colors.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 394133,
+       m_Name = "Lithia's Colorful Bloom Top Piece - City Pop",
+       m_Description = "A sporty top piece that shines like the chic city lights. When you wear it outside, the world seems to shine with brilliant lights.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395072,
+       m_Name = "Lu's ILLIT 'Do the Dance' Gloves - Wiggle Meow",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395078,
+       m_Name = "Lu's ILLIT 'Do the Dance' Gloves - Dancing Meow",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395568,
+       m_Name = "Nox Venator (Navy): Navy Feather (Elsword)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395578,
+       m_Name = "Nox Venator (Navy): Navy Feather (Aisha)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395588,
+       m_Name = "Nox Venator (Navy): Navy Feather (Rena)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395598,
+       m_Name = "Nox Venator (Navy): Navy Feather (Raven)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395608,
+       m_Name = "Nox Venator (Navy): Navy Feather (Eve)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395618,
+       m_Name = "Nox Venator (Navy): Navy Feather (Chung)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395628,
+       m_Name = "Nox Venator (Navy): Navy Feather (Ara)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395638,
+       m_Name = "Nox Venator (Navy): Navy Feather (Elesis)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395648,
+       m_Name = "Nox Venator (Navy): Navy Feather (Add)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395658,
+       m_Name = "Nox Venator (Navy): Navy Feather (Lu)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395668,
+       m_Name = "Nox Venator (Navy): Navy Feather (Ciel)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395678,
+       m_Name = "Nox Venator (Navy): Navy Feather (Rose)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395688,
+       m_Name = "Nox Venator (Navy): Navy Feather (Ain)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395698,
+       m_Name = "Nox Venator (Navy): Navy Feather (Laby)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395708,
+       m_Name = "Nox Venator (Navy): Navy Feather (Noah)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395718,
+       m_Name = "Nox Venator (Navy): Navy Feather (Lithia)",
+       m_Description = "Navy feathers that circle around the guard. In deep darkness, the guard only leaves remains.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395799,
+       m_Name = "Lithia's Chic Leopard Top Piece - Wild",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps moving in between the forest of buildings attract looks.  ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395800,
+       m_Name = "Lithia's Chic Leopard Bottom Piece - Wild",
+       m_Description = "A bottom piece of a beast dark as night. The prowling steps roaming between the crowd is without sound.  ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395805,
+       m_Name = "Lithia's Chic Leopard Top Piece - Cynical",
+       m_Description = "A top piece modeled after a beast that roams the city. The prowling steps roaming between the crowd is without sound.  ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395806,
+       m_Name = "Lithia's Chic Leopard Bottom Piece - Cynical",
+       m_Description = "A bottom piece for a beast as bright as day. The prowling steps roaming between the crowd is without sound.   ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395878,
+       m_Name = "Eve’s White Soul Envoy Drone - Requiem",
+       m_Description = "A lotus lantern and ledger of the White Soul Envoy that guides the dead. It will call upon the name of the dead in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395884,
+       m_Name = "Eve’s White Soul Envoy Drone - Spiritual Peak",
+       m_Description = "A lotus lantern and ledger of the White Soul Envoy that guides the dead. It will unveil all the sins and good deeds of the dead equally.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395962,
+       m_Name = "Rose’s White Soul Envoy Guns - Requiem",
+       m_Description = "A lotus lantern and ledger of the White Soul Envoy that guides the dead. It will call upon the name of the dead in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 395968,
+       m_Name = "Rose’s White Soul Envoy Guns - Spiritual Peak",
+       m_Description = "A lotus lantern and ledger of the White Soul Envoy that guides the dead. It will unveil all the sins and good deeds of the dead equally.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398006,
+       m_Name = "Elsword’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398012,
+       m_Name = "Elsword’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398018,
+       m_Name = "Aisha’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398019,
+       m_Name = "Aisha’s Reve Atelier Bottom Piece - Crayon",
+       m_Description = "A bottom piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398024,
+       m_Name = "Aisha’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398025,
+       m_Name = "Aisha’s Reve Atelier Bottom Piece - Conte",
+       m_Description = "A bottom piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398030,
+       m_Name = "Rena’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398031,
+       m_Name = "Rena’s Reve Atelier Bottom Piece - Crayon",
+       m_Description = "A bottom piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398036,
+       m_Name = "Rena’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398037,
+       m_Name = "Rena’s Reve Atelier Bottom Piece - Conte",
+       m_Description = "A bottom piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398042,
+       m_Name = "Raven’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398048,
+       m_Name = "Raven’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398054,
+       m_Name = "Eve’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398055,
+       m_Name = "Eve’s Reve Atelier Bottom Piece - Crayon",
+       m_Description = "A bottom piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398060,
+       m_Name = "Eve’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398061,
+       m_Name = "Eve’s Reve Atelier Bottom Piece - Conte",
+       m_Description = "A bottom piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398066,
+       m_Name = "Chung’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398072,
+       m_Name = "Chung’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398078,
+       m_Name = "Ara’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398079,
+       m_Name = "Ara’s Reve Atelier Bottom Piece - Crayon",
+       m_Description = "A bottom piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398084,
+       m_Name = "Ara’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398085,
+       m_Name = "Ara’s Reve Atelier Bottom Piece - Conte",
+       m_Description = "A bottom piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398090,
+       m_Name = "Elesis’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398091,
+       m_Name = "Elesis’s Reve Atelier Bottom Piece - Crayon",
+       m_Description = "A bottom piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398096,
+       m_Name = "Elesis’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398097,
+       m_Name = "Elesis’s Reve Atelier Bottom Piece - Conte",
+       m_Description = "A bottom piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398102,
+       m_Name = "Add’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398108,
+       m_Name = "Add’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398114,
+       m_Name = "Lu’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398115,
+       m_Name = "Lu’s Reve Atelier Bottom Piece - Crayon",
+       m_Description = "A bottom piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398120,
+       m_Name = "Lu’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398121,
+       m_Name = "Lu’s Reve Atelier Bottom Piece - Conte",
+       m_Description = "A bottom piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398126,
+       m_Name = "Ciel’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398132,
+       m_Name = "Ciel’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398138,
+       m_Name = "Rose’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398139,
+       m_Name = "Rose’s Reve Atelier Bottom Piece - Crayon",
+       m_Description = "A bottom piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398144,
+       m_Name = "Rose’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398145,
+       m_Name = "Rose’s Reve Atelier Bottom Piece - Conte",
+       m_Description = "A bottom piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398150,
+       m_Name = "Ain’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398156,
+       m_Name = "Ain’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398162,
+       m_Name = "Laby’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398163,
+       m_Name = "Laby’s Reve Atelier Bottom Piece - Crayon",
+       m_Description = "A bottom piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398168,
+       m_Name = "Laby’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398169,
+       m_Name = "Laby’s Reve Atelier Bottom Piece - Conte",
+       m_Description = "A bottom piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398174,
+       m_Name = "Noah’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398180,
+       m_Name = "Noah’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398186,
+       m_Name = "Lithia’s Reve Atelier Top Piece - Crayon",
+       m_Description = "A top piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398187,
+       m_Name = "Lithia’s Reve Atelier Bottom Piece - Crayon",
+       m_Description = "A bottom piece of an artist who draws a happy dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398192,
+       m_Name = "Lithia’s Reve Atelier Top Piece - Conte",
+       m_Description = "A top piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398193,
+       m_Name = "Lithia’s Reve Atelier Bottom Piece - Conte",
+       m_Description = "A bottom piece of an artist who draws a grand dream. What shall I draw today?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398198,
+       m_Name = "Elsword’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398200,
+       m_Name = "Aisha’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398202,
+       m_Name = "Rena’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398204,
+       m_Name = "Raven’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398206,
+       m_Name = "Eve’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398208,
+       m_Name = "Chung’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398210,
+       m_Name = "Ara’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398212,
+       m_Name = "Elesis’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398214,
+       m_Name = "Add’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398216,
+       m_Name = "Lu’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398218,
+       m_Name = "Ciel’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398220,
+       m_Name = "Rose’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398222,
+       m_Name = "Ain’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398224,
+       m_Name = "Laby’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398226,
+       m_Name = "Noah’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398228,
+       m_Name = "Lithia’s Reve Atelier Glasses - Crayon",
+       m_Description = "Glasses of an artist who draws a happy dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398230,
+       m_Name = "Elsword’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398232,
+       m_Name = "Aisha’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398234,
+       m_Name = "Rena’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398236,
+       m_Name = "Raven’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398238,
+       m_Name = "Eve’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398240,
+       m_Name = "Chung’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398242,
+       m_Name = "Ara’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398244,
+       m_Name = "Elesis’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398246,
+       m_Name = "Add’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398248,
+       m_Name = "Lu’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398250,
+       m_Name = "Ciel’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398252,
+       m_Name = "Rose’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398254,
+       m_Name = "Ain’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398256,
+       m_Name = "Laby’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398258,
+       m_Name = "Noah’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398260,
+       m_Name = "Lithia’s Reve Atelier Glasses - Conte",
+       m_Description = "Glasses of an artist who draws a grand dream. I’m getting an inspiration!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398643,
+       m_Name = "Rena’s Pastel Hop Bow - Blue Soda",
+       m_Description = "A bow with the starlight of a cozy, cuddly dream bunny. Hop onto the pastel cloud!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 398649,
+       m_Name = "Rena’s Pastel Hop Bow - Black Sorbet",
+       m_Description = "A bow with the reverie of a dozy, drowsy dream bunny. Hop onto the black cloud!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 399231,
+       m_Name = "Ribbit Ribbit Frog",
+       m_Description = "A frog singing in the drizzle. Let’s invite more friends!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 399233,
+       m_Name = "Raindrop Pond",
+       m_Description = "A pond full of flowery scent under the drizzle. Let’s wade in it!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700249,
+       m_Name = "+7 Sparring Sickle",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +7 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700250,
+       m_Name = "+7 Sparring Top Piece",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +7 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700251,
+       m_Name = "+7 Sparring Bottom Piece",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +7 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700252,
+       m_Name = "+7 Sparring Gloves",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +7 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700253,
+       m_Name = "+7 Sparring Shoes",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +7 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700254,
+       m_Name = "+8 Sparring Sickle",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +8 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700255,
+       m_Name = "+8 Sparring Top Piece",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +8 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700256,
+       m_Name = "+8 Sparring Bottom Piece",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +8 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700257,
+       m_Name = "+8 Sparring Gloves",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +8 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700258,
+       m_Name = "+8 Sparring Shoes",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +8 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700259,
+       m_Name = "+9 Sparring Sickle",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +9 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700260,
+       m_Name = "+9 Sparring Top Piece",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +9 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700261,
+       m_Name = "+9 Sparring Bottom Piece",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +9 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700262,
+       m_Name = "+9 Sparring Gloves",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +9 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700263,
+       m_Name = "+9 Sparring Shoes",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +9 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700264,
+       m_Name = "+10 Sparring Sickle",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +10 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700265,
+       m_Name = "+10 Sparring Top Piece",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +10 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700266,
+       m_Name = "+10 Sparring Bottom Piece",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +10 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700267,
+       m_Name = "+10 Sparring Gloves",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +10 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 700268,
+       m_Name = "+10 Sparring Shoes",
+       m_Description = "The Enhancement/Socket/Attributes will be applied with the below sockets.\n- Stats: +10 Enhancement Level (No Enhancement)\n - Requirement: Same level as Lv. 20 equipment",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 710749,
+       m_Name = "[Cobo] Salvatore Ventus Wing Feather (Ain)",
+       m_Description = "Wing Feather which belonged to the cold wind, Ventus.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714158,
+       m_Name = "Lu's Elcation Hedgehog",
+       m_Description = "You can transform into an Elcation Hedgehog thoroughly enjoying the hot summer sun.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714371,
+       m_Name = "[Luriel] Elsword's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714372,
+       m_Name = "[Luriel] Elsword's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714377,
+       m_Name = "[Luriel] Elsword's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714378,
+       m_Name = "[Luriel] Elsword's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714383,
+       m_Name = "[Luriel] Aisha's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714384,
+       m_Name = "[Luriel] Aisha's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714389,
+       m_Name = "[Luriel] Aisha's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714390,
+       m_Name = "[Luriel] Aisha's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714395,
+       m_Name = "[Luriel] Rena's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714396,
+       m_Name = "[Luriel] Rena's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714401,
+       m_Name = "[Luriel] Rena's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714402,
+       m_Name = "[Luriel] Rena's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714407,
+       m_Name = "[Luriel] Raven's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714408,
+       m_Name = "[Luriel] Raven's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714413,
+       m_Name = "[Luriel] Raven's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714414,
+       m_Name = "[Luriel] Raven's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714419,
+       m_Name = "[Luriel] Eve's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714420,
+       m_Name = "[Luriel] Eve's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714425,
+       m_Name = "[Luriel] Eve's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714426,
+       m_Name = "[Luriel] Eve's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714431,
+       m_Name = "[Luriel] Chung's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714432,
+       m_Name = "[Luriel] Chung's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714437,
+       m_Name = "[Luriel] Chung's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714438,
+       m_Name = "[Luriel] Chung's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714443,
+       m_Name = "[Luriel] Ara's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714444,
+       m_Name = "[Luriel] Ara's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714449,
+       m_Name = "[Luriel] Ara's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714450,
+       m_Name = "[Luriel] Ara's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714455,
+       m_Name = "[Luriel] Elesis's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714456,
+       m_Name = "[Luriel] Elesis's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714461,
+       m_Name = "[Luriel] Elesis's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714462,
+       m_Name = "[Luriel] Elesis's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714467,
+       m_Name = "[Luriel] Add's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714468,
+       m_Name = "[Luriel] Add's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714473,
+       m_Name = "[Luriel] Add's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714474,
+       m_Name = "[Luriel] Add's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714479,
+       m_Name = "[Luriel] Lu's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714480,
+       m_Name = "[Luriel] Lu's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714485,
+       m_Name = "[Luriel] Lu's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714486,
+       m_Name = "[Luriel] Lu's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714491,
+       m_Name = "[Luriel] Ciel's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714492,
+       m_Name = "[Luriel] Ciel's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714497,
+       m_Name = "[Luriel] Ciel's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714498,
+       m_Name = "[Luriel] Ciel's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714503,
+       m_Name = "[Luriel] Rose's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714504,
+       m_Name = "[Luriel] Rose's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714509,
+       m_Name = "[Luriel] Rose's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714510,
+       m_Name = "[Luriel] Rose's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714515,
+       m_Name = "[Luriel] Ain's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714516,
+       m_Name = "[Luriel] Ain's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714521,
+       m_Name = "[Luriel] Ain's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714522,
+       m_Name = "[Luriel] Ain's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714527,
+       m_Name = "[Luriel] Laby's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714528,
+       m_Name = "[Luriel] Laby's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714533,
+       m_Name = "[Luriel] Laby's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714534,
+       m_Name = "[Luriel] Laby's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714539,
+       m_Name = "[Luriel] Noah's Autumn Travels Top Piece - Ivory",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714540,
+       m_Name = "[Luriel] Noah's Autumn Travels Bottom Piece - Ivory",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714545,
+       m_Name = "[Luriel] Noah's Autumn Travels Top Piece - Ash Grey",
+       m_Description = "Autumn Travels Top Piece. I like autumn because of clear blue sky, light breeze, singing leaves... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714546,
+       m_Name = "[Luriel] Noah's Autumn Travels Bottom Piece - Ash Grey",
+       m_Description = "Autumn Travels Bottom Piece. I like autumn because of clear blue sky, light breeze, dancing reeds... and you.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714786,
+       m_Name = "[Luriel] Laby's Romantic Summer Another Top Piece - Sky Soda",
+       m_Description = "An outfit perfect for the beach.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 714787,
+       m_Name = "[Luriel] Laby's Romantic Summer Another Top Piece - Orange Soda",
+       m_Description = "An outfit perfect for the beach.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 715209,
+       m_Name = "[Luriel] Noah Promotion Gloves",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 715307,
+       m_Name = "[Luriel] Lord Azoth Promotion Top Piece",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 715454,
+       m_Name = "[Luriel] Flame Lord Promotion Top Piece",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 715575,
+       m_Name = "[Luriel] Minerva Promotion Gloves",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 715898,
+       m_Name = "[Ariel] Growth Support Supply Mirror",
+       m_Description = "A supply equipment to keep calm and grow!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 715903,
+       m_Name = "[Ariel] Growth Support Supply Sickle",
+       m_Description = "A supply equipment to keep calm and grow!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 715904,
+       m_Name = "[Ariel] Growth Support Supply Top Piece",
+       m_Description = "A supply equipment to keep calm and grow!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 715905,
+       m_Name = "[Ariel] Growth Support Supply Bottom Piece",
+       m_Description = "A supply equipment to keep calm and grow!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 715906,
+       m_Name = "[Ariel] Growth Support Supply Gloves",
+       m_Description = "A supply equipment to keep calm and grow!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 715907,
+       m_Name = "[Ariel] Growth Support Supply Shoes",
+       m_Description = "A supply equipment to keep calm and grow!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 717831,
+       m_Name = "[Luriel] Lithia Promotion Gloves",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 717841,
+       m_Name = "[Ariel] Growth Support Supply Pickaxe",
+       m_Description = "A supply equipment to keep calm and grow!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 717842,
+       m_Name = "[Ariel] Growth Support Supply Top Piece",
+       m_Description = "A supply equipment to keep calm and grow!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 717843,
+       m_Name = "[Ariel] Growth Support Supply Bottom Piece",
+       m_Description = "A supply equipment to keep calm and grow!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 717844,
+       m_Name = "[Ariel] Growth Support Supply Gloves",
+       m_Description = "A supply equipment to keep calm and grow!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 717845,
+       m_Name = "[Ariel] Growth Support Supply Shoes",
+       m_Description = "A supply equipment to keep calm and grow!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 717905,
+       m_Name = "[Luriel] Hedgehog Adventurer (Ver. Lu)",
+       m_Description = "A costume suit given as a reward for saving the Hedgehog in Distress. You will be transformed into a Hedgehog Adventurer",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 718407,
+       m_Name = "Ain's Toy Block Pendulum",
+       m_Description = "A toy block weapon that I've built with my own hands! This time, it's a block pendulum! Do you like it, Ain?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 718423,
+       m_Name = "[Luriel] Ain's Toy Block Pendulum",
+       m_Description = "A toy block weapon that I've built with my own hands! This time, it's a block pendulum! Do you like it, Ain?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719637,
+       m_Name = "[Luriel] Rose's Elrios Detective Academy Guns - Original",
+       m_Description = "A necessary tool for subtle investigation",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719644,
+       m_Name = "[Luriel] Rose's Elrios Detective Academy Guns - Red",
+       m_Description = "A necessary tool for thorough investigation",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719768,
+       m_Name = "[Ariel] Eligos Top Piece (Elsword)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719778,
+       m_Name = "[Ariel] Eligos Top Piece (Aisha)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719788,
+       m_Name = "[Ariel] Eligos Top Piece (Rena)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719798,
+       m_Name = "[Ariel] Eligos Top Piece (Raven)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719808,
+       m_Name = "[Ariel] Eligos Top Piece (Eve)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719818,
+       m_Name = "[Ariel] Eligos Top Piece (Chung)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719828,
+       m_Name = "[Ariel] Eligos Top Piece (Ara)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719838,
+       m_Name = "[Ariel] Eligos Top Piece (Elesis)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719848,
+       m_Name = "[Ariel] Eligos Top Piece (Add)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719858,
+       m_Name = "[Ariel] Eligos Top Piece (Lu)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719868,
+       m_Name = "[Ariel] Eligos Top Piece (Ciel)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719878,
+       m_Name = "[Ariel] Eligos Top Piece (Rose)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719888,
+       m_Name = "[Ariel] Eligos Top Piece (Ain)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719898,
+       m_Name = "[Ariel] Eligos Top Piece (Laby)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719908,
+       m_Name = "[Ariel] Eligos Top Piece (Noah)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 719918,
+       m_Name = "[Ariel] Eligos Top Piece (Lithia)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 720030,
+       m_Name = "Ain's Golden Promotion Pendulum",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 721012,
+       m_Name = "Lu’s Golden Promotion Bottom Piece",
+       m_Description = "Lu’s Golden Promotion Bottom Piece\nIt’s sparkling shiny!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 721033,
+       m_Name = "Noah’s Golden Promotion Gloves",
+       m_Description = "Noah’s Golden Promotion Gloves\nIt’s sparkling shiny!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 721037,
+       m_Name = "Lithia’s Golden Promotion Gloves",
+       m_Description = "Lithia’s Golden Promotion Gloves\nIt’s sparkling shiny!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 721980,
+       m_Name = "[Luriel] Elsword's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 721992,
+       m_Name = "[Luriel] Aisha's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 721993,
+       m_Name = "[Luriel] Aisha's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722004,
+       m_Name = "[Luriel] Rena's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722005,
+       m_Name = "[Luriel] Rena's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722016,
+       m_Name = "[Luriel] Raven's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722028,
+       m_Name = "[Luriel] Eve's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722029,
+       m_Name = "[Luriel] Eve's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722040,
+       m_Name = "[Luriel] Chung's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722052,
+       m_Name = "[Luriel] Ara's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722053,
+       m_Name = "[Luriel] Ara's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722064,
+       m_Name = "[Luriel] Elesis's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722065,
+       m_Name = "[Luriel] Elesis's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722076,
+       m_Name = "[Luriel] Add's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722088,
+       m_Name = "[Luriel] Lu's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722089,
+       m_Name = "[Luriel] Lu's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722100,
+       m_Name = "[Luriel] Ciel's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722112,
+       m_Name = "[Luriel] Rose's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722113,
+       m_Name = "[Luriel] Rose's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722124,
+       m_Name = "[Luriel] Ain's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722136,
+       m_Name = "[Luriel] Laby's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722137,
+       m_Name = "[Luriel] Laby's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722148,
+       m_Name = "[Luriel] Noah's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722160,
+       m_Name = "[Luriel] Lithia's Novel Academy Top Piece - Prologue",
+       m_Description = "A top piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 722161,
+       m_Name = "[Luriel] Lithia's Novel Academy Bottom Piece - Prologue",
+       m_Description = "A bottom piece for novelist wannabes. How should this story begin?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723534,
+       m_Name = "Ain's Toy Block Pendulum - Black",
+       m_Description = "A toy block weapon that I've built with my own hands! This time, it's a block pendulum! Do you like it, Ain?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723550,
+       m_Name = "[Luriel] Ain's Toy Block Pendulum - Black",
+       m_Description = "A toy block weapon that I've built with my own hands! This time, it's a block pendulum! Do you like it, Ain?",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723576,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Elsword)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723577,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Aisha)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723578,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Rena)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723579,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Raven)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723580,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Eve)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723581,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Chung)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723582,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Ara)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723583,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Elesis)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723584,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Add)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723585,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Lu)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723586,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Ciel)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723587,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Rose)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723588,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Ain)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723589,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Laby)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723590,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Noah)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 723591,
+       m_Name = "[Luriel] Hedgehog Weapon (Ver. Lithia)",
+       m_Description = "A special weapon that contains the exact cute appearance of a hedgehog!\nYou feel like you’re going on the adventure together with this weapon.\nPyu Pyu, Pyu Pyu Pyu!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 800024,
+       m_Name = "Abyssal Presence Another Hair (Elsword)",
+       m_Description = "Hair manifested with twisted faith. Imbue into the darkness, the one who awakens in a noble descent and disarrayed light.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 800060,
+       m_Name = "Abyssal Presence Another Hair (Raven)",
+       m_Description = "Hair manifested with twisted faith. Imbue into the darkness, the one who awakens in a noble descent and disarrayed light.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 800084,
+       m_Name = "Abyssal Presence Another Hair (Chung)",
+       m_Description = "Hair manifested with twisted faith. Imbue into the darkness, the one who awakens in a noble descent and disarrayed light.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 800120,
+       m_Name = "Abyssal Presence Another Hair (Add)",
+       m_Description = "Hair manifested with twisted faith. Imbue into the darkness, the one who awakens in a noble descent and disarrayed light.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 800144,
+       m_Name = "Abyssal Presence Another Hair (Ciel)",
+       m_Description = "Hair manifested with twisted faith. Imbue into the darkness, the one who awakens in a noble descent and disarrayed light.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 800162,
+       m_Name = "Abyssal Presence Pendulum (Ain)",
+       m_Description = "A weapon manifested with twisted faith. Imbue into the darkness, the one who awakens in a noble descent and disarrayed light.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 800168,
+       m_Name = "Abyssal Presence Another Hair (Ain)",
+       m_Description = "Hair manifested with twisted faith. Imbue into the darkness, the one who awakens in a noble descent and disarrayed light.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 800192,
+       m_Name = "Abyssal Presence Another Hair (Noah)",
+       m_Description = "Hair manifested with twisted faith. Imbue into the darkness, the one who awakens in a noble descent and disarrayed light.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 800346,
+       m_Name = "Vita Fontana Pendulum (Ain)",
+       m_Description = "A graceful weapon of one who plays the melody of life. Breathe vitality into the soul with a beautiful performance.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 800522,
+       m_Name = "Erebus Elegy Pendulum (Ain)",
+       m_Description = "The weapon of the reaper that guides the dead. The fluttering flames shine upon the path the soul shall take.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 800908,
+       m_Name = "Crest Drain Pendulum (Ain)",
+       m_Description = "The weapon of the harbinger of disaster, rising from the shattering waves. None have ever beheld its true shape.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 900007,
+       m_Name = "Henir - Lord of Time and Space Bottom Piece (Lithia)",
+       m_Description = "An attire for the one who has conquered time and space.\nThe wearer will awaken a new strength.\nSpace-time is limitless. How much power will you conquer? -Glave- ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 900048,
+       m_Name = "Thanatos - Death Instinct Bottom Piece (Lithia)",
+       m_Description = "An armor that is enchanted with the power of Thanatos, God of Death. Covers the wearer in an aura of doom and suffering.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 900276,
+       m_Name = "Flos Magica Top Piece (Lithia)",
+       m_Description = "Top Piece of the witch taking care of the rose garden. The pink rose decorating the pure white robes symbolizes love.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 900457,
+       m_Name = "Rosa Lethe Pickaxe (Lithia)",
+       m_Description = "A dancer's weapon that shines the light of the soul. The glimmering light and joyful music soothes the grieving final night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 900458,
+       m_Name = "Rosa Lethe Top Piece (Lithia)",
+       m_Description = "A dancer's top piece that shines the light of the soul. The red sleeves waves and paints the final night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 900459,
+       m_Name = "Rosa Lethe Bottom Piece (Lithia)",
+       m_Description = "A dancer's bottom piece that shines the light of the soul. The red sleeves waves and paints the final night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 900460,
+       m_Name = "Rosa Lethe Gloves (Lithia)",
+       m_Description = "Dancer's gloves that shines the light of the soul. The red sleeves waves and paints the final night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 900461,
+       m_Name = "Rosa Lethe Shoes (Lithia)",
+       m_Description = "Dancer's shoes that shines the light of the soul. The red sleeves waves and paints the final night.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 900462,
+       m_Name = "Rosa Lethe Hair (Lithia)",
+       m_Description = "Dancer's hair that dances over the river of oblivion. The dark red hair sways with the fluid motion of dancing.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 900463,
+       m_Name = "Rosa Lethe: Ceremonial Lamp (Lithia)",
+       m_Description = "Ceremonial lamp that soothes the soul. Don't be sad, tonight will be most brilliantly in vain.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 900465,
+       m_Name = "Rosa Lethe: Flower of Lethe (Lithia)",
+       m_Description = "A flower that bloomed through tears. They bloom brilliantly and quietly fade away just like their lives.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 900473,
+       m_Name = "Gold Falcon Seal (Lithia)",
+       m_Description = "A seal blessed with the power of the Golden Falcon, 'The War Goddess Nate'.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 900607,
+       m_Name = "Horde of Darkness Top Piece (Lithia)",
+       m_Description = "Sovereign's top piece embraided with darkness. The black robes are noticeably noble, even in darkness.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 900617,
+       m_Name = "Eligos Top Piece (Lithia)",
+       m_Description = "A demonic top piece forged with desire for victory. Dark burning courage surrounds the way to victory with flames.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 901032,
+       m_Name = "Radiant Flower: Spirit Top Piece (Lithia)",
+       m_Description = "Symbol of beauty and splendor. An outfit for flower spirits.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 901212,
+       m_Name = "Evil Tracer - Mutated Commander Top Piece (Lithia)",
+       m_Description = "An armor that embodies a Mutated Commander. It is sealed with Commander - Mutant’s energy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 901213,
+       m_Name = "Evil Tracer - Mutated Commander Bottom Piece (Lithia)",
+       m_Description = "An armor that embodies a Mutated Commander. It is sealed with Commander - Mutant’s energy.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8200157,
+       m_Name = "[Cobo] Internet Cafe Exclusive Mirror",
+       m_Description = "Equipment for Adventurers who played Elsword in Internet Cafes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8200162,
+       m_Name = "[Cobo] Internet Cafe Exclusive Sickle",
+       m_Description = "Equipment for Adventurers who played Elsword in Internet Cafes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8200163,
+       m_Name = "[Cobo] Internet Cafe Exclusive Top Piece",
+       m_Description = "Equipment for Adventurers who played Elsword in Internet Cafes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8200164,
+       m_Name = "[Cobo] Internet Cafe Exclusive Bottom Piece",
+       m_Description = "Equipment for Adventurers who played Elsword in Internet Cafes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8200165,
+       m_Name = "[Cobo] Internet Cafe Exclusive Gloves",
+       m_Description = "Equipment for Adventurers who played Elsword in Internet Cafes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8200166,
+       m_Name = "[Cobo] Internet Cafe Exclusive Shoes",
+       m_Description = "Equipment for Adventurers who played Elsword in Internet Cafes.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8200167,
+       m_Name = "[Cobo] Internet Cafe Dedicated Exclusive Pickaxe",
+       m_Description = "Equipment for Adventurers who played Elsword in PC Gaming Centers",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8200168,
+       m_Name = "[Cobo] Internet Cafe Dedicated Exclusive Top Piece",
+       m_Description = "Equipment for Adventurers who played Elsword in PC Gaming Centers",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8200169,
+       m_Name = "[Cobo] Internet Cafe Dedicated Exclusive Bottom Piece",
+       m_Description = "Equipment for Adventurers who played Elsword in PC Gaming Centers",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8200170,
+       m_Name = "[Cobo] Internet Cafe Dedicated Exclusive Gloves",
+       m_Description = "Equipment for Adventurers who played Elsword in PC Gaming Centers",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8200171,
+       m_Name = "[Cobo] Internet Cafe Dedicated Exclusive Shoes",
+       m_Description = "Equipment for Adventurers who played Elsword in PC Gaming Centers",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 10681100,
+       m_Name = "(Old) Demon Subjugator Guns",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 10681101,
+       m_Name = "(Old) Intermediate Demon Subjugator Guns",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 10681102,
+       m_Name = "(Old) Advanced Demon Subjugator Guns",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 10681103,
+       m_Name = "(Old) Exceptional Demon Subjugator Guns",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 11017151,
+       m_Name = "Guardian Guns",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 11017152,
+       m_Name = "Intermediate Guardian Guns",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 11017153,
+       m_Name = "Advanced Guardian Guns",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 11017154,
+       m_Name = "Exceptional Guardian Guns",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 100006663,
+       m_Name = "Elrios Martial Artist Costume Suit (Aisha)",
+       m_Description = "A special costume only given to the winner of the Martial Arts Tournament.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 100006664,
+       m_Name = "Elrios Martial Artist Costume Suit (Rena)",
+       m_Description = "A special costume only given to the winner of the Martial Arts Tournament.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 100006666,
+       m_Name = "Elrios Martial Artist Costume Suit (Eve)",
+       m_Description = "A special costume only given to the winner of the Martial Arts Tournament.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 100006668,
+       m_Name = "Elrios Martial Artist Costume Suit (Ara)",
+       m_Description = "A special costume only given to the winner of the Martial Arts Tournament.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 100006669,
+       m_Name = "Elrios Martial Artist Costume Suit (Elesis)",
+       m_Description = "A special costume only given to the winner of the Martial Arts Tournament.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 100006673,
+       m_Name = "Elrios Martial Artist Costume Suit (Rose)",
+       m_Description = "A special costume only given to the winner of the Martial Arts Tournament.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 100006724,
+       m_Name = "Winter Plum Blossom Costume Suit (Aisha)",
+       m_Description = "Costume that symbolizes strength and nobility, like the flowers that adorn it.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 100006725,
+       m_Name = "Winter Plum Blossom Costume Suit (Rena)",
+       m_Description = "Costume that symbolizes strength and nobility, like the flowers that adorn it.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 100006727,
+       m_Name = "Winter Plum Blossom Costume Suit (Eve)",
+       m_Description = "Costume that symbolizes strength and nobility, like the flowers that adorn it.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 100006729,
+       m_Name = "Winter Plum Blossom Costume Suit (Ara)",
+       m_Description = "Costume that symbolizes strength and nobility, like the flowers that adorn it.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 100006730,
+       m_Name = "Winter Plum Blossom Costume Suit (Elesis)",
+       m_Description = "Costume that symbolizes strength and nobility, like the flowers that adorn it.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 100006734,
+       m_Name = "Winter Plum Blossom Costume Suit (Rose)",
+       m_Description = "Costume that symbolizes strength and nobility, like the flowers that adorn it.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160220042,
+       m_Name = "[ElsRift] Ain's Cat Eyes (Blue)",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160220043,
+       m_Name = "[ElsRift] Laby's Cat Eyes (Blue)",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160220044,
+       m_Name = "[ElsRift] Noah's Cat Eyes (Blue)",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160220104,
+       m_Name = "[ElsRift] Eve's Henir - Lord of Time and Space Weapon",
+       m_Description = "An attire for the one who has conquered time and space.\nThe wearer will awaken a new strength.\nSpace-time is limitless. How much power will you conquer? -Glave- ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160220185,
+       m_Name = "[ElsRift] Ain's Henir - Lord of Time and Space Top",
+       m_Description = "An attire for the one who has conquered time and space.\nThe wearer will awaken a new strength.\nSpace-time is limitless. How much power will you conquer? -Glave- ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160220206,
+       m_Name = "[ElsRift] Noah's Henir - Lord of Time and Space Bottom",
+       m_Description = "An attire for the one who has conquered time and space.\nThe wearer will awaken a new strength.\nSpace-time is limitless. How much power will you conquer? -Glave- ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160220389,
+       m_Name = "[ElsRift] Aisha's Promotion Top (Lord Azoth)",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160220836,
+       m_Name = "[ElsRift] Elesis's Promotion Top (Flame Lord)",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160220966,
+       m_Name = "[ElsRift] Ciel's Promotion Hair (Turbids)",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160220999,
+       m_Name = "[ElsRift] Lu's Promotion Weapon (Iblis)",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160221099,
+       m_Name = "[ElsRift] Rose's Promotion Gloves (Minerva)",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160221239,
+       m_Name = "[ElsRift] Noah's Promotion Gloves",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160221460,
+       m_Name = "[ElsRift] Ain's 3rd Awakening Promotion Crown (Bluhen)",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160221466,
+       m_Name = "[ElsRift] Laby's Hyperactive Great Birth Hair (Eternity Winner)",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\n#C4AD3B8Special animation NOT included!#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160221603,
+       m_Name = "[ElsRift] Lu/Ciel's Flames of Judgement - Demonic Dual Weapon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nA demonic energy formed in shape of a weapon. The weapon emanates a powerful blazing aura. Only those that are accepted as its true master can unlock its true potential.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160222916,
+       m_Name = "Chung's ELSTAR Trainee Cannon - Mono",
+       m_Description = "Make sure you're hydrated after practice! I've brought a huge water bottle to share!",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160223146,
+       m_Name = "[ElsRift] Ain's Awakening Class Eyes (Schatz Reprise)",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160223147,
+       m_Name = "[ElsRift] Ain's Awakening Class Eyes (Opferung)",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160223165,
+       m_Name = "[ElsRift] Solace's Insignia (Ver.Blue)",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160224425,
+       m_Name = "[ElsRift] Lu's Orange Puppy Costume",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\n#C4AD3B8★ Special Effects ★#CX\n- Hot Spring NPC (Shy Spirit, Charming Sirena) Buff Fee decreased by 50%\n- Decrease the time required to receive the buff by 50% when equipped inside the Hot Springs",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160224739,
+       m_Name = "[ElsRift] Rose's Sunny Spring Park Weapon - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160224844,
+       m_Name = "[ElsRift] Rose's Sunny Spring Park Weapon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160224972,
+       m_Name = "[ElsRift] Lithia's Cat Eyes (Blue)",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160224989,
+       m_Name = "[ElsRift] Lithia's Promotion Gloves",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225300,
+       m_Name = "[ElsRift] Aisha's Playful Coral Bottom - Salmon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225306,
+       m_Name = "[ElsRift] Rena's Playful Coral Bottom - Salmon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225318,
+       m_Name = "[ElsRift] Eve's Playful Coral Bottom - Salmon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225330,
+       m_Name = "[ElsRift] Ara's Playful Coral Bottom - Salmon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225336,
+       m_Name = "[ElsRift] Elesis's Playful Coral Bottom - Salmon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225346,
+       m_Name = "[ElsRift] Lu's Playful Coral Weapon - Salmon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225348,
+       m_Name = "[ElsRift] Lu's Playful Coral Bottom - Salmon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225360,
+       m_Name = "[ElsRift] Rose's Playful Coral Bottom - Salmon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225372,
+       m_Name = "[ElsRift] Laby's Playful Coral Bottom - Salmon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225396,
+       m_Name = "[ElsRift] Aisha's Playful Coral Bottom - Mint",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225402,
+       m_Name = "[ElsRift] Rena's Playful Coral Bottom - Mint",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225414,
+       m_Name = "[ElsRift] Eve's Playful Coral Bottom - Mint",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225426,
+       m_Name = "[ElsRift] Ara's Playful Coral Bottom - Mint",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225432,
+       m_Name = "[ElsRift] Elesis's Playful Coral Bottom - Mint",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225442,
+       m_Name = "[ElsRift] Lu's Playful Coral Weapon - Mint",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225444,
+       m_Name = "[ElsRift] Lu's Playful Coral Bottom - Mint",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225456,
+       m_Name = "[ElsRift] Rose's Playful Coral Bottom - Mint",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160225468,
+       m_Name = "[ElsRift] Laby's Playful Coral Bottom - Mint",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160226479,
+       m_Name = "[ElsRift] Ciel's Demon Parade Bottom - Onibi",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160226488,
+       m_Name = "[ElsRift] Rose's Demon Parade Hair - Jorogumo",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Sass#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227490,
+       m_Name = "[ElsRift] Lithia's Henir - Lord of Time and Space Bottom",
+       m_Description = "An attire for the one who has conquered time and space.\nThe wearer will awaken a new strength.\nSpace-time is limitless. How much power will you conquer? -Glave- ",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227693,
+       m_Name = "[ElsRift] Elsword's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227700,
+       m_Name = "[ElsRift] Aisha's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227701,
+       m_Name = "[ElsRift] Aisha's Spring Fling Bottom - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227707,
+       m_Name = "[ElsRift] Rena's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227708,
+       m_Name = "[ElsRift] Rena's Spring Fling Bottom - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227714,
+       m_Name = "[ElsRift] Raven's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227721,
+       m_Name = "[ElsRift] Eve's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227722,
+       m_Name = "[ElsRift] Eve's Spring Fling Bottom - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227728,
+       m_Name = "[ElsRift] Chung's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227735,
+       m_Name = "[ElsRift] Ara's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227736,
+       m_Name = "[ElsRift] Ara's Spring Fling Bottom - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227742,
+       m_Name = "[ElsRift] Elesis's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227743,
+       m_Name = "[ElsRift] Elesis's Spring Fling Bottom - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227749,
+       m_Name = "[ElsRift] Add's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227756,
+       m_Name = "[ElsRift] Lu's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227757,
+       m_Name = "[ElsRift] Lu's Spring Fling Bottom - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227763,
+       m_Name = "[ElsRift] Ciel's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227770,
+       m_Name = "[ElsRift] Rose's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227771,
+       m_Name = "[ElsRift] Rose's Spring Fling Bottom - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227777,
+       m_Name = "[ElsRift] Ain's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227784,
+       m_Name = "[ElsRift] Laby's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227785,
+       m_Name = "[ElsRift] Laby's Spring Fling Bottom - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227791,
+       m_Name = "[ElsRift] Noah's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227798,
+       m_Name = "[ElsRift] Lithia's Spring Fling Top - Bad Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227804,
+       m_Name = "[ElsRift] Elsword's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227811,
+       m_Name = "[ElsRift] Aisha's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227812,
+       m_Name = "[ElsRift] Aisha's Spring Fling Bottom - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227818,
+       m_Name = "[ElsRift] Rena's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227819,
+       m_Name = "[ElsRift] Rena's Spring Fling Bottom - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227825,
+       m_Name = "[ElsRift] Raven's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227832,
+       m_Name = "[ElsRift] Eve's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227833,
+       m_Name = "[ElsRift] Eve's Spring Fling Bottom - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227839,
+       m_Name = "[ElsRift] Chung's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227846,
+       m_Name = "[ElsRift] Ara's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227847,
+       m_Name = "[ElsRift] Ara's Spring Fling Bottom - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227853,
+       m_Name = "[ElsRift] Elesis's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227854,
+       m_Name = "[ElsRift] Elesis's Spring Fling Bottom - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227860,
+       m_Name = "[ElsRift] Add's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227867,
+       m_Name = "[ElsRift] Lu's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227868,
+       m_Name = "[ElsRift] Lu's Spring Fling Bottom - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227874,
+       m_Name = "[ElsRift] Ciel's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227881,
+       m_Name = "[ElsRift] Rose's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227882,
+       m_Name = "[ElsRift] Rose's Spring Fling Bottom - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227888,
+       m_Name = "[ElsRift] Ain's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227895,
+       m_Name = "[ElsRift] Laby's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227896,
+       m_Name = "[ElsRift] Laby's Spring Fling Bottom - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227902,
+       m_Name = "[ElsRift] Noah's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160227909,
+       m_Name = "[ElsRift] Lithia's Spring Fling Top - Good Ending",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228406,
+       m_Name = "[ElsRift] Aisha's Arcane Traveler Top - Virel",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228413,
+       m_Name = "[ElsRift] Rena's Arcane Traveler Top - Virel",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228427,
+       m_Name = "[ElsRift] Eve's Arcane Traveler Top - Virel",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228441,
+       m_Name = "[ElsRift] Ara's Arcane Traveler Top - Virel",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228448,
+       m_Name = "[ElsRift] Elesis's Arcane Traveler Top - Virel",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228462,
+       m_Name = "[ElsRift] Lu's Arcane Traveler Top - Virel",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228476,
+       m_Name = "[ElsRift] Rose's Arcane Traveler Top - Virel",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228490,
+       m_Name = "[ElsRift] Laby's Arcane Traveler Top - Virel",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228518,
+       m_Name = "[ElsRift] Aisha's Arcane Traveler Top - Apis",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228525,
+       m_Name = "[ElsRift] Rena's Arcane Traveler Top - Apis",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228539,
+       m_Name = "[ElsRift] Eve's Arcane Traveler Top - Apis",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228553,
+       m_Name = "[ElsRift] Ara's Arcane Traveler Top - Apis",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228560,
+       m_Name = "[ElsRift] Elesis's Arcane Traveler Top - Apis",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228574,
+       m_Name = "[ElsRift] Lu's Arcane Traveler Top - Apis",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228588,
+       m_Name = "[ElsRift] Rose's Arcane Traveler Top - Apis",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228602,
+       m_Name = "[ElsRift] Laby's Arcane Traveler Top - Apis",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228920,
+       m_Name = "[ElsRift] Elsword's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228927,
+       m_Name = "[ElsRift] Aisha's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228934,
+       m_Name = "[ElsRift] Rena's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228941,
+       m_Name = "[ElsRift] Raven's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228948,
+       m_Name = "[ElsRift] Eve's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228955,
+       m_Name = "[ElsRift] Chung's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228962,
+       m_Name = "[ElsRift] Ara's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228969,
+       m_Name = "[ElsRift] Elesis's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228976,
+       m_Name = "[ElsRift] Add's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228983,
+       m_Name = "[ElsRift] Lu's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228990,
+       m_Name = "[ElsRift] Ciel's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160228997,
+       m_Name = "[ElsRift] Rose's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160229004,
+       m_Name = "[ElsRift] Ain's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160229011,
+       m_Name = "[ElsRift] Laby's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160229018,
+       m_Name = "[ElsRift] Noah's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160229025,
+       m_Name = "[ElsRift] Lithia's Pure Vacation Another Top - Dark",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Guro#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160230132,
+       m_Name = "[ElsRift] Lithia's Lurid Purgatory Top",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Sass#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160230214,
+       m_Name = "[ElsRift] Chung's Gloomy Ruby Gloves",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8PhysicsTM#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160230284,
+       m_Name = "[ElsRift] Lithia's Gloomy Ruby Gloves",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8PhysicsTM#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160230326,
+       m_Name = "[ElsRift] Chung's Gloomy Sun Gloves",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8PhysicsTM#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160230396,
+       m_Name = "[ElsRift] Lithia's Gloomy Sun Gloves",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8PhysicsTM#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160230438,
+       m_Name = "[ElsRift] Chung's Gloomy Memory Gloves",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8PhysicsTM#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160230508,
+       m_Name = "[ElsRift] Lithia's Gloomy Memory Gloves",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8PhysicsTM#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160230981,
+       m_Name = "[ElsRift] Noah's Royal Soirée Top - Snow",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160230983,
+       m_Name = "[ElsRift] Noah's Royal Soirée Gloves - Snow",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160230984,
+       m_Name = "[ElsRift] Noah's Royal Soirée Shoes - Snow",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231023,
+       m_Name = "[ElsRift] Noah's Royal Soirée Top - Holly",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231025,
+       m_Name = "[ElsRift] Noah's Royal Soirée Gloves - Holly",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231026,
+       m_Name = "[ElsRift] Noah's Royal Soirée Shoes - Holly",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231590,
+       m_Name = "[ElsRift] Lu's Cryptic Agent Weapon - Breacher",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Sass#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231686,
+       m_Name = "[ElsRift] Lu's Cryptic Agent Weapon - Interceptor",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Sass#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231772,
+       m_Name = "[ElsRift] Elsword's Cocktail Top - Blue Lagoon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231794,
+       m_Name = "[ElsRift] Raven's Cocktail Top - Blue Lagoon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231809,
+       m_Name = "[ElsRift] Chung's Cocktail Top - Blue Lagoon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231831,
+       m_Name = "[ElsRift] Add's Cocktail Top - Blue Lagoon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231846,
+       m_Name = "[ElsRift] Ciel's Cocktail Top - Blue Lagoon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231861,
+       m_Name = "[ElsRift] Ain's Cocktail Top - Blue Lagoon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231876,
+       m_Name = "[ElsRift] Noah's Cocktail Top - Blue Lagoon",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231891,
+       m_Name = "[ElsRift] Elsword's Cocktail Top - Passion Punch",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231913,
+       m_Name = "[ElsRift] Raven's Cocktail Top - Passion Punch",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231928,
+       m_Name = "[ElsRift] Chung's Cocktail Top - Passion Punch",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231950,
+       m_Name = "[ElsRift] Add's Cocktail Top - Passion Punch",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231965,
+       m_Name = "[ElsRift] Ciel's Cocktail Top - Passion Punch",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231980,
+       m_Name = "[ElsRift] Ain's Cocktail Top - Passion Punch",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160231995,
+       m_Name = "[ElsRift] Noah's Cocktail Top - Passion Punch",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160232010,
+       m_Name = "[ElsRift] Elsword's Cocktail Top - Purple Rain",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160232032,
+       m_Name = "[ElsRift] Raven's Cocktail Top - Purple Rain",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160232047,
+       m_Name = "[ElsRift] Chung's Cocktail Top - Purple Rain",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160232069,
+       m_Name = "[ElsRift] Add's Cocktail Top - Purple Rain",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160232084,
+       m_Name = "[ElsRift] Ciel's Cocktail Top - Purple Rain",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160232099,
+       m_Name = "[ElsRift] Ain's Cocktail Top - Purple Rain",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160232114,
+       m_Name = "[ElsRift] Noah's Cocktail Top - Purple Rain",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 160232296,
+       m_Name = "[ElsRift] Rena's Sinful Devil Top - Sloth",
+       m_Description = "#C52AFE3[Custom Elrios Rift Item]#CX\n\nMade by #C4AD3B8Mika#CX",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 200042239,
+       m_Name = "Lu/Ciel's Star Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 200042242,
+       m_Name = "Lu/Ciel's Odd Eyes",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 200042254,
+       m_Name = "(시엘더미) 이에루 아이 루/시엘",
+}
+-- SKIPFIX piece cubes 2026-12-02 (mall_rework\ib_skipfix.py)
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8993962,
+       m_Name = "Horde of Darkness Top Cube",
+       m_Description = "Open it from your inventory.\n\nThe top piece of the Horde of Darkness set for the character who opens it.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8993982,
+       m_Name = "Eligos Top Cube",
+       m_Description = "Open it from your inventory.\n\nThe top piece of the Eligos set for the character who opens it.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8994122,
+       m_Name = "Ocean Pearl Top Cube",
+       m_Description = "Open it from your inventory.\n\nThe top piece of the Ocean Pearl set for the character who opens it.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8994162,
+       m_Name = "Flos Magica Top Cube",
+       m_Description = "Open it from your inventory.\n\nThe top piece of the Flos Magica set for the character who opens it.",
+}
+-- IBFILL2 piece cubes 2026-12-02 (mall_rework\ib_fill2.py)
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8993129,
+       m_Name = "Royal Maid/Servant Accessory (Face Bottom) Cube",
+       m_Description = "Open it from your inventory.\n\nThe accessory (face bottom) piece of the Royal Maid/Servant set for the character who opens it.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8993229,
+       m_Name = "Royal Blood Accessory (Face Bottom) Cube",
+       m_Description = "Open it from your inventory.\n\nThe accessory (face bottom) piece of the Royal Blood set for the character who opens it.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8993269,
+       m_Name = "Holy Unicorn Accessory (Face Bottom) Cube",
+       m_Description = "Open it from your inventory.\n\nThe accessory (face bottom) piece of the Holy Unicorn set for the character who opens it.",
+}
+-- IBFILL3 piece cubes 2026-12-03 (mall_rework/ib_fill3.py)
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8993288,
+       m_Name = "Dark Shadows Accessory (Face Middle) Cube",
+       m_Description = "Open it from your inventory.\n\nThe accessory (face middle) piece of the Dark Shadows set for the character who opens it.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8993290,
+       m_Name = "Dark Shadows Accessory (Top) Cube",
+       m_Description = "Open it from your inventory.\n\nThe accessory (top) piece of the Dark Shadows set for the character who opens it.",
+}
+-- PALETWILIGHT cubes 2026-12-03 (mall_rework/ib_newset.py)
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8990074,
+       m_Name = "Ice Burner (Pale/Twilight Shadows)",
+       m_Description = "Open it from your inventory.\n\n30%: a piece cube of the Pale/Twilight Shadows set (8 kinds) - it opens into that part for the character who opens it.\n70%: Magic Amulets up to Lv.15, Sage's Magic Stones, potions, upgrade and crafting materials.\nBonus: 3% chance of one more random Ice Burner.",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8994460,
+       m_Name = "Pale/Twilight Shadows Weapon Cube",
+       m_Description = "Open it from your inventory.\n\nThe weapon piece of the Pale/Twilight Shadows set for the character who opens it (Pale Shadows for male characters, Twilight Shadows for female ones).",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8994461,
+       m_Name = "Pale/Twilight Shadows Hair Cube",
+       m_Description = "Open it from your inventory.\n\nThe hair piece of the Pale/Twilight Shadows set for the character who opens it (Pale Shadows for male characters, Twilight Shadows for female ones).",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8994462,
+       m_Name = "Pale/Twilight Shadows Top Cube",
+       m_Description = "Open it from your inventory.\n\nThe top piece of the Pale/Twilight Shadows set for the character who opens it (Pale Shadows for male characters, Twilight Shadows for female ones).",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8994463,
+       m_Name = "Pale/Twilight Shadows Bottom Cube",
+       m_Description = "Open it from your inventory.\n\nThe bottom piece of the Pale/Twilight Shadows set for the character who opens it (Pale Shadows for male characters, Twilight Shadows for female ones).",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8994464,
+       m_Name = "Pale/Twilight Shadows Gloves Cube",
+       m_Description = "Open it from your inventory.\n\nThe gloves piece of the Pale/Twilight Shadows set for the character who opens it (Pale Shadows for male characters, Twilight Shadows for female ones).",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8994465,
+       m_Name = "Pale/Twilight Shadows Shoes Cube",
+       m_Description = "Open it from your inventory.\n\nThe shoes piece of the Pale/Twilight Shadows set for the character who opens it (Pale Shadows for male characters, Twilight Shadows for female ones).",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8994468,
+       m_Name = "Pale/Twilight Shadows Accessory (Face Middle) Cube",
+       m_Description = "Open it from your inventory.\n\nThe accessory (face middle) piece of the Pale/Twilight Shadows set for the character who opens it (Pale Shadows for male characters, Twilight Shadows for female ones).",
+}
+g_pItemManager:AddItemTempletTrans
+{
+       m_ItemID = 8994470,
+       m_Name = "Pale/Twilight Shadows Accessory (Top) Cube",
+       m_Description = "Open it from your inventory.\n\nThe accessory (top) piece of the Pale/Twilight Shadows set for the character who opens it (Pale Shadows for male characters, Twilight Shadows for female ones).",
+}

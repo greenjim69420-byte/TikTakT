@@ -319434,3 +319434,111 @@ g_pCX2SetItemManager:AddSetItemData_LUA
        m_Option4 = 40010,
        m_Option5 = 47705,
 }
+
+-- SKIPFIX 2026-12-02 sets of the SKIPFIX items
+
+g_pCX2SetItemManager:AddSetItemData_LUA
+{
+       m_SetID = 7943,
+       m_SetName = "Internet Cafe Exclusive Equipment",
+       m_NeedPartsNum = 5,
+       m_Option1 = 40106,
+       m_Option2 = 40006,
+       m_Option3 = 46606,
+       m_Option4 = 40206,
+       m_Option5 = 40606,
+       m_Option6 = 60912,
+       m_Option7 = 100003019,
+       m_Option8 = 100002019,
+}
+
+g_pCX2SetItemManager:AddSetItemData_LUA
+{
+       m_SetID = 9187,
+       m_SetName = "Growth Support Supply Equipment",
+       m_NeedPartsNum = 5,
+       m_Option1 = 40106,
+       m_Option2 = 40006,
+       m_Option3 = 46606,
+       m_Option4 = 40206,
+       m_Option5 = 40606,
+       m_Option6 = 100002019,
+}
+
+g_pCX2SetItemManager:AddSetItemData_LUA
+{
+       m_SetID = 9603,
+       m_SetName = "Internet Cafe Dedicated Equipment",
+       m_NeedPartsNum = 5,
+       m_Option1 = 40106,
+       m_Option2 = 40006,
+       m_Option3 = 46606,
+       m_Option4 = 40206,
+       m_Option5 = 40606,
+       m_Option6 = 60912,
+       m_Option7 = 100003019,
+       m_Option8 = 100002019,
+}
+
+g_pCX2SetItemManager:AddSetItemData_LUA
+{
+       m_SetID = 9638,
+       m_SetName = "Growth Support Supply Equipment",
+       m_NeedPartsNum = 5,
+       m_Option1 = 40106,
+       m_Option2 = 40006,
+       m_Option3 = 46606,
+       m_Option4 = 40206,
+       m_Option5 = 40606,
+       m_Option6 = 100002019,
+}
+
+g_pCX2SetItemManager:AddSetItemData_LUA
+{
+       m_SetID = 20942,
+       m_SetName = "Crimson Duke Set",
+       m_NeedPartsNum = 2,
+       m_Option1 = 40002,
+       m_Option2 = 40304,
+}
+
+g_pCX2SetItemManager:AddSetItemData_LUA
+{
+       m_SetID = 20942,
+       m_SetName = "Crimson Duke Set",
+       m_NeedPartsNum = 3,
+       m_Option1 = 40002,
+       m_Option2 = 40304,
+       m_Option3 = 40102,
+       m_Option4 = 40702,
+}
+
+g_pCX2SetItemManager:AddSetItemData_LUA
+{
+       m_SetID = 30152,
+       m_SetName = "Rosa Lethe",
+       m_NeedPartsNum = 2,
+       m_Option1 = 35618,
+       m_Option2 = 46606,
+}
+
+g_pCX2SetItemManager:AddSetItemData_LUA
+{
+       m_SetID = 30152,
+       m_SetName = "Rosa Lethe",
+       m_NeedPartsNum = 4,
+       m_Option1 = 35618,
+       m_Option2 = 46606,
+       m_Option3 = 40016,
+}
+
+g_pCX2SetItemManager:AddSetItemData_LUA
+{
+       m_SetID = 30152,
+       m_SetName = "Rosa Lethe",
+       m_NeedPartsNum = 5,
+       m_Option1 = 35618,
+       m_Option2 = 46606,
+       m_Option3 = 40016,
+       m_Option4 = 47709,
+}

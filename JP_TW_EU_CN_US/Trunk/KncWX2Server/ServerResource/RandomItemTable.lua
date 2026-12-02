@@ -208953,6 +208953,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399529,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400187,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200098, 304095, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200099, 333172, 100.00000, 0, 1 )
@@ -209028,6 +209032,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399537,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400188,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200104, 304096, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200105, 333173, 100.00000, 0, 1 )
@@ -209071,38 +209079,74 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200109,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400189,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400190,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400191,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400192,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400193,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400194,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400195,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400196,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400197,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993000, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993001, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993002, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993003, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993004, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993005, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993008, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993010, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993011, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200110, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993000, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993001, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993002, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993003, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993004, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993005, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993008, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993010, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 8993011, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200110, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990001,
@@ -209849,15 +209893,16 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7200200,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200201, 291141, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200202, 291151, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200203, 291161, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200204, 291171, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200205, 291181, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200206, 291191, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200201, 291141, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200202, 291151, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200203, 291161, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200204, 291171, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200205, 291181, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200206, 291191, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200207, 291201, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200208, 291211, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200209, 291221, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200209, 291221, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200209, 82128, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200210, 304103, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200210, 304113, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200211, 333180, 100.00000, 0, 1 )
@@ -210136,37 +210181,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7200244,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993020, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993021, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993022, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993023, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993024, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993025, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993030, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993031, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993032, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200245, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993020, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993021, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993022, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993023, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993024, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993025, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993030, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993031, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 8993032, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200245, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990002,
@@ -210230,21 +210275,61 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200252,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399849,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399850,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399851,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399852,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399853,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399854,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399855,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399856,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200253, 130942, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200253, 131730, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200254, 130947, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200254, 131736, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200255, 130952, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200255, 131742, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200256, 87435, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200256, 130957, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200256, 131748, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200257, 130962, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200257, 131754, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200258, 81295, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200259, 88419, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200260, 85693, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200253, 130942, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200253, 131730, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200253, 88508, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200254, 130947, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200254, 131736, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200254, 88516, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200255, 130952, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200255, 131742, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200255, 88524, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200256, 87435, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200256, 130957, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200256, 131748, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200256, 88532, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200257, 130962, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200257, 131754, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200257, 88540, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200258, 81295, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200258, 88548, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200259, 88419, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200259, 88556, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200260, 85693, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200260, 82594, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200261, 82450, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200261, 82465, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200262, 305735, 50.00000, 0, 1 )
@@ -210334,20 +210419,28 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7200267,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200268, 130938, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200268, 131726, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200269, 130943, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200269, 131732, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200270, 130948, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200270, 131738, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200271, 87431, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200271, 130953, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200271, 131744, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200272, 130958, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200272, 131750, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200273, 81291, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200274, 88415, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200275, 85689, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200268, 130938, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200268, 131726, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200268, 88504, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200269, 130943, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200269, 131732, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200269, 88512, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200270, 130948, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200270, 131738, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200270, 88520, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200271, 87431, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200271, 130953, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200271, 131744, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200271, 88528, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200272, 130958, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200272, 131750, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200272, 88536, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200273, 81291, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200273, 88544, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200274, 88415, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200274, 88552, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200275, 85689, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200275, 82590, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200276, 82446, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200276, 82461, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200277, 305731, 50.00000, 0, 1 )
@@ -210437,27 +210530,36 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7200282,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200283, 130939, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200283, 131727, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200284, 130944, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200284, 131733, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200285, 130949, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200285, 131739, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200286, 87432, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200286, 130954, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200286, 131745, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200287, 130959, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200287, 131751, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200288, 81292, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200289, 88416, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200290, 85690, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200283, 130939, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200283, 131727, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200283, 88505, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200284, 130944, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200284, 131733, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200284, 88513, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200285, 130949, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200285, 131739, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200285, 88521, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200286, 87432, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200286, 130954, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200286, 131745, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200286, 88529, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200287, 130959, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200287, 131751, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200287, 88537, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200288, 81292, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200288, 88545, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200289, 88416, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200289, 88553, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200290, 85690, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200290, 82591, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200291, 82447, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200291, 82462, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200292, 305732, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200292, 307972, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200293, 333449, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200293, 387191, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200294, 319177, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200294, 319177, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200294, 316930, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200295, 289988, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200295, 291750, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200296, 291938, 50.00000, 0, 1 )
@@ -210539,20 +210641,28 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7200297,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200298, 130940, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200298, 131728, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200299, 130945, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200299, 131734, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200300, 130950, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200300, 131740, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200301, 87433, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200301, 130955, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200301, 131746, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200302, 130960, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200302, 131752, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200303, 81293, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200304, 88417, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200305, 85691, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200298, 130940, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200298, 131728, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200298, 88506, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200299, 130945, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200299, 131734, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200299, 88514, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200300, 130950, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200300, 131740, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200300, 88522, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200301, 87433, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200301, 130955, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200301, 131746, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200301, 88530, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200302, 130960, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200302, 131752, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200302, 88538, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200303, 81293, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200303, 88546, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200304, 88417, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200304, 88554, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200305, 85691, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200305, 82592, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200306, 82448, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200306, 82463, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200307, 305733, 50.00000, 0, 1 )
@@ -210642,20 +210752,28 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7200312,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200313, 130941, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200313, 131729, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200314, 130946, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200314, 131735, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200315, 130951, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200315, 131741, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200316, 87434, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200316, 130956, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200316, 131747, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200317, 130961, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200317, 131753, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200318, 81294, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200319, 88418, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200320, 85692, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200313, 130941, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200313, 131729, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200313, 88507, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200314, 130946, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200314, 131735, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200314, 88515, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200315, 130951, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200315, 131741, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200315, 88523, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200316, 87434, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200316, 130956, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200316, 131747, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200316, 88531, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200317, 130961, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200317, 131753, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200317, 88539, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200318, 81294, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200318, 88547, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200319, 88418, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200319, 88555, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200320, 85692, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200320, 82593, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200321, 82449, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200321, 82464, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200322, 305734, 50.00000, 0, 1 )
@@ -210788,6 +210906,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200333,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400198,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400200,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400201,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400202,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400203,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400204,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400205,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400206,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200334, 307977, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200335, 387196, 100.00000, 0, 1 )
@@ -210831,6 +210981,38 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200339,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400207,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400209,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400210,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400211,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400212,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400213,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400214,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400215,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200340, 89211, 100.00000, 0, 1 )
@@ -210922,37 +211104,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7200354,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993040, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993041, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993042, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993043, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993044, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993045, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993048, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993050, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993051, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200355, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993040, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993041, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993042, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993043, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993044, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993045, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993048, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993050, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 8993051, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200355, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990003,
@@ -211064,8 +211246,9 @@ g_pRandomItemManager:AddRandomItemGroup( 7200374, 131308, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200374, 131388, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200375, 131313, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200375, 131389, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200376, 81185, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200376, 67000500, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200376, 81185, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200376, 67000500, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200376, 135518, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200377, 85736, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200377, 85747, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200377, 88435, 33.33333, 0, 1 )
@@ -211583,6 +211766,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399546,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400216,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200452, 304124, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200453, 333201, 100.00000, 0, 1 )
@@ -211658,6 +211845,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399554,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400217,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200458, 304125, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200459, 333202, 100.00000, 0, 1 )
@@ -211701,38 +211892,74 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200463,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400218,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400219,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400220,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400221,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400222,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400223,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400224,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400225,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400226,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993060, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993061, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993062, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993063, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993064, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993065, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993068, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993070, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993071, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200464, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993060, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993061, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993062, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993063, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993064, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993065, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993068, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993070, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 8993071, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200464, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990004,
@@ -212351,6 +212578,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399561,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400227,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200555, 309265, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200556, 900224, 100.00000, 0, 1 )
@@ -212395,38 +212626,74 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200560,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400228,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400229,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400230,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400231,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400232,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400233,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400234,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400235,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400236,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993080, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993081, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993082, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993083, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993084, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993085, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993090, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993092, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 62203, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993091, 2.22222, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993080, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993081, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993082, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993083, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993084, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993085, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993090, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993092, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 62203, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200561, 8993091, 3.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990005,
@@ -212445,7 +212712,8 @@ g_pRandomItemManager:AddRandomItemGroup( 7200563, 132065, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200564, 132071, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200565, 132077, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200566, 132083, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200567, 180135, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200567, 180135, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200567, 81847, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200568, 88421, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200569, 85695, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200570, 305721, 100.00000, 0, 1 )
@@ -212523,13 +212791,18 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200575,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400621,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200576, 132064, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200577, 132070, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200578, 132076, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200579, 132082, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200580, 132088, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200581, 180140, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200581, 180140, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200581, 81852, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200582, 88426, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200583, 85700, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200584, 305726, 100.00000, 0, 1 )
@@ -212607,13 +212880,18 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200589,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400622,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200590, 132060, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200591, 132066, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200592, 132072, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200593, 132078, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200594, 132084, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200595, 180136, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200595, 180136, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200595, 81848, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200596, 88422, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200597, 85696, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200598, 305722, 100.00000, 0, 1 )
@@ -212691,13 +212969,18 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200603,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400623,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200604, 132061, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200605, 132067, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200606, 132073, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200607, 132079, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200608, 132085, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200609, 180137, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200609, 180137, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200609, 81849, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200610, 88423, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200611, 85697, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200612, 305723, 100.00000, 0, 1 )
@@ -212775,13 +213058,18 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200617,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400624,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200618, 132062, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200619, 132068, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200620, 132074, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200621, 132080, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200622, 132086, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200623, 180138, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200623, 180138, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200623, 81850, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200624, 88424, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200625, 85698, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200626, 305724, 100.00000, 0, 1 )
@@ -212859,13 +213147,18 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200631,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400625,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200632, 132063, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200633, 132069, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200634, 132075, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200635, 132081, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200636, 132087, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200637, 180139, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200637, 180139, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200637, 81851, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200638, 88425, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200639, 85699, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200640, 305725, 100.00000, 0, 1 )
@@ -212943,6 +213236,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200645,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400626,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200646, 305727, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200647, 333462, 100.00000, 0, 1 )
@@ -213018,6 +213315,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399584,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400627,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200652, 305728, 100.00000, 0, 1 )
@@ -213095,37 +213396,41 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399592,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400628,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993100, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993101, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993102, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993103, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993104, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993105, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993108, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993110, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200658, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993100, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993101, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993102, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993103, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993104, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993105, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993108, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 8993110, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200658, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990006,
@@ -213263,6 +213568,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200672,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399857,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200673, 132551, 20.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200673, 132669, 20.00000, 0, 1 )
@@ -213387,6 +213696,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200686,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399858,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200687, 132547, 20.00000, 0, 1 )
@@ -213513,6 +213826,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200700,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399859,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200701, 132548, 20.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200701, 132666, 20.00000, 0, 1 )
@@ -213637,6 +213954,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200714,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399860,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200715, 132549, 20.00000, 0, 1 )
@@ -213763,6 +214084,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200728,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399861,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200729, 132550, 20.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200729, 132668, 20.00000, 0, 1 )
@@ -213888,6 +214213,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200742,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399862,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200743, 310810, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200743, 310819, 50.00000, 0, 1 )
@@ -213899,10 +214228,14 @@ g_pRandomItemManager:AddRandomItemGroup( 7200746, 288953, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200746, 288962, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200747, 296924, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200747, 296933, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200748, 284991, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200748, 285000, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200748, 285009, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200748, 285018, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200748, 284991, 12.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200748, 285000, 12.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200748, 285009, 12.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200748, 285018, 12.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200748, 100004374, 12.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200748, 100004383, 12.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200748, 100004392, 12.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200748, 100004401, 12.50000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8993128,
@@ -213971,37 +214304,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399600,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400237,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993120, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993121, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993122, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993123, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993124, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993125, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993128, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993137, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200749, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993120, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993121, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993122, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993123, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993124, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993125, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993128, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993137, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 62203, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200749, 8993129, 3.33333, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -214016,24 +214354,32 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7200749,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200750, 132848, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200750, 294178, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200751, 132854, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200751, 294186, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200752, 132860, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200752, 294194, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200753, 87630, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200753, 132866, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200753, 133285, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200753, 294202, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200754, 132872, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200754, 294210, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200755, 133234, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200755, 294218, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200756, 133509, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200756, 294226, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200757, 82106, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200757, 294234, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200750, 132848, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200750, 294178, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200750, 82020, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200751, 132854, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200751, 294186, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200751, 82028, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200752, 132860, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200752, 294194, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200752, 82036, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200753, 87630, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200753, 132866, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200753, 133285, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200753, 294202, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200753, 82044, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200754, 132872, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200754, 294210, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200754, 82052, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200755, 133234, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200755, 294218, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200755, 82060, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200756, 133509, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200756, 294226, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200756, 82068, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200757, 82106, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200757, 294234, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200757, 82076, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200758, 82084, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200758, 82507, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200758, 294242, 33.33333, 0, 1 )
@@ -214043,8 +214389,9 @@ g_pRandomItemManager:AddRandomItemGroup( 7200759, 308929, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200760, 336649, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200760, 901211, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200760, 901220, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200761, 318366, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200761, 323896, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200761, 318366, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200761, 323896, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200761, 326762, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200762, 163723, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200762, 291084, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200762, 294266, 33.33333, 0, 1 )
@@ -214130,24 +214477,32 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7200764,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200765, 132853, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200765, 294183, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200766, 132859, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200766, 294191, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200767, 132865, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200767, 294199, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200768, 87635, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200768, 132871, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200768, 133290, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200768, 294207, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200769, 132877, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200769, 294215, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200770, 133239, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200770, 294223, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200771, 133514, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200771, 294231, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200772, 82111, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200772, 294239, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200765, 132853, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200765, 294183, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200765, 82025, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200766, 132859, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200766, 294191, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200766, 82033, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200767, 132865, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200767, 294199, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200767, 82041, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200768, 87635, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200768, 132871, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200768, 133290, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200768, 294207, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200768, 82049, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200769, 132877, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200769, 294215, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200769, 82057, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200770, 133239, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200770, 294223, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200770, 82065, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200771, 133514, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200771, 294231, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200771, 82073, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200772, 82111, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200772, 294239, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200772, 82081, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200773, 82089, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200773, 82512, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200773, 294247, 33.33333, 0, 1 )
@@ -214245,32 +214600,41 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7200779,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200780, 132849, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200780, 294179, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200781, 132855, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200781, 294187, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200782, 132861, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200782, 294195, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200783, 87631, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200783, 132867, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200783, 133286, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200783, 294203, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200784, 132873, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200784, 294211, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200785, 133235, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200785, 294219, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200786, 133510, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200786, 294227, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200787, 82107, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200787, 294235, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200780, 132849, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200780, 294179, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200780, 82021, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200781, 132855, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200781, 294187, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200781, 82029, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200782, 132861, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200782, 294195, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200782, 82037, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200783, 87631, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200783, 132867, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200783, 133286, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200783, 294203, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200783, 82045, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200784, 132873, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200784, 294211, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200784, 82053, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200785, 133235, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200785, 294219, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200785, 82061, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200786, 133510, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200786, 294227, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200786, 82069, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200787, 82107, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200787, 294235, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200787, 82077, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200788, 82085, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200788, 82508, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200788, 294243, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200789, 306414, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200789, 307058, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200789, 308930, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200790, 336650, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200790, 901221, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200790, 336650, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200790, 901221, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200790, 901212, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200791, 318367, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200791, 323897, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200791, 326763, 33.33333, 0, 1 )
@@ -214359,32 +214723,41 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7200794,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200795, 132850, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200795, 294180, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200796, 132856, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200796, 294188, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200797, 132862, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200797, 294196, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200798, 87632, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200798, 132868, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200798, 133287, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200798, 294204, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200799, 132874, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200799, 294212, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200800, 133236, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200800, 294220, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200801, 133511, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200801, 294228, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200802, 82108, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200802, 294236, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200795, 132850, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200795, 294180, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200795, 82022, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200796, 132856, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200796, 294188, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200796, 82030, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200797, 132862, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200797, 294196, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200797, 82038, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200798, 87632, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200798, 132868, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200798, 133287, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200798, 294204, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200798, 82046, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200799, 132874, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200799, 294212, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200799, 82054, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200800, 133236, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200800, 294220, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200800, 82062, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200801, 133511, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200801, 294228, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200801, 82070, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200802, 82108, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200802, 294236, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200802, 82078, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200803, 82086, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200803, 82509, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200803, 294244, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200804, 306415, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200804, 307059, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200804, 308931, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200805, 336651, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200805, 901222, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200805, 336651, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200805, 901222, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200805, 901213, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200806, 318368, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200806, 323898, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200806, 326764, 33.33333, 0, 1 )
@@ -214473,24 +214846,32 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7200809,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200810, 132851, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200810, 294181, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200811, 132857, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200811, 294189, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200812, 132863, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200812, 294197, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200813, 87633, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200813, 132869, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200813, 133288, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200813, 294205, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200814, 132875, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200814, 294213, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200815, 133237, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200815, 294221, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200816, 133512, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200816, 294229, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200817, 82109, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200817, 294237, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200810, 132851, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200810, 294181, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200810, 82023, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200811, 132857, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200811, 294189, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200811, 82031, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200812, 132863, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200812, 294197, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200812, 82039, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200813, 87633, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200813, 132869, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200813, 133288, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200813, 294205, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200813, 82047, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200814, 132875, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200814, 294213, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200814, 82055, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200815, 133237, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200815, 294221, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200815, 82063, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200816, 133512, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200816, 294229, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200816, 82071, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200817, 82109, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200817, 294237, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200817, 82079, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200818, 82087, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200818, 82510, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200818, 294245, 33.33333, 0, 1 )
@@ -214588,24 +214969,32 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7200824,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200825, 132852, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200825, 294182, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200826, 132858, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200826, 294190, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200827, 132864, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200827, 294198, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200828, 87634, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200828, 132870, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200828, 133289, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200828, 294206, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200829, 132876, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200829, 294214, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200830, 133238, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200830, 294222, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200831, 133513, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200831, 294230, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200832, 82110, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200832, 294238, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200825, 132852, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200825, 294182, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200825, 82024, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200826, 132858, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200826, 294190, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200826, 82032, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200827, 132864, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200827, 294198, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200827, 82040, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200828, 87634, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200828, 132870, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200828, 133289, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200828, 294206, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200828, 82048, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200829, 132876, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200829, 294214, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200829, 82056, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200830, 133238, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200830, 294222, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200830, 82064, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200831, 133513, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200831, 294230, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200831, 82072, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200832, 82110, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200832, 294238, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200832, 82080, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200833, 82088, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200833, 82511, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200833, 294246, 33.33333, 0, 1 )
@@ -214785,28 +215174,49 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399608,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400238,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200846, 294184, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200847, 294192, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200848, 294200, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200849, 294208, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200850, 294216, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200851, 294224, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200852, 92509, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200852, 294232, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200853, 92510, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200853, 294240, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200854, 294248, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200846, 294184, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200846, 82027, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200846, 82136, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200847, 294192, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200847, 82035, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200847, 82137, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200848, 294200, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200848, 82043, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200848, 82138, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200849, 294208, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200849, 82051, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200849, 82139, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200850, 294216, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200850, 82059, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200850, 82140, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200851, 294224, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200851, 82067, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200851, 82141, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200852, 92509, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200852, 294232, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200852, 82075, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200853, 92510, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200853, 294240, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200853, 82083, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200854, 294248, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200854, 82091, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200855, 306421, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200855, 307064, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200855, 308935, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200856, 901217, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200856, 901227, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200856, 901217, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200856, 901227, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200856, 336657, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200857, 318374, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200857, 323903, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200857, 326768, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200858, 163730, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200858, 291092, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200858, 163730, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200858, 291092, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200858, 294272, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200859, 294280, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200859, 294822, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200859, 294830, 33.33333, 0, 1 )
@@ -215067,38 +215477,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7200890,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993140, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993141, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993142, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993143, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993144, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993145, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993148, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993150, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993151, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993152, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200891, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993140, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993141, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993142, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993143, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993144, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993145, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993148, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993150, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993151, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 8993152, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200891, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990008,
@@ -215196,6 +215606,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200905,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399863,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200906, 133434, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200907, 133440, 100.00000, 0, 1 )
@@ -215280,6 +215694,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200919,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399864,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200920, 133430, 100.00000, 0, 1 )
@@ -215366,6 +215784,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200933,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399865,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200934, 133431, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200935, 133437, 100.00000, 0, 1 )
@@ -215450,6 +215872,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200947,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399866,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200948, 133432, 100.00000, 0, 1 )
@@ -215536,6 +215962,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200961,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399867,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200962, 133433, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200963, 133439, 100.00000, 0, 1 )
@@ -215621,6 +216051,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7200975,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399868,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200976, 309275, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200977, 900340, 100.00000, 0, 1 )
@@ -215692,6 +216126,14 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
               m_iItemGroupID = 7399615,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400239,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400240,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7200982, 309274, 100.00000, 0, 1 )
@@ -215765,37 +216207,45 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
               m_iItemGroupID = 7399622,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400241,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400242,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993160, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993161, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993162, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993163, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993164, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993165, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993168, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993170, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200988, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993160, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993161, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993162, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993163, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993164, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993165, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993168, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 8993170, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200988, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990009,
@@ -215893,6 +216343,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201002,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399869,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201003, 81025, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201004, 81035, 100.00000, 0, 1 )
@@ -215977,6 +216431,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201016,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399870,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201017, 81021, 100.00000, 0, 1 )
@@ -216063,6 +216521,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201030,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399871,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201031, 81022, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201032, 81032, 100.00000, 0, 1 )
@@ -216147,6 +216609,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201044,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399872,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201045, 81023, 100.00000, 0, 1 )
@@ -216233,6 +216699,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201058,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399873,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201059, 81024, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201060, 81034, 100.00000, 0, 1 )
@@ -216318,6 +216788,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201072,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399874,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201073, 306409, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201074, 900704, 100.00000, 0, 1 )
@@ -216394,6 +216868,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399638,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400244,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201079, 306410, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201080, 900705, 100.00000, 0, 1 )
@@ -216442,39 +216920,67 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399639,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400245,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400246,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400247,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400248,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400249,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400250,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400251,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993180, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993181, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993182, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993183, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993184, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993185, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993190, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993191, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993196, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 62203, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993187, 2.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993180, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993181, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993182, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993183, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993184, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993185, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993190, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993191, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993196, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 62203, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201085, 8993187, 3.00000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -217207,6 +217713,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399670,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400254,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201182, 88976, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201182, 88985, 50.00000, 0, 1 )
@@ -217264,40 +217774,71 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201188,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400255,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400256,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400257,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400258,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400259,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400260,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400261,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400262,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993200, 1.81818, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993201, 1.81818, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993202, 1.81818, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993203, 1.81818, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993204, 1.81818, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993205, 1.81818, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993210, 1.81818, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993211, 1.81818, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993216, 1.81818, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 62203, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993207, 1.81818, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993208, 1.81818, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993200, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993201, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993202, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993203, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993204, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993205, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993210, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993211, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993216, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 62203, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201189, 8993207, 3.00000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -217396,6 +217937,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201203,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399875,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201204, 81304, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201205, 81314, 100.00000, 0, 1 )
@@ -217480,6 +218025,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201217,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399876,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201218, 81300, 100.00000, 0, 1 )
@@ -217566,6 +218115,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201231,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399877,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201232, 81301, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201233, 81311, 100.00000, 0, 1 )
@@ -217650,6 +218203,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201245,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399878,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201246, 81302, 100.00000, 0, 1 )
@@ -217736,6 +218293,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201259,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399879,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201260, 81303, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201261, 81313, 100.00000, 0, 1 )
@@ -217821,6 +218382,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201273,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399880,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201274, 310829, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201275, 901068, 100.00000, 0, 1 )
@@ -217896,6 +218461,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399678,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400263,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201280, 310830, 100.00000, 0, 1 )
@@ -217973,38 +218542,43 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399686,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400264,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993220, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993221, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993222, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993223, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993224, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993225, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993227, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993230, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993237, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201286, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993220, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993221, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993222, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993223, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993224, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993225, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993227, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993230, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993237, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 62203, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201286, 8993229, 3.00000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -218019,20 +218593,24 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7201286,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201287, 81390, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201287, 81470, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201288, 81400, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201288, 81480, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201289, 81410, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201289, 81490, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201287, 81390, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201287, 81470, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201287, 85050, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201288, 81400, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201288, 81480, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201288, 85120, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201289, 81410, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201289, 81490, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201289, 85190, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201290, 81420, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201290, 81500, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201290, 85260, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201291, 81430, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201291, 81510, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201291, 85330, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201292, 81440, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201292, 81520, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201292, 81440, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201292, 81520, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201292, 85400, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201293, 133489, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201293, 133499, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201294, 82170, 50.00000, 0, 1 )
@@ -218126,18 +218704,24 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7201301,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201302, 81395, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201302, 81396, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201302, 81475, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201302, 81476, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201303, 81405, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201303, 81406, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201303, 81485, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201303, 81486, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201304, 81415, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201304, 81416, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201304, 81495, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201304, 81496, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201302, 81395, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201302, 81396, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201302, 81475, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201302, 81476, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201302, 85100, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201302, 85110, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201303, 81405, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201303, 81406, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201303, 81485, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201303, 81486, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201303, 85170, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201303, 85180, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201304, 81415, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201304, 81416, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201304, 81495, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201304, 81496, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201304, 85240, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201304, 85250, 16.66667, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201305, 81425, 16.66667, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201305, 81426, 16.66667, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201305, 81505, 16.66667, 0, 1 )
@@ -218150,10 +218734,12 @@ g_pRandomItemManager:AddRandomItemGroup( 7201306, 81515, 16.66667, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201306, 81516, 16.66667, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201306, 85380, 16.66667, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201306, 85390, 16.66667, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201307, 81445, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201307, 81446, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201307, 81525, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201307, 81526, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201307, 81445, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201307, 81446, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201307, 81525, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201307, 81526, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201307, 85450, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201307, 85460, 16.66667, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201308, 133494, 25.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201308, 133495, 25.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201308, 133504, 25.00000, 0, 1 )
@@ -218267,23 +218853,27 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7201316,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201317, 81391, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201317, 81471, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201317, 200960, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201317, 201010, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201317, 100000031, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201318, 81401, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201318, 81481, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201319, 81411, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201319, 81491, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201317, 81391, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201317, 81471, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201317, 200960, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201317, 201010, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201317, 100000031, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201317, 85060, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201318, 81401, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201318, 81481, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201318, 85130, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201319, 81411, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201319, 81491, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201319, 85200, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201320, 81421, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201320, 81501, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201320, 85270, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201321, 81431, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201321, 81511, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201321, 85340, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201322, 81441, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201322, 81521, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201322, 81441, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201322, 81521, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201322, 85410, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201323, 133490, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201323, 133500, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201324, 82171, 50.00000, 0, 1 )
@@ -218377,23 +218967,27 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7201331,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201332, 81392, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201332, 81472, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201332, 200970, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201332, 201020, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201332, 100000032, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201333, 81402, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201333, 81482, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201334, 81412, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201334, 81492, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201332, 81392, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201332, 81472, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201332, 200970, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201332, 201020, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201332, 100000032, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201332, 85070, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201333, 81402, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201333, 81482, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201333, 85140, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201334, 81412, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201334, 81492, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201334, 85210, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201335, 81422, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201335, 81502, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201335, 85280, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201336, 81432, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201336, 81512, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201336, 85350, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201337, 81442, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201337, 81522, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201337, 81442, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201337, 81522, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201337, 85420, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201338, 133491, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201338, 133501, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201339, 82172, 50.00000, 0, 1 )
@@ -218487,23 +219081,27 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7201346,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201347, 81393, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201347, 81473, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201347, 200980, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201347, 201030, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201347, 100000033, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201348, 81403, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201348, 81483, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201349, 81413, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201349, 81493, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201347, 81393, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201347, 81473, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201347, 200980, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201347, 201030, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201347, 100000033, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201347, 85080, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201348, 81403, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201348, 81483, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201348, 85150, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201349, 81413, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201349, 81493, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201349, 85220, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201350, 81423, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201350, 81503, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201350, 85290, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201351, 81433, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201351, 81513, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201351, 85360, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201352, 81443, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201352, 81523, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201352, 81443, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201352, 81523, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201352, 85430, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201353, 133492, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201353, 133502, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201354, 82173, 50.00000, 0, 1 )
@@ -218597,23 +219195,27 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7201361,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201362, 81394, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201362, 81474, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201362, 200990, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201362, 201040, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201362, 100000034, 20.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201363, 81404, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201363, 81484, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201364, 81414, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201364, 81494, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201362, 81394, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201362, 81474, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201362, 200990, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201362, 201040, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201362, 100000034, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201362, 85090, 16.66667, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201363, 81404, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201363, 81484, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201363, 85160, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201364, 81414, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201364, 81494, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201364, 85230, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201365, 81424, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201365, 81504, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201365, 85300, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201366, 81434, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201366, 81514, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201366, 85370, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201367, 81444, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201367, 81524, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201367, 81444, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201367, 81524, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201367, 85440, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201368, 133493, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201368, 133503, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201369, 82174, 50.00000, 0, 1 )
@@ -218757,6 +219359,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201382,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400265,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400266,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400267,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400268,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400269,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400270,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400271,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400272,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400273,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201383, 306980, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201383, 306991, 50.00000, 0, 1 )
@@ -218807,6 +219445,42 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201388,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400274,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400275,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400276,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400277,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400278,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400279,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400280,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400281,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400282,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201389, 306981, 50.00000, 0, 1 )
@@ -218859,6 +219533,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201394,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400283,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400284,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400285,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400286,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400287,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400288,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400289,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400290,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400291,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201395, 306982, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201395, 306993, 50.00000, 0, 1 )
@@ -218910,39 +219620,75 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201400,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400292,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400293,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400294,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400295,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400296,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400297,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400298,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400299,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400300,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993240, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993241, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993242, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993243, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993244, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993245, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993248, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993249, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993250, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993251, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201401, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993240, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993241, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993242, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993243, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993244, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993245, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993248, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993249, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993250, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 8993251, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201401, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990013,
@@ -219306,6 +220052,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201460,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399732,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201461, 81552, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201462, 81562, 100.00000, 0, 1 )
@@ -219490,7 +220240,8 @@ g_pRandomItemManager:AddRandomItemGroup( 7201492, 336679, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201493, 318764, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201494, 289236, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201495, 292044, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201496, 288015, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201496, 288015, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201496, 89710, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8993268,
@@ -219526,6 +220277,42 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201496,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400301,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400302,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400303,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400304,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400305,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400306,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400307,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400308,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400309,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201497, 307077, 100.00000, 0, 1 )
@@ -219571,38 +220358,75 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201502,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400310,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400311,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400312,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400313,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400314,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400315,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400316,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400317,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400318,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993260, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993261, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993262, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993263, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993264, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993265, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993268, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993270, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993277, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201503, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993260, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993261, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993262, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993263, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993264, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993265, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993268, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993270, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993277, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 62203, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201503, 8993269, 3.00000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -219630,30 +220454,69 @@ g_pRandomItemManager:AddRandomItemTemplet
        m_UseCondition = USE_CONDITION["UC_ANYONE"],
        m_KeyItemID = 0,
        m_RequiredKeyCount = 0,
-
        {
               m_cUnitClass = UNIT_CLASS["UC_NONE"],
               m_iItemGroupID = 7200001,
        },
        {
               m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
-              m_iItemGroupID = 7201504,
+              m_iItemGroupID = 7400529,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400530,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400531,
        },
        {
               m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
-              m_iItemGroupID = 7201505,
+              m_iItemGroupID = 7400532,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400533,
        },
        {
               m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
-              m_iItemGroupID = 7201506,
+              m_iItemGroupID = 7400534,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400535,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400536,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400537,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400538,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400539,
        },
        {
               m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
-              m_iItemGroupID = 7201507,
+              m_iItemGroupID = 7400540,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400541,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400542,
        },
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
-              m_iItemGroupID = 7201508,
+              m_iItemGroupID = 7400543,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201509, 88205, 100.00000, 0, 1 )
@@ -219674,26 +220537,69 @@ g_pRandomItemManager:AddRandomItemTemplet
        m_UseCondition = USE_CONDITION["UC_ANYONE"],
        m_KeyItemID = 0,
        m_RequiredKeyCount = 0,
-
        {
               m_cUnitClass = UNIT_CLASS["UC_NONE"],
               m_iItemGroupID = 7200001,
        },
        {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400544,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400545,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400546,
+       },
+       {
               m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
-              m_iItemGroupID = 7201509,
+              m_iItemGroupID = 7400547,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400548,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400549,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400550,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400551,
        },
        {
               m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
-              m_iItemGroupID = 7201510,
+              m_iItemGroupID = 7400552,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400553,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400554,
        },
        {
               m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
-              m_iItemGroupID = 7201511,
+              m_iItemGroupID = 7400555,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400556,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400557,
        },
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
-              m_iItemGroupID = 7201512,
+              m_iItemGroupID = 7400558,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201513, 88201, 100.00000, 0, 1 )
@@ -219705,18 +220611,69 @@ g_pRandomItemManager:AddRandomItemTemplet
        m_UseCondition = USE_CONDITION["UC_ANYONE"],
        m_KeyItemID = 0,
        m_RequiredKeyCount = 0,
-
        {
               m_cUnitClass = UNIT_CLASS["UC_NONE"],
               m_iItemGroupID = 7200001,
        },
        {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400559,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400560,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400561,
+       },
+       {
               m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
-              m_iItemGroupID = 7201513,
+              m_iItemGroupID = 7400562,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400563,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400564,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400565,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400566,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400567,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400568,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400569,
        },
        {
               m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
-              m_iItemGroupID = 7201514,
+              m_iItemGroupID = 7400570,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400571,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400572,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7400573,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201515, 88202, 100.00000, 0, 1 )
@@ -219728,18 +220685,69 @@ g_pRandomItemManager:AddRandomItemTemplet
        m_UseCondition = USE_CONDITION["UC_ANYONE"],
        m_KeyItemID = 0,
        m_RequiredKeyCount = 0,
-
        {
               m_cUnitClass = UNIT_CLASS["UC_NONE"],
               m_iItemGroupID = 7200001,
        },
        {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400574,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400575,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400576,
+       },
+       {
               m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
-              m_iItemGroupID = 7201515,
+              m_iItemGroupID = 7400577,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400578,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400579,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400580,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400581,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400582,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400583,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400584,
        },
        {
               m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
-              m_iItemGroupID = 7201516,
+              m_iItemGroupID = 7400585,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400586,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400587,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7400588,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201517, 88203, 100.00000, 0, 1 )
@@ -219751,18 +220759,69 @@ g_pRandomItemManager:AddRandomItemTemplet
        m_UseCondition = USE_CONDITION["UC_ANYONE"],
        m_KeyItemID = 0,
        m_RequiredKeyCount = 0,
-
        {
               m_cUnitClass = UNIT_CLASS["UC_NONE"],
               m_iItemGroupID = 7200001,
        },
        {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400589,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400590,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400591,
+       },
+       {
               m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
-              m_iItemGroupID = 7201517,
+              m_iItemGroupID = 7400592,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400593,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400594,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400595,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400596,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400597,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400598,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400599,
        },
        {
               m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
-              m_iItemGroupID = 7201518,
+              m_iItemGroupID = 7400600,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400601,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400602,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7400603,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201519, 88204, 100.00000, 0, 1 )
@@ -219774,48 +220833,101 @@ g_pRandomItemManager:AddRandomItemTemplet
        m_UseCondition = USE_CONDITION["UC_ANYONE"],
        m_KeyItemID = 0,
        m_RequiredKeyCount = 0,
-
        {
               m_cUnitClass = UNIT_CLASS["UC_NONE"],
               m_iItemGroupID = 7200001,
        },
        {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400604,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400605,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400606,
+       },
+       {
               m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
-              m_iItemGroupID = 7201519,
+              m_iItemGroupID = 7400607,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400608,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400609,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400610,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400611,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400612,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400613,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400614,
        },
        {
               m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
-              m_iItemGroupID = 7201520,
+              m_iItemGroupID = 7400615,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400616,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400617,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7400618,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 8993280, 3.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 8993281, 3.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 8993282, 3.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 8993283, 3.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 8993284, 3.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 8993285, 3.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201521, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 8993280, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 8993281, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 8993282, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 8993283, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 8993284, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 8993285, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 62203, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 8993288, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201521, 8993290, 3.75000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990015,
@@ -219874,6 +220986,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201527,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399881,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399882,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399883,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399884,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399885,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399886,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399887,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399888,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399889,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201528, 310450, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201529, 901151, 100.00000, 0, 1 )
@@ -219919,6 +221067,42 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201533,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399890,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399891,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399892,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399893,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399894,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399895,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399896,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399897,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399898,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201534, 310446, 100.00000, 0, 1 )
@@ -219966,6 +221150,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201539,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399899,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399900,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399901,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399902,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399903,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399904,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399905,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399906,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399907,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201540, 310447, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201541, 901148, 100.00000, 0, 1 )
@@ -220011,6 +221231,42 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201545,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399908,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399909,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399910,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399911,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399912,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399913,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399914,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399915,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399916,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201546, 310448, 100.00000, 0, 1 )
@@ -220058,6 +221314,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201551,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399917,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399918,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399919,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399920,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399921,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399922,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399923,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399924,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399925,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201552, 310449, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201553, 901150, 100.00000, 0, 1 )
@@ -220103,6 +221395,42 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201557,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399926,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399927,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399928,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399929,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399930,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399931,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399932,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399933,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399934,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201558, 310451, 100.00000, 0, 1 )
@@ -220150,6 +221478,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201563,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400319,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400320,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400321,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400322,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400323,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400324,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400325,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400327,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201564, 310452, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201565, 901153, 100.00000, 0, 1 )
@@ -220196,6 +221556,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201569,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400328,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400329,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400330,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400331,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400332,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400333,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400334,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400336,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201570, 310453, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201571, 901154, 100.00000, 0, 1 )
@@ -220240,38 +221632,74 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201575,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400337,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400338,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400339,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400340,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400341,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400342,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400343,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400344,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400345,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993300, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993301, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993302, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993303, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993304, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993305, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993307, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993310, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993311, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201576, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993300, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993301, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993302, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993303, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993304, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993305, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993307, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993310, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 8993311, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201576, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990016,
@@ -220368,6 +221796,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201590,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7399733,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201591, 81874, 100.00000, 0, 1 )
@@ -220863,6 +222295,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201671,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400346,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400347,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400348,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400349,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400350,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400351,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400352,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400353,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400354,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201672, 307957, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201673, 387176, 100.00000, 0, 1 )
@@ -220907,38 +222375,74 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201677,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400355,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400356,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400357,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400358,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400359,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400360,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400361,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400362,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400363,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993320, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993321, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993322, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993323, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993324, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993325, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993327, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993330, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993337, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201678, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993320, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993321, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993322, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993323, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993324, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993325, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993327, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993330, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 8993337, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201678, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -221530,6 +223034,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201774,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400364,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400365,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400366,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400367,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400368,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400369,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400370,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400371,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400372,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201775, 311535, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201776, 324351, 100.00000, 0, 1 )
@@ -221568,6 +223108,46 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201779,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7399734,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400373,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400374,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400375,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400376,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400377,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400378,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400379,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400380,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400381,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201780, 284710, 100.00000, 0, 1 )
@@ -221659,37 +223239,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7201794,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993340, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993341, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993342, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993343, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993344, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993345, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993347, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993350, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993352, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201795, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993340, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993341, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993342, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993343, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993344, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993345, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993347, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993350, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 8993352, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201795, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990018,
@@ -221746,6 +223326,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201801,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7399735,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399935,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399936,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399937,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399938,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399939,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399940,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399941,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399942,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201802, 82457, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201803, 307966, 100.00000, 0, 1 )
@@ -221794,6 +223410,38 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201808,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399943,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399944,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399945,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399946,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399947,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399948,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399949,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399950,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201809, 82453, 100.00000, 0, 1 )
@@ -221844,6 +223492,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201815,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399951,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399952,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399953,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399954,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399955,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399956,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399957,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399958,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201816, 82454, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201817, 307963, 100.00000, 0, 1 )
@@ -221892,6 +223572,38 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201822,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399959,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399960,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399961,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399962,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399963,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399964,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399965,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399966,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201823, 82455, 100.00000, 0, 1 )
@@ -221942,6 +223654,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201829,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399967,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399968,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399969,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399970,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399971,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399972,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399973,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399974,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201830, 82456, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201831, 307965, 100.00000, 0, 1 )
@@ -221991,6 +223735,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201836,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399975,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399976,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399977,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399978,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399979,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399980,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399981,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399982,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201837, 307967, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201838, 387186, 100.00000, 0, 1 )
@@ -222035,6 +223811,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201842,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400382,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400384,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400385,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400386,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400387,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400388,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400389,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400390,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201843, 307968, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201844, 387187, 100.00000, 0, 1 )
@@ -222078,6 +223886,42 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201848,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400391,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400392,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400393,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400394,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400395,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400396,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400397,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400398,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400399,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201849, 89202, 100.00000, 0, 1 )
@@ -222169,37 +224013,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7201863,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993360, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993361, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993362, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993363, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993364, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993365, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993368, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993370, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993371, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201864, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993360, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993361, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993362, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993363, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993364, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993365, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993368, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993370, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 8993371, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201864, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990019,
@@ -222261,6 +224105,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201871,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399983,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399984,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399985,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399986,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399987,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399988,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399989,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399990,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201872, 89356, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201873, 310461, 100.00000, 0, 1 )
@@ -222309,6 +224185,38 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201878,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399991,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399992,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399993,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399994,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399995,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399996,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399997,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399998,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201879, 89352, 100.00000, 0, 1 )
@@ -222359,6 +224267,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201885,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399999,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400000,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400002,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400003,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400004,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400005,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400006,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201886, 89353, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201887, 310458, 100.00000, 0, 1 )
@@ -222402,6 +224342,42 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201891,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7399736,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400007,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400008,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400009,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400010,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400011,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400012,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400013,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400014,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201892, 89354, 100.00000, 0, 1 )
@@ -222452,6 +224428,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201898,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400015,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400016,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400017,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400018,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400019,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400020,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400021,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400022,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201899, 89355, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201900, 310460, 100.00000, 0, 1 )
@@ -222501,6 +224509,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201905,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400023,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400024,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400025,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400026,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400027,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400028,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400029,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400030,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201906, 89357, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201907, 310462, 100.00000, 0, 1 )
@@ -222539,6 +224579,46 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201910,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399737,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7399738,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400400,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400401,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400402,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400403,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400404,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400405,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400406,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400407,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201911, 89358, 100.00000, 0, 1 )
@@ -222588,6 +224668,38 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201917,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400408,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400409,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400410,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400411,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400412,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400413,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400414,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400415,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201918, 284728, 100.00000, 0, 1 )
@@ -222679,37 +224791,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7201932,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993380, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993381, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993382, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993383, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993384, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993385, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993387, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993390, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993391, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201933, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993380, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993381, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993382, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993383, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993384, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993385, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993387, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993390, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 8993391, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201933, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990020,
@@ -222766,6 +224878,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201939,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400031,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400032,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400033,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400034,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400035,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400036,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400037,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400038,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400039,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201940, 308923, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201941, 900549, 100.00000, 0, 1 )
@@ -222809,6 +224957,42 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201945,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400040,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400041,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400042,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400043,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400044,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400045,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400046,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400047,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400048,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201946, 308919, 100.00000, 0, 1 )
@@ -222854,6 +225038,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201951,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400049,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400050,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400051,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400052,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400053,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400054,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400055,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400056,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400057,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201952, 308920, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201953, 900546, 100.00000, 0, 1 )
@@ -222897,6 +225117,42 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201957,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400058,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400059,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400060,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400061,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400062,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400063,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400064,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400065,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400066,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201958, 308921, 100.00000, 0, 1 )
@@ -222942,6 +225198,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201963,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400067,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400068,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400069,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400070,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400071,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400072,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400073,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400074,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400075,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201964, 308922, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201965, 900548, 100.00000, 0, 1 )
@@ -222985,6 +225277,42 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201969,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400076,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400077,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400078,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400079,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400080,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400081,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400082,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400083,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400084,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201970, 308924, 100.00000, 0, 1 )
@@ -223030,6 +225358,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201975,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400416,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400417,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400418,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400419,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400420,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400421,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400422,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400423,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400424,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201976, 308925, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7201977, 900551, 100.00000, 0, 1 )
@@ -223073,6 +225437,42 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7201981,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400425,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400426,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400427,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400428,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400429,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400430,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400431,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400432,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400433,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7201982, 89194, 100.00000, 0, 1 )
@@ -223164,37 +225564,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7201996,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993400, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993401, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993402, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993403, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993404, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993405, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993407, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993410, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993411, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201997, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993400, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993401, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993402, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993403, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993404, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993405, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993407, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993410, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 8993411, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201997, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990021,
@@ -223208,24 +225608,32 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7201997,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7201998, 132848, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201998, 294178, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201999, 132854, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7201999, 294186, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202000, 132860, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202000, 294194, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202001, 87630, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202001, 132866, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202001, 133285, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202001, 294202, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202002, 132872, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202002, 294210, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202003, 133234, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202003, 294218, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202004, 133509, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202004, 294226, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202005, 82106, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202005, 294234, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201998, 132848, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201998, 294178, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201998, 82020, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201999, 132854, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201999, 294186, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7201999, 82028, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202000, 132860, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202000, 294194, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202000, 82036, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202001, 87630, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202001, 132866, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202001, 133285, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202001, 294202, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202001, 82044, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202002, 132872, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202002, 294210, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202002, 82052, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202003, 133234, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202003, 294218, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202003, 82060, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202004, 133509, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202004, 294226, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202004, 82068, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202005, 82106, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202005, 294234, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202005, 82076, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202006, 82084, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202006, 82507, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202006, 294242, 33.33333, 0, 1 )
@@ -223235,8 +225643,9 @@ g_pRandomItemManager:AddRandomItemGroup( 7202007, 308929, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202008, 336649, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202008, 901211, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202008, 901220, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202009, 318366, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202009, 323896, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202009, 318366, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202009, 323896, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202009, 326762, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202010, 163723, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202010, 291084, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202010, 294266, 33.33333, 0, 1 )
@@ -223322,24 +225731,32 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202012,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202013, 132853, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202013, 294183, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202014, 132859, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202014, 294191, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202015, 132865, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202015, 294199, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202016, 87635, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202016, 132871, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202016, 133290, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202016, 294207, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202017, 132877, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202017, 294215, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202018, 133239, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202018, 294223, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202019, 133514, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202019, 294231, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202020, 82111, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202020, 294239, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202013, 132853, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202013, 294183, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202013, 82025, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202014, 132859, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202014, 294191, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202014, 82033, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202015, 132865, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202015, 294199, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202015, 82041, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202016, 87635, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202016, 132871, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202016, 133290, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202016, 294207, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202016, 82049, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202017, 132877, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202017, 294215, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202017, 82057, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202018, 133239, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202018, 294223, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202018, 82065, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202019, 133514, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202019, 294231, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202019, 82073, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202020, 82111, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202020, 294239, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202020, 82081, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202021, 82089, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202021, 82512, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202021, 294247, 33.33333, 0, 1 )
@@ -223437,32 +225854,41 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202027,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202028, 132849, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202028, 294179, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202029, 132855, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202029, 294187, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202030, 132861, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202030, 294195, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202031, 87631, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202031, 132867, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202031, 133286, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202031, 294203, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202032, 132873, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202032, 294211, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202033, 133235, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202033, 294219, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202034, 133510, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202034, 294227, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202035, 82107, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202035, 294235, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202028, 132849, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202028, 294179, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202028, 82021, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202029, 132855, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202029, 294187, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202029, 82029, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202030, 132861, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202030, 294195, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202030, 82037, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202031, 87631, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202031, 132867, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202031, 133286, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202031, 294203, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202031, 82045, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202032, 132873, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202032, 294211, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202032, 82053, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202033, 133235, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202033, 294219, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202033, 82061, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202034, 133510, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202034, 294227, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202034, 82069, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202035, 82107, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202035, 294235, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202035, 82077, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202036, 82085, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202036, 82508, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202036, 294243, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202037, 306414, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202037, 307058, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202037, 308930, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202038, 336650, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202038, 901221, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202038, 336650, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202038, 901221, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202038, 901212, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202039, 318367, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202039, 323897, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202039, 326763, 33.33333, 0, 1 )
@@ -223551,32 +225977,41 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202042,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202043, 132850, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202043, 294180, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202044, 132856, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202044, 294188, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202045, 132862, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202045, 294196, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202046, 87632, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202046, 132868, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202046, 133287, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202046, 294204, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202047, 132874, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202047, 294212, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202048, 133236, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202048, 294220, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202049, 133511, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202049, 294228, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202050, 82108, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202050, 294236, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202043, 132850, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202043, 294180, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202043, 82022, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202044, 132856, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202044, 294188, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202044, 82030, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202045, 132862, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202045, 294196, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202045, 82038, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202046, 87632, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202046, 132868, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202046, 133287, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202046, 294204, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202046, 82046, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202047, 132874, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202047, 294212, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202047, 82054, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202048, 133236, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202048, 294220, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202048, 82062, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202049, 133511, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202049, 294228, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202049, 82070, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202050, 82108, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202050, 294236, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202050, 82078, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202051, 82086, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202051, 82509, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202051, 294244, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202052, 306415, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202052, 307059, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202052, 308931, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202053, 336651, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202053, 901222, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202053, 336651, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202053, 901222, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202053, 901213, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202054, 318368, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202054, 323898, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202054, 326764, 33.33333, 0, 1 )
@@ -223665,24 +226100,32 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202057,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202058, 132851, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202058, 294181, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202059, 132857, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202059, 294189, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202060, 132863, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202060, 294197, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202061, 87633, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202061, 132869, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202061, 133288, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202061, 294205, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202062, 132875, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202062, 294213, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202063, 133237, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202063, 294221, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202064, 133512, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202064, 294229, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202065, 82109, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202065, 294237, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202058, 132851, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202058, 294181, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202058, 82023, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202059, 132857, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202059, 294189, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202059, 82031, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202060, 132863, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202060, 294197, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202060, 82039, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202061, 87633, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202061, 132869, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202061, 133288, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202061, 294205, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202061, 82047, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202062, 132875, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202062, 294213, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202062, 82055, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202063, 133237, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202063, 294221, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202063, 82063, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202064, 133512, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202064, 294229, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202064, 82071, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202065, 82109, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202065, 294237, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202065, 82079, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202066, 82087, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202066, 82510, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202066, 294245, 33.33333, 0, 1 )
@@ -223780,24 +226223,32 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202072,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202073, 132852, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202073, 294182, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202074, 132858, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202074, 294190, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202075, 132864, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202075, 294198, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202076, 87634, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202076, 132870, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202076, 133289, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202076, 294206, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202077, 132876, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202077, 294214, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202078, 133238, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202078, 294222, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202079, 133513, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202079, 294230, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202080, 82110, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202080, 294238, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202073, 132852, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202073, 294182, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202073, 82024, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202074, 132858, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202074, 294190, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202074, 82032, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202075, 132864, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202075, 294198, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202075, 82040, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202076, 87634, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202076, 132870, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202076, 133289, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202076, 294206, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202076, 82048, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202077, 132876, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202077, 294214, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202077, 82056, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202078, 133238, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202078, 294222, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202078, 82064, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202079, 133513, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202079, 294230, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202079, 82072, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202080, 82110, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202080, 294238, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202080, 82080, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202081, 82088, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202081, 82511, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202081, 294246, 33.33333, 0, 1 )
@@ -223945,28 +226396,81 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202093,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400434,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400435,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400436,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400437,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400438,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400439,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400440,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400441,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400442,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202094, 294184, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202095, 294192, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202096, 294200, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202097, 294208, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202098, 294216, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202099, 294224, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202100, 92509, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202100, 294232, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202101, 92510, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202101, 294240, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202102, 294248, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202094, 294184, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202094, 82027, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202094, 82136, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202095, 294192, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202095, 82035, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202095, 82137, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202096, 294200, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202096, 82043, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202096, 82138, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202097, 294208, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202097, 82051, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202097, 82139, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202098, 294216, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202098, 82059, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202098, 82140, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202099, 294224, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202099, 82067, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202099, 82141, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202100, 92509, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202100, 294232, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202100, 82075, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202101, 92510, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202101, 294240, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202101, 82083, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202102, 294248, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202102, 82091, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202103, 306421, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202103, 307064, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202103, 308935, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202104, 901217, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202104, 901227, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202104, 901217, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202104, 901227, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202104, 336657, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202105, 318374, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202105, 323903, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202105, 326768, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202106, 163730, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202106, 291092, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202106, 163730, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202106, 291092, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202106, 294272, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202107, 294280, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202107, 294822, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202107, 294830, 33.33333, 0, 1 )
@@ -224227,38 +226731,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202138,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993420, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993421, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993422, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993423, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993424, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993425, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993428, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993430, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993431, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993432, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202139, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993420, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993421, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993422, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993423, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993424, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993425, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993428, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993430, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993431, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 8993432, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202139, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990022,
@@ -224865,36 +227369,72 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202235,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400443,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400444,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400445,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400446,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400447,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400448,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400449,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400450,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400451,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 8993440, 2.85714, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 8993441, 2.85714, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 8993442, 2.85714, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 8993443, 2.85714, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 8993444, 2.85714, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 8993445, 2.85714, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 8993450, 2.85714, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202236, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 8993440, 4.28571, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 8993441, 4.28571, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 8993442, 4.28571, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 8993443, 4.28571, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 8993444, 4.28571, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 8993445, 4.28571, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 8993450, 4.28571, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202236, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990023,
@@ -224956,6 +227496,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202243,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400085,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400086,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400087,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400088,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400089,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400090,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400091,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400092,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202244, 82424, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202244, 82427, 50.00000, 0, 1 )
@@ -225013,6 +227585,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202250,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400093,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400094,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400095,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400096,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400097,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400098,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400099,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400100,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202251, 82420, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202252, 308062, 100.00000, 0, 1 )
@@ -225062,6 +227666,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202257,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400101,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400102,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400103,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400104,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400105,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400106,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400107,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400108,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202258, 82421, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202259, 287889, 100.00000, 0, 1 )
@@ -225090,6 +227726,54 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202260,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399739,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7399740,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7399741,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7399742,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400109,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400110,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400111,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400112,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400113,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400114,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400115,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400116,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202261, 82422, 100.00000, 0, 1 )
@@ -225140,6 +227824,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202267,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400117,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400118,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400119,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400120,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400121,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400122,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400123,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400124,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202268, 82423, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202269, 308065, 100.00000, 0, 1 )
@@ -225189,6 +227905,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202274,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400125,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400126,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400127,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400128,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400129,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400130,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400131,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400132,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202275, 308068, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202276, 900053, 100.00000, 0, 1 )
@@ -225232,6 +227980,38 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202280,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400452,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400453,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400454,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400455,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400456,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400457,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400458,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400459,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202281, 308067, 100.00000, 0, 1 )
@@ -225277,6 +228057,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202286,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400460,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400461,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400462,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400463,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400464,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400465,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400466,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400467,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202287, 284736, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202288, 284737, 100.00000, 0, 1 )
@@ -225292,8 +228104,10 @@ g_pRandomItemManager:AddRandomItemGroup( 7202297, 900055, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202298, 320127, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202299, 470306, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202300, 296944, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202301, 286262, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202301, 286272, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202301, 286262, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202301, 286272, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202301, 288440, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202301, 288450, 25.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8993472,
@@ -225367,37 +228181,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202301,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993460, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993461, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993462, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993463, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993464, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993465, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993468, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993470, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993472, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202302, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993460, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993461, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993462, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993463, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993464, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993465, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993468, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993470, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 8993472, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202302, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990024,
@@ -225454,8 +228268,45 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202308,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400133,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400134,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400135,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400136,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400137,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400138,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400139,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400140,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400141,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202309, 309887, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202309, 309887, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202309, 309888, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202310, 900778, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202310, 900779, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202311, 326755, 50.00000, 0, 1 )
@@ -225504,6 +228355,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202314,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400142,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400143,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400144,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400145,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400146,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400147,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400148,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400149,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400150,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202315, 309883, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202316, 900774, 100.00000, 0, 1 )
@@ -225547,6 +228434,42 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202320,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400151,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400152,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400153,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400154,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400155,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400156,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400157,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400158,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400159,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202321, 309884, 100.00000, 0, 1 )
@@ -225592,6 +228515,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202326,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400160,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400161,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400162,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400163,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400164,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400165,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400166,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400167,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400168,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202327, 309885, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202328, 900776, 100.00000, 0, 1 )
@@ -225635,6 +228594,42 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202332,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400169,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400170,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400171,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400172,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400173,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400174,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400175,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400176,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400177,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202333, 309886, 100.00000, 0, 1 )
@@ -225680,6 +228675,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202338,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400178,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400179,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400180,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400181,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400182,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400183,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400184,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400185,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400186,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202339, 309891, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202340, 900782, 100.00000, 0, 1 )
@@ -225723,6 +228754,42 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202344,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400468,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400469,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400470,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400471,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400472,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400473,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400474,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400475,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400476,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202345, 309889, 100.00000, 0, 1 )
@@ -225768,6 +228835,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202350,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400477,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400478,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400479,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400480,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400481,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400482,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400483,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400484,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400485,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202351, 309890, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202352, 900781, 100.00000, 0, 1 )
@@ -225812,38 +228915,74 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202356,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400486,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400487,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400488,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400489,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400490,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400491,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400492,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400493,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400494,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993480, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993481, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993482, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993483, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993484, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993485, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993488, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993490, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993491, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202357, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993480, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993481, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993482, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993483, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993484, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993485, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993488, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993490, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 8993491, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202357, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990025,
@@ -225857,15 +228996,24 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202357,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202358, 89113, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202359, 89121, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202360, 89129, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202361, 89137, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202362, 89145, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202363, 89153, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202364, 89161, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202365, 89169, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202366, 89177, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202358, 89113, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202358, 85843, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202359, 89121, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202359, 85849, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202360, 89129, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202360, 85855, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202361, 89137, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202361, 85861, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202362, 89145, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202362, 85867, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202363, 89153, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202363, 85873, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202364, 89161, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202364, 85879, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202365, 89169, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202365, 85885, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202366, 89177, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202366, 85891, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202367, 309894, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202367, 309903, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202368, 900783, 50.00000, 0, 1 )
@@ -225953,15 +229101,24 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202372,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202373, 89118, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202374, 89126, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202375, 89134, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202376, 89142, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202377, 89150, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202378, 89158, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202379, 89166, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202380, 89174, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202381, 89182, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202373, 89118, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202373, 85842, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202374, 89126, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202374, 85848, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202375, 89134, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202375, 85854, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202376, 89142, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202376, 85860, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202377, 89150, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202377, 85866, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202378, 89158, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202378, 85872, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202379, 89166, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202379, 85878, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202380, 89174, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202380, 85884, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202381, 89182, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202381, 85890, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202382, 309899, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202382, 309908, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202383, 900788, 50.00000, 0, 1 )
@@ -226049,15 +229206,24 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202387,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202388, 89114, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202389, 89122, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202390, 89130, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202391, 89138, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202392, 89146, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202393, 89154, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202394, 89162, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202395, 89170, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202396, 89178, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202388, 89114, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202388, 85838, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202389, 89122, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202389, 85844, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202390, 89130, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202390, 85850, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202391, 89138, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202391, 85856, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202392, 89146, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202392, 85862, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202393, 89154, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202393, 85868, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202394, 89162, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202394, 85874, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202395, 89170, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202395, 85880, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202396, 89178, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202396, 85886, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202397, 309895, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202397, 309904, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202398, 900784, 50.00000, 0, 1 )
@@ -226145,15 +229311,24 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202402,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202403, 89115, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202404, 89123, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202405, 89131, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202406, 89139, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202407, 89147, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202408, 89155, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202409, 89163, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202410, 89171, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202411, 89179, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202403, 89115, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202403, 85839, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202404, 89123, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202404, 85845, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202405, 89131, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202405, 85851, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202406, 89139, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202406, 85857, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202407, 89147, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202407, 85863, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202408, 89155, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202408, 85869, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202409, 89163, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202409, 85875, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202410, 89171, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202410, 85881, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202411, 89179, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202411, 85887, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202412, 309896, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202412, 309905, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202413, 900785, 50.00000, 0, 1 )
@@ -226241,15 +229416,24 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202417,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202418, 89116, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202419, 89124, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202420, 89132, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202421, 89140, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202422, 89148, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202423, 89156, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202424, 89164, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202425, 89172, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202426, 89180, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202418, 89116, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202418, 85840, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202419, 89124, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202419, 85846, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202420, 89132, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202420, 85852, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202421, 89140, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202421, 85858, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202422, 89148, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202422, 85864, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202423, 89156, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202423, 85870, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202424, 89164, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202424, 85876, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202425, 89172, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202425, 85882, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202426, 89180, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202426, 85888, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202427, 309897, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202427, 309906, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202428, 900786, 50.00000, 0, 1 )
@@ -226337,15 +229521,24 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202432,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202433, 89117, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202434, 89125, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202435, 89133, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202436, 89141, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202437, 89149, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202438, 89157, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202439, 89165, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202440, 89173, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202441, 89181, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202433, 89117, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202433, 85841, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202434, 89125, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202434, 85847, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202435, 89133, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202435, 85853, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202436, 89141, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202436, 85859, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202437, 89149, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202437, 85865, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202438, 89157, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202438, 85871, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202439, 89165, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202439, 85877, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202440, 89173, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202440, 85883, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202441, 89181, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202441, 85889, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202442, 309898, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202442, 309907, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202443, 900787, 50.00000, 0, 1 )
@@ -226433,15 +229626,24 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202447,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202448, 89120, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202449, 89128, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202450, 89136, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202451, 89144, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202452, 89152, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202453, 89160, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202454, 89168, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202455, 89176, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202456, 89184, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202448, 89120, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202448, 85901, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202449, 89128, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202449, 85902, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202450, 89136, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202450, 85903, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202451, 89144, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202451, 85904, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202452, 89152, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202452, 85905, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202453, 89160, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202453, 85906, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202454, 89168, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202454, 85907, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202455, 89176, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202455, 85908, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202456, 89184, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202456, 85909, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202457, 309901, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202457, 309910, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202458, 900790, 50.00000, 0, 1 )
@@ -226529,15 +229731,24 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202462,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202463, 89119, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202464, 89127, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202465, 89135, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202466, 89143, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202467, 89151, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202468, 89159, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202469, 89167, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202470, 89175, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202471, 89183, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202463, 89119, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202463, 85892, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202464, 89127, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202464, 85893, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202465, 89135, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202465, 85894, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202466, 89143, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202466, 85895, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202467, 89151, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202467, 85896, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202468, 89159, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202468, 85897, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202469, 89167, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202469, 85898, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202470, 89175, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202470, 85899, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202471, 89183, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202471, 85900, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202472, 309900, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202472, 309909, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202473, 900789, 50.00000, 0, 1 )
@@ -226625,37 +229836,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202477,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993500, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993501, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993502, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993503, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993504, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993505, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993508, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993510, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993516, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202478, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993500, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993501, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993502, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993503, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993504, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993505, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993508, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993510, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 8993516, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202478, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -227471,37 +230682,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202613,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993520, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993521, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993522, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993523, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993524, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993525, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993528, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993530, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993531, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202614, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993520, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993521, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993522, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993523, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993524, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993525, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993528, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993530, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 8993531, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202614, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990027,
@@ -227837,6 +231048,22 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202655,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399743,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399744,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399745,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399746,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202656, 89362, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202656, 89499, 50.00000, 0, 1 )
@@ -227935,6 +231162,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202669,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399747,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202670, 89363, 50.00000, 0, 1 )
@@ -228462,37 +231693,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7202744,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993540, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993541, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993542, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993543, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993544, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993545, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993548, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993550, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993551, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202745, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993540, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993541, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993542, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993543, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993544, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993545, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993548, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993550, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 8993551, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202745, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990028,
@@ -229212,38 +232443,42 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202864,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7399748,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993560, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993561, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993562, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993563, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993564, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993565, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993568, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993570, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993577, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7202865, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993560, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993561, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993562, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993563, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993564, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993565, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993568, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993570, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 8993577, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7202865, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -229340,6 +232575,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202879,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399749,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202880, 89787, 100.00000, 0, 1 )
@@ -229514,6 +232753,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202908,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399750,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202909, 89784, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7202910, 89793, 100.00000, 0, 1 )
@@ -229592,6 +232835,14 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7202921,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7399751,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7399752,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7202922, 89785, 100.00000, 0, 1 )
@@ -230128,38 +233379,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7203011,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993580, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993581, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993582, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993583, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993584, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993585, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993588, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993590, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993591, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993592, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203012, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993580, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993581, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993582, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993583, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993584, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993585, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993588, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993590, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993591, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 8993592, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203012, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990030,
@@ -230974,37 +234225,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7203147,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993600, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993601, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993602, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993603, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993604, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993605, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993607, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993610, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993611, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203148, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993600, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993601, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993602, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993603, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993604, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993605, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993607, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993610, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 8993611, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203148, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990031,
@@ -231279,6 +234530,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7203192,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7399753,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7203193, 288775, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203194, 288783, 100.00000, 0, 1 )
@@ -231362,6 +234617,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7203206,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7399754,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7203207, 288776, 100.00000, 0, 1 )
@@ -231542,34 +234801,34 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7203236,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 8993620, 3.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 8993621, 3.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 8993622, 3.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 8993623, 3.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 8993624, 3.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 8993625, 3.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203237, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 8993620, 5.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 8993621, 5.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 8993622, 5.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 8993623, 5.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 8993624, 5.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 8993625, 5.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203237, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990032,
@@ -231665,6 +234924,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7203251,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7399755,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7203252, 290340, 50.00000, 0, 1 )
@@ -232306,37 +235569,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7203356,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993640, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993641, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993642, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993643, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993644, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993645, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993650, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993651, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993656, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203357, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993640, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993641, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993642, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993643, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993644, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993645, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993650, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993651, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 8993656, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203357, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -233152,37 +236415,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7203492,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993660, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993661, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993662, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993663, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993664, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993665, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993668, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993670, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993671, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203493, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993660, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993661, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993662, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993663, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993664, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993665, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993668, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993670, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 8993671, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203493, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990034,
@@ -233908,37 +237171,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7203613,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993680, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993681, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993682, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993683, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993684, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993685, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993689, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993690, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993696, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203614, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993680, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993681, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993682, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993683, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993684, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993685, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993689, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993690, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 8993696, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203614, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -233953,24 +237216,32 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7203614,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203615, 132848, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203615, 294178, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203616, 132854, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203616, 294186, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203617, 132860, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203617, 294194, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203618, 87630, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203618, 132866, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203618, 133285, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203618, 294202, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203619, 132872, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203619, 294210, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203620, 133234, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203620, 294218, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203621, 133509, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203621, 294226, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203622, 82106, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203622, 294234, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203615, 132848, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203615, 294178, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203615, 82020, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203616, 132854, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203616, 294186, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203616, 82028, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203617, 132860, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203617, 294194, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203617, 82036, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203618, 87630, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203618, 132866, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203618, 133285, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203618, 294202, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203618, 82044, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203619, 132872, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203619, 294210, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203619, 82052, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203620, 133234, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203620, 294218, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203620, 82060, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203621, 133509, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203621, 294226, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203621, 82068, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203622, 82106, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203622, 294234, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203622, 82076, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203623, 82084, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203623, 82507, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203623, 294242, 33.33333, 0, 1 )
@@ -233980,8 +237251,9 @@ g_pRandomItemManager:AddRandomItemGroup( 7203624, 308929, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203625, 336649, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203625, 901211, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203625, 901220, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203626, 318366, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203626, 323896, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203626, 318366, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203626, 323896, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203626, 326762, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203627, 163723, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203627, 291084, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203627, 294266, 33.33333, 0, 1 )
@@ -234067,24 +237339,32 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7203629,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203630, 132853, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203630, 294183, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203631, 132859, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203631, 294191, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203632, 132865, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203632, 294199, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203633, 87635, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203633, 132871, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203633, 133290, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203633, 294207, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203634, 132877, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203634, 294215, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203635, 133239, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203635, 294223, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203636, 133514, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203636, 294231, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203637, 82111, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203637, 294239, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203630, 132853, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203630, 294183, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203630, 82025, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203631, 132859, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203631, 294191, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203631, 82033, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203632, 132865, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203632, 294199, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203632, 82041, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203633, 87635, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203633, 132871, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203633, 133290, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203633, 294207, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203633, 82049, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203634, 132877, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203634, 294215, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203634, 82057, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203635, 133239, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203635, 294223, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203635, 82065, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203636, 133514, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203636, 294231, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203636, 82073, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203637, 82111, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203637, 294239, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203637, 82081, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203638, 82089, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203638, 82512, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203638, 294247, 33.33333, 0, 1 )
@@ -234182,32 +237462,41 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7203644,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203645, 132849, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203645, 294179, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203646, 132855, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203646, 294187, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203647, 132861, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203647, 294195, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203648, 87631, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203648, 132867, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203648, 133286, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203648, 294203, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203649, 132873, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203649, 294211, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203650, 133235, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203650, 294219, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203651, 133510, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203651, 294227, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203652, 82107, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203652, 294235, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203645, 132849, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203645, 294179, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203645, 82021, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203646, 132855, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203646, 294187, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203646, 82029, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203647, 132861, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203647, 294195, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203647, 82037, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203648, 87631, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203648, 132867, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203648, 133286, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203648, 294203, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203648, 82045, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203649, 132873, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203649, 294211, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203649, 82053, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203650, 133235, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203650, 294219, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203650, 82061, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203651, 133510, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203651, 294227, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203651, 82069, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203652, 82107, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203652, 294235, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203652, 82077, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203653, 82085, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203653, 82508, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203653, 294243, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203654, 306414, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203654, 307058, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203654, 308930, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203655, 336650, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203655, 901221, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203655, 336650, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203655, 901221, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203655, 901212, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203656, 318367, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203656, 323897, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203656, 326763, 33.33333, 0, 1 )
@@ -234296,32 +237585,41 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7203659,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203660, 132850, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203660, 294180, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203661, 132856, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203661, 294188, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203662, 132862, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203662, 294196, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203663, 87632, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203663, 132868, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203663, 133287, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203663, 294204, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203664, 132874, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203664, 294212, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203665, 133236, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203665, 294220, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203666, 133511, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203666, 294228, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203667, 82108, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203667, 294236, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203660, 132850, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203660, 294180, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203660, 82022, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203661, 132856, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203661, 294188, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203661, 82030, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203662, 132862, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203662, 294196, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203662, 82038, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203663, 87632, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203663, 132868, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203663, 133287, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203663, 294204, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203663, 82046, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203664, 132874, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203664, 294212, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203664, 82054, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203665, 133236, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203665, 294220, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203665, 82062, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203666, 133511, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203666, 294228, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203666, 82070, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203667, 82108, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203667, 294236, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203667, 82078, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203668, 82086, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203668, 82509, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203668, 294244, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203669, 306415, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203669, 307059, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203669, 308931, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203670, 336651, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203670, 901222, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203670, 336651, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203670, 901222, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203670, 901213, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203671, 318368, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203671, 323898, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203671, 326764, 33.33333, 0, 1 )
@@ -234410,24 +237708,32 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7203674,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203675, 132851, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203675, 294181, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203676, 132857, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203676, 294189, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203677, 132863, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203677, 294197, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203678, 87633, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203678, 132869, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203678, 133288, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203678, 294205, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203679, 132875, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203679, 294213, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203680, 133237, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203680, 294221, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203681, 133512, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203681, 294229, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203682, 82109, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203682, 294237, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203675, 132851, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203675, 294181, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203675, 82023, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203676, 132857, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203676, 294189, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203676, 82031, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203677, 132863, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203677, 294197, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203677, 82039, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203678, 87633, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203678, 132869, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203678, 133288, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203678, 294205, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203678, 82047, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203679, 132875, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203679, 294213, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203679, 82055, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203680, 133237, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203680, 294221, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203680, 82063, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203681, 133512, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203681, 294229, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203681, 82071, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203682, 82109, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203682, 294237, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203682, 82079, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203683, 82087, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203683, 82510, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203683, 294245, 33.33333, 0, 1 )
@@ -234525,24 +237831,32 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7203689,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203690, 132852, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203690, 294182, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203691, 132858, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203691, 294190, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203692, 132864, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203692, 294198, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203693, 87634, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203693, 132870, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203693, 133289, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203693, 294206, 25.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203694, 132876, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203694, 294214, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203695, 133238, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203695, 294222, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203696, 133513, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203696, 294230, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203697, 82110, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203697, 294238, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203690, 132852, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203690, 294182, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203690, 82024, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203691, 132858, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203691, 294190, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203691, 82032, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203692, 132864, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203692, 294198, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203692, 82040, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203693, 87634, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203693, 132870, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203693, 133289, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203693, 294206, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203693, 82048, 20.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203694, 132876, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203694, 294214, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203694, 82056, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203695, 133238, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203695, 294222, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203695, 82064, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203696, 133513, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203696, 294230, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203696, 82072, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203697, 82110, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203697, 294238, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203697, 82080, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203698, 82088, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203698, 82511, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203698, 294246, 33.33333, 0, 1 )
@@ -234690,28 +238004,81 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7203710,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400495,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400496,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400497,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400498,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400499,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400500,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400501,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400502,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400503,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203711, 294184, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203712, 294192, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203713, 294200, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203714, 294208, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203715, 294216, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203716, 294224, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203717, 92509, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203717, 294232, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203718, 92510, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203718, 294240, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203719, 294248, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203711, 294184, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203711, 82027, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203711, 82136, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203712, 294192, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203712, 82035, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203712, 82137, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203713, 294200, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203713, 82043, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203713, 82138, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203714, 294208, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203714, 82051, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203714, 82139, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203715, 294216, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203715, 82059, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203715, 82140, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203716, 294224, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203716, 82067, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203716, 82141, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203717, 92509, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203717, 294232, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203717, 82075, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203718, 92510, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203718, 294240, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203718, 82083, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203719, 294248, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203719, 82091, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203720, 306421, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203720, 307064, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203720, 308935, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203721, 901217, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203721, 901227, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203721, 901217, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203721, 901227, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203721, 336657, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203722, 318374, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203722, 323903, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203722, 326768, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203723, 163730, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203723, 291092, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203723, 163730, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203723, 291092, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203723, 294272, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203724, 294280, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203724, 294822, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7203724, 294830, 33.33333, 0, 1 )
@@ -234972,38 +238339,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7203755,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993700, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993701, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993702, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993703, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993704, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993705, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993708, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993710, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993711, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993712, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203756, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993700, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993701, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993702, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993703, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993704, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993705, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993708, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993710, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993711, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 8993712, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203756, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990036,
@@ -235729,37 +239096,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7203876,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993720, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993721, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993722, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993723, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993724, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993725, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993728, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993730, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993736, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7203877, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993720, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993721, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993722, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993723, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993724, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993725, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993728, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993730, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 8993736, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7203877, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -236701,37 +240068,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7204012,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993740, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993741, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993742, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993743, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993744, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993745, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993747, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993750, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993751, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204013, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993740, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993741, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993742, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993743, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993744, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993745, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993747, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993750, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 8993751, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204013, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990038,
@@ -237068,12 +240435,14 @@ g_pRandomItemManager:AddRandomItemGroup( 7204061, 298168, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204061, 298296, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204062, 298177, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204062, 298305, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204063, 298186, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204063, 298186, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204063, 298314, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204064, 298195, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204064, 298323, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204065, 298204, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204065, 298332, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204066, 298213, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204066, 298213, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204066, 298341, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204067, 298222, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204067, 298350, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204068, 308420, 50.00000, 0, 1 )
@@ -237688,37 +241057,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7204148,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993760, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993761, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993762, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993763, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993764, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993765, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993768, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993769, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993770, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204149, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993760, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993761, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993762, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993763, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993764, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993765, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993768, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993769, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 8993770, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204149, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990039,
@@ -238556,37 +241925,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7204269,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993780, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993781, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993782, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993783, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993784, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993785, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993787, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993790, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993797, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204270, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993780, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993781, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993782, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993783, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993784, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993785, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993787, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993790, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 8993797, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204270, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -238897,6 +242266,14 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7204313,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7399756,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7399757,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7204314, 300960, 50.00000, 0, 1 )
@@ -239337,8 +242714,10 @@ g_pRandomItemManager:AddRandomItemGroup( 7204386, 301064, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204386, 306134, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204387, 301073, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204387, 306143, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204388, 301055, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204388, 306125, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204388, 301055, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204388, 306125, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204388, 301046, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204388, 306116, 25.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8993812,
@@ -239412,37 +242791,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7204388,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993800, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993801, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993802, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993803, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993804, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993805, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993810, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993812, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993816, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204389, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993800, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993801, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993802, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993803, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993804, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993805, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993810, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993812, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 8993816, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204389, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -239661,7 +243040,8 @@ g_pRandomItemManager:AddRandomItemGroup( 7204426, 306177, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204427, 900020, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204428, 322369, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7204429, 303324, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204430, 303306, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204430, 303306, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204430, 303315, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8993822,
@@ -239717,6 +243097,22 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7204430,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399758,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399759,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399760,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399761,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7204431, 303226, 100.00000, 0, 1 )
@@ -239890,6 +243286,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7204459,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399762,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7204460, 303228, 100.00000, 0, 1 )
@@ -240159,37 +243559,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7204504,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993820, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993821, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993822, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993823, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993824, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993825, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993830, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993831, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993837, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204505, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993820, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993821, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993822, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993823, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993824, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993825, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993830, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993831, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 8993837, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204505, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -241005,37 +244405,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7204640,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993840, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993841, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993842, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993843, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993844, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993845, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993848, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993851, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993852, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204641, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993840, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993841, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993842, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993843, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993844, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993845, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993848, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993851, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 8993852, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204641, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990043,
@@ -241777,37 +245177,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7204746,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993860, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993861, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993862, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993863, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993864, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993865, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993870, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993876, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993877, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204747, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993860, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993861, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993862, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993863, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993864, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993865, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993870, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993876, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 8993877, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204747, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -242623,37 +246023,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7204882,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993880, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993881, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993882, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993883, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993884, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993885, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993887, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993890, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993891, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7204883, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993880, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993881, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993882, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993883, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993884, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993885, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993887, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993890, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 8993891, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7204883, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990045,
@@ -242861,6 +246261,62 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
               m_iItemGroupID = 7204914,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399763,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399764,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399765,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399766,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399767,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399768,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399769,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399770,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399771,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7399772,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7399773,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399774,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7399775,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7399776,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7204915, 310224, 100.00000, 0, 1 )
@@ -243322,7 +246778,8 @@ g_pRandomItemManager:AddRandomItemGroup( 7205000, 900772, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205001, 329262, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205002, 310329, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205003, 310338, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205004, 310320, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205004, 310320, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205004, 310311, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8993912,
@@ -243396,37 +246853,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7205004,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993900, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993901, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993902, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993903, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993904, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993905, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993908, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993910, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993912, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205005, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993900, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993901, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993902, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993903, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993904, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993905, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993908, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993910, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 8993912, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205005, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990046,
@@ -243522,6 +246979,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7205019,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7399777,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7205020, 311821, 100.00000, 0, 1 )
@@ -244140,6 +247601,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
               m_iItemGroupID = 7205123,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7399778,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7205124, 311942, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205125, 311943, 100.00000, 0, 1 )
@@ -244319,38 +247784,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7205153,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993920, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993921, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993922, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993923, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993924, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993925, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993929, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993930, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993931, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993932, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205154, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993920, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993921, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993922, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993923, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993924, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993925, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993929, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993930, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993931, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 8993932, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205154, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990047,
@@ -244446,6 +247911,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7205168,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7399779,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7205169, 312967, 50.00000, 0, 1 )
@@ -245176,37 +248645,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7205288,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993940, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993941, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993942, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993943, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993944, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993945, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993947, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993950, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993951, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205289, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993940, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993941, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993942, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993943, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993944, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993945, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993947, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993950, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 8993951, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205289, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990048,
@@ -245979,36 +249448,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7205394,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993960, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993961, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993963, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993964, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993965, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993968, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993972, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993976, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205395, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993960, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993961, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993963, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993964, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993965, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993968, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993972, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993976, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 62203, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205395, 8993962, 3.33333, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -246484,36 +249954,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7205470,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993980, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993981, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993983, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993984, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993985, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 62203, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993988, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993990, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993997, 2.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993980, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993981, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993983, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993984, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993985, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 62203, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993988, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993990, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993997, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205471, 8993982, 3.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990050,
@@ -247328,38 +250799,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7205606,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994000, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994001, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994002, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994003, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994004, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994005, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994007, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994010, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994012, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994017, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205607, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994000, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994001, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994002, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994003, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994004, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994005, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994007, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994010, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994012, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 8994017, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205607, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -248341,37 +251812,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7205742,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994020, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994021, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994022, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994023, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994024, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994025, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994027, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994030, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994031, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205743, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994020, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994021, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994022, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994023, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994024, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994025, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994027, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994030, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 8994031, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205743, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990052,
@@ -248405,7 +251876,8 @@ g_pRandomItemManager:AddRandomItemGroup( 7205752, 319281, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205752, 332637, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205753, 319326, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205753, 332682, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205754, 335452, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205754, 335452, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205754, 900457, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205755, 319335, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205755, 332691, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205756, 319308, 50.00000, 0, 1 )
@@ -248509,7 +251981,8 @@ g_pRandomItemManager:AddRandomItemGroup( 7205767, 319286, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205767, 332642, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205768, 319331, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205768, 332687, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205769, 335457, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205769, 335457, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205769, 900462, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205770, 319340, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205770, 332696, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205771, 319313, 50.00000, 0, 1 )
@@ -248609,7 +252082,8 @@ g_pRandomItemManager:AddRandomItemGroup( 7205780, 319273, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205780, 332629, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205781, 319327, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205781, 332683, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205782, 335453, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205782, 335453, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205782, 900458, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205783, 319336, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205783, 332692, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205784, 319309, 50.00000, 0, 1 )
@@ -248684,6 +252158,14 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7205786,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399780,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399781,
+       },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7205787, 319211, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205787, 332567, 50.00000, 0, 1 )
@@ -248705,7 +252187,8 @@ g_pRandomItemManager:AddRandomItemGroup( 7205795, 319283, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205795, 332639, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205796, 319328, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205796, 332684, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205797, 335454, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205797, 335454, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205797, 900459, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205798, 319337, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205798, 332693, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205799, 319310, 50.00000, 0, 1 )
@@ -248809,7 +252292,8 @@ g_pRandomItemManager:AddRandomItemGroup( 7205810, 319284, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205810, 332640, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205811, 319329, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205811, 332685, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205812, 335455, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205812, 335455, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205812, 900460, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205813, 319338, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205813, 332694, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205814, 319311, 50.00000, 0, 1 )
@@ -248913,7 +252397,8 @@ g_pRandomItemManager:AddRandomItemGroup( 7205825, 319285, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205825, 332641, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205826, 319330, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205826, 332686, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205827, 335456, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205827, 335456, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205827, 900461, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205828, 319339, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205828, 332695, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205829, 319312, 50.00000, 0, 1 )
@@ -249017,7 +252502,8 @@ g_pRandomItemManager:AddRandomItemGroup( 7205840, 319289, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205840, 332645, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205841, 319334, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205841, 332690, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205842, 335460, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205842, 335460, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205842, 900465, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205843, 319343, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205843, 332699, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205844, 319316, 50.00000, 0, 1 )
@@ -249121,7 +252607,8 @@ g_pRandomItemManager:AddRandomItemGroup( 7205855, 319287, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205855, 332643, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205856, 319332, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205856, 332688, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205857, 335458, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205857, 335458, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205857, 900463, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205858, 319341, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205858, 332697, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7205859, 319314, 50.00000, 0, 1 )
@@ -249310,37 +252797,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7205876,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994040, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994041, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994042, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994043, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994044, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994045, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994048, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994050, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994051, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7205877, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994040, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994041, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994042, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994043, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994044, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994045, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994048, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994050, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 8994051, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7205877, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990053,
@@ -250244,38 +253731,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7206027,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994060, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994061, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994062, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994063, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994064, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994065, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994067, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994069, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994070, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994074, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206028, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994060, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994061, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994062, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994063, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994064, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994065, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994067, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994069, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994070, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 8994074, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206028, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990054,
@@ -250317,8 +253804,10 @@ g_pRandomItemManager:AddRandomItemGroup( 7206041, 322035, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7206041, 335391, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7206042, 322044, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7206042, 335400, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206043, 322026, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206043, 335382, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206043, 322026, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206043, 335382, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206043, 322017, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206043, 335373, 25.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8994080,
@@ -251159,37 +254648,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7206148,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994080, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994081, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994082, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994083, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994084, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994085, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994089, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994090, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994096, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206149, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994080, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994081, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994082, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994083, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994084, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994085, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994089, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994090, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 8994096, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206149, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -251218,7 +254707,8 @@ g_pRandomItemManager:AddRandomItemGroup( 7206160, 900398, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7206161, 323499, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7206162, 323472, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7206163, 323481, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206164, 323463, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206164, 323463, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206164, 323454, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8994100,
@@ -251915,37 +255405,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7206269,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994100, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994101, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994102, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994103, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994104, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994105, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994107, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994110, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994117, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206270, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994100, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994101, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994102, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994103, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994104, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994105, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994107, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994110, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 8994117, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206270, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -252695,36 +256185,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7206375,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994120, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994121, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994123, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994124, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994125, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994130, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994131, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994136, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206376, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994120, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994121, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994123, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994124, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994125, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994130, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994131, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994136, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 62203, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206376, 8994122, 3.33333, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -253789,38 +257280,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7206526,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994140, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994141, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994142, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994143, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994144, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994145, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994147, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994148, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994150, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994151, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206527, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994140, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994141, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994142, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994143, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994144, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994145, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994147, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994148, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994150, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 8994151, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206527, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990058,
@@ -254473,36 +257964,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7206632,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994160, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994161, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994163, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994164, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994165, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994169, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994170, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994176, 2.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206633, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994160, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994161, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994163, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994164, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994165, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994169, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994170, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994176, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 62203, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206633, 8994162, 3.33333, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -255407,38 +258899,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7206783,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994180, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994181, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994182, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994183, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994184, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994185, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994189, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994190, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994191, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994194, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206784, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994180, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994181, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994182, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994183, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994184, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994185, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994189, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994190, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994191, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 8994194, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206784, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990060,
@@ -256219,22 +259711,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7206889,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7206890, 329516, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206891, 329524, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206892, 329532, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206893, 329540, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206894, 329548, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206895, 329556, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206896, 329564, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206897, 329572, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206898, 329580, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206899, 329620, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206900, 900215, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206901, 329628, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206902, 329604, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206903, 329612, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206904, 329588, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206904, 329596, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206890, 329516, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206890, 395568, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206891, 329524, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206891, 395578, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206892, 329532, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206892, 395588, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206893, 329540, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206893, 395598, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206894, 329548, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206894, 395608, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206895, 329556, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206895, 395618, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206896, 329564, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206896, 395628, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206897, 329572, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206897, 395638, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206898, 329580, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206898, 395648, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206899, 329620, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206899, 395698, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206900, 900215, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206900, 395718, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206901, 329628, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206901, 395708, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206902, 329604, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206902, 395678, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206903, 329612, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206903, 395688, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206904, 329588, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206904, 329596, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206904, 395658, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206904, 395668, 25.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8994212,
@@ -256308,37 +259816,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7206904,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994200, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994201, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994202, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994203, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994204, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994205, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994210, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994212, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994216, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206905, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994200, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994201, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994202, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994203, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994204, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994205, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994210, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994212, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 8994216, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206905, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -256444,22 +259952,36 @@ g_pRandomItemManager:AddRandomItemTemplet
 }
 g_pRandomItemManager:AddRandomItemGroup( 7206921, 330596, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7206921, 330727, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206922, 330728, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206923, 330729, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206922, 330728, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206922, 330605, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206923, 330729, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206923, 330614, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7206924, 330623, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7206924, 330730, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206925, 330731, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206926, 330732, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206927, 330733, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206928, 330734, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206929, 330735, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206930, 330740, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206931, 334782, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206932, 330741, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206933, 330738, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206934, 330739, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206935, 330736, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7206935, 330737, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206925, 330731, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206925, 330632, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206926, 330732, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206926, 330641, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206927, 330733, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206927, 330650, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206928, 330734, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206928, 330659, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206929, 330735, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206929, 330668, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206930, 330740, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206930, 330713, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206931, 334782, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206931, 334778, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206932, 330741, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206932, 330722, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206933, 330738, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206933, 330695, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206934, 330739, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206934, 330704, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206935, 330736, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206935, 330737, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206935, 330677, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7206935, 330686, 25.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8994221,
@@ -257067,37 +260589,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7207025,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994220, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994221, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994222, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994223, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994224, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994225, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994230, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994231, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994237, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 135184, 21.57651, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207026, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994220, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994221, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994222, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994223, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994224, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994225, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994230, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994231, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 8994237, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 135184, 19.83461, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207026, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -258018,38 +261540,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7207176,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994240, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994241, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994242, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994243, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994244, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994245, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994248, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994250, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994252, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994254, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207177, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994240, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994241, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994242, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994243, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994244, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994245, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994248, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994250, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994252, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 8994254, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207177, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990063,
@@ -258145,6 +261667,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7207191,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399782,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7207192, 334248, 100.00000, 0, 1 )
@@ -258875,38 +262401,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7207311,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994260, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994261, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994262, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994263, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994264, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994265, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994270, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994271, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994273, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994277, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207312, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994260, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994261, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994262, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994263, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994264, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994265, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994270, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994271, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994273, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 8994277, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207312, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -259003,6 +262529,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7207326,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399783,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7207327, 335836, 100.00000, 0, 1 )
@@ -259717,37 +263247,37 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7207446,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994280, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994281, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994282, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994283, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994284, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994285, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994287, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994288, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994290, 2.22222, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207447, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994280, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994281, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994282, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994283, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994284, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994285, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994287, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994288, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 8994290, 3.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207447, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990065,
@@ -259843,6 +263373,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7207461,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399784,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7207462, 387277, 50.00000, 0, 1 )
@@ -260573,38 +264107,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7207581,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994300, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994301, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994302, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994303, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994304, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994305, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994310, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994311, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994314, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994317, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207582, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994300, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994301, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994302, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994303, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994304, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994305, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994310, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994311, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994314, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 8994317, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207582, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -260702,32 +264236,43 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7207596,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399785,
+       },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7207597, 800023, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207597, 800023, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207597, 800024, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207598, 800035, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207598, 800036, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207599, 800047, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207599, 800048, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207600, 800059, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207600, 800059, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207600, 800060, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207601, 800071, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207601, 800072, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207602, 800083, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207602, 800083, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207602, 800084, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207603, 800095, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207603, 800096, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207604, 800107, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207604, 800108, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207605, 800119, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207605, 800119, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207605, 800120, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207606, 800179, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207606, 800180, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207607, 800203, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207607, 800204, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207608, 800191, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207608, 800191, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207608, 800192, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207609, 800155, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7207609, 800156, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207610, 800167, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207611, 800131, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207611, 800132, 33.33333, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207611, 800143, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207610, 800167, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207610, 800168, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207611, 800131, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207611, 800132, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207611, 800143, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207611, 800144, 25.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8994321,
@@ -261440,38 +264985,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7207716,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994320, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994321, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994322, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994323, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994324, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994325, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994327, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994332, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994333, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994337, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207717, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994320, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994321, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994322, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994323, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994324, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994325, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994327, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994332, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994333, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 8994337, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207717, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -261568,6 +265113,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7207731,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399786,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7207732, 800231, 100.00000, 0, 1 )
@@ -262371,38 +265920,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7207866,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994340, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994341, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994342, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994343, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994344, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994345, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994348, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994350, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994351, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994354, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7207867, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994340, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994341, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994342, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994343, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994344, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994345, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994348, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994350, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994351, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 8994354, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7207867, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990068,
@@ -262498,6 +266047,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7207881,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399787,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7207882, 800407, 100.00000, 0, 1 )
@@ -263212,38 +266765,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7208001,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994360, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994361, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994362, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994363, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994364, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994365, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994367, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994369, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994371, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994376, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208002, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994360, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994361, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994362, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994363, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994364, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994365, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994367, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994369, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994371, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 8994376, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208002, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -264091,38 +267644,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7208137,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994380, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994381, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994382, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994383, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994384, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994385, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994388, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994390, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994393, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994397, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208138, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994380, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994381, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994382, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994383, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994384, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994385, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994388, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994390, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994393, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 8994397, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208138, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -264219,6 +267772,10 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7208152,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399788,
        },
 }
 g_pRandomItemManager:AddRandomItemGroup( 7208153, 800793, 100.00000, 0, 1 )
@@ -265022,38 +268579,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7208287,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994400, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994401, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994402, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994403, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994404, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994405, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994408, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994411, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994412, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994414, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 135184, 21.57650, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 117534, 5.39411, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 118252, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 118178, 5.39411, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 118206, 5.39411, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 118258, 5.39411, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208288, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994400, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994401, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994402, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994403, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994404, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994405, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994408, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994411, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994412, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 8994414, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 135184, 19.83460, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208288, 62203, 0.20000, 0, 1 )
 g_pRandomItemManager:AddRandomItemTemplet
 {
        m_ItemID = 8990071,
@@ -265868,38 +269425,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7208423,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994420, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994421, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994422, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994423, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994424, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994425, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994429, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994430, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994435, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994436, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208424, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994420, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994421, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994422, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994423, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994424, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994425, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994429, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994430, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994435, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 8994436, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208424, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -266731,38 +270288,38 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_iItemGroupID = 7208559,
        },
 }
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994440, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994441, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994442, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994443, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994444, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994445, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994447, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994451, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994453, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994457, 2.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 135184, 21.57647, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 163315, 0.53941, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 163314, 1.25864, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 163313, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 117535, 4.49511, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 117534, 5.39412, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 118252, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 118178, 5.39412, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 118206, 5.39412, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 118258, 5.39412, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 118638, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 135888, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 136048, 3.59608, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 136112, 2.69706, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 136181, 2.69706, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 136213, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 136217, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 136221, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 136225, 0.89903, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 163400, 1.68424, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 62217, 0.50000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7208560, 62203, 0.50000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994440, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994441, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994442, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994443, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994444, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994445, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994447, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994451, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994453, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 8994457, 3.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7208560, 62203, 0.20000, 0, 1 )
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -269618,28 +273175,48 @@ g_pRandomItemManager:AddRandomItemTemplet
 -- IBPOOL3 2026-11-30 (tools_local\mall_rework\ib_pool3.py): pool items 7 8 9 10 22 + Barrier's Fragment / El Reward + other-Ice-Burner rows removed (bonus in code, IBBONUS)
 -- IBRINGS 2026-11-30 (tools_local\mall_rework\ib_rings.py): Tenacious Warrior's Ring of Fury + Brave Warrior's Skill Ring 0.5 % each
 -- MALLCLEAN 2026-12-01 (tools_local\mall_rework\ib_mallpieces.py): Ice Burner pieces that were sold in the costume / accessory tabs
-g_pRandomItemManager:AddRandomItemGroup( 7399522, 130390, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399523, 130391, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399524, 130392, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399525, 130393, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399526, 130394, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399527, 133387, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399522, 130390, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399522, 250000517, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399523, 130391, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399523, 250000527, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399524, 130392, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399524, 250000537, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399525, 130393, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399525, 87037, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399525, 250000547, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399526, 130394, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399526, 250000557, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399527, 133387, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399527, 250000567, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399528, 81931, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399529, 81995, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399530, 130385, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399531, 130386, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399532, 130387, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399533, 130388, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399534, 130389, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399535, 133386, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399530, 130385, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399530, 250000516, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399531, 130386, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399531, 250000526, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399532, 130387, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399532, 250000536, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399533, 130388, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399533, 87036, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399533, 250000546, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399534, 130389, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399534, 250000556, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399535, 133386, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399535, 250000566, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399536, 81932, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399537, 81994, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200201, 130646, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200202, 130647, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200203, 130648, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200204, 130649, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200205, 130650, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7200206, 81176, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200201, 130646, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200201, 250000576, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200202, 130647, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200202, 250000586, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200203, 130648, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200203, 250000596, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200204, 130649, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200204, 250000606, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200205, 130650, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200205, 250000616, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200206, 81176, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7200206, 250000626, 33.33333, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200207, 81939, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200208, 81947, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7200216, 130722, 50.00000, 0, 1 )
@@ -269700,7 +273277,8 @@ g_pRandomItemManager:AddRandomItemGroup( 7399578, 132090, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399579, 132091, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399580, 132092, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399581, 132093, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399582, 180141, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399582, 180141, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399582, 81853, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399583, 88427, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399584, 85701, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399585, 132207, 100.00000, 0, 1 )
@@ -269708,34 +273286,59 @@ g_pRandomItemManager:AddRandomItemGroup( 7399586, 132208, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399587, 132209, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399588, 132210, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399589, 132211, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399590, 180142, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399590, 180142, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399590, 81854, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399591, 88428, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399592, 85702, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399593, 132763, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399593, 132797, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399594, 132764, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399594, 132798, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399595, 132765, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399595, 132799, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399596, 132766, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399596, 132800, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399597, 132767, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399597, 132801, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399598, 81196, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399598, 81386, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399599, 133525, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399599, 133533, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399600, 133544, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399600, 133552, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399601, 133240, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399602, 133241, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399603, 133242, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399604, 133243, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399604, 133306, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399605, 133244, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399606, 133245, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399607, 133515, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399608, 82112, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399593, 132763, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399593, 132797, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399593, 100000390, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399593, 100000400, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399594, 132764, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399594, 132798, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399594, 100000391, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399594, 100000401, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399595, 132765, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399595, 132799, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399595, 100000392, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399595, 100000402, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399596, 132766, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399596, 132800, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399596, 100000393, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399596, 100000403, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399597, 132767, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399597, 132801, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399597, 100000394, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399597, 100000404, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399598, 81196, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399598, 81386, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399598, 100000328, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399599, 133525, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399599, 133533, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399599, 100000877, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399599, 100000885, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399600, 133544, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399600, 133552, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399600, 100001651, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399600, 100001659, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399601, 133240, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399601, 82026, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399602, 133241, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399602, 82034, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399603, 133242, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399603, 82042, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399604, 133243, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399604, 133306, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399604, 82050, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399604, 87636, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399605, 133244, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399605, 82058, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399606, 133245, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399606, 82066, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399607, 133515, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399607, 82074, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399608, 82112, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399608, 82082, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399609, 81006, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399610, 81007, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399611, 81008, 100.00000, 0, 1 )
@@ -269773,38 +273376,9 @@ g_pRandomItemManager:AddRandomItemGroup( 7399642, 81212, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399643, 81213, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399644, 81214, 100.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399645, 81215, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399646, 81996, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399646, 81996, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399646, 67004856, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399647, 82011, 100.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399648, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399648, 81280, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399649, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399649, 81280, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399650, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399650, 81280, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399651, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399651, 81280, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399652, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399652, 81280, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399653, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399653, 81280, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399654, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399654, 81280, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399655, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399655, 81280, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399656, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399656, 81280, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399657, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399657, 81280, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399658, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399658, 81280, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399659, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399659, 81280, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399660, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399660, 81280, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399661, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399661, 81280, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399662, 81160, 50.00000, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 7399662, 81280, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399663, 81161, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399663, 81226, 50.00000, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 7399664, 81162, 50.00000, 0, 1 )
@@ -270137,6 +273711,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399630,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400243,
+       },
 }
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -270182,6 +273760,10 @@ g_pRandomItemManager:AddRandomItemTemplet
               m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
               m_iItemGroupID = 7399647,
        },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400253,
+       },
 }
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -270194,66 +273776,6 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_NONE"],
               m_iItemGroupID = 7200001,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
-              m_iItemGroupID = 7399648,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
-              m_iItemGroupID = 7399649,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
-              m_iItemGroupID = 7399650,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
-              m_iItemGroupID = 7399651,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
-              m_iItemGroupID = 7399652,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
-              m_iItemGroupID = 7399653,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
-              m_iItemGroupID = 7399654,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
-              m_iItemGroupID = 7399655,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
-              m_iItemGroupID = 7399656,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
-              m_iItemGroupID = 7399657,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
-              m_iItemGroupID = 7399658,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
-              m_iItemGroupID = 7399659,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
-              m_iItemGroupID = 7399660,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
-              m_iItemGroupID = 7399661,
-       },
-       {
-              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
-              m_iItemGroupID = 7399662,
        },
 }
 g_pRandomItemManager:AddRandomItemTemplet
@@ -270473,5 +273995,2436 @@ g_pRandomItemManager:AddRandomItemTemplet
        {
               m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
               m_iItemGroupID = 7399731,
+       },
+}
+-- SKIPFIX 2026-12-02 (tools_local\mall_rework\ib_skipfix.py): groups for characters newly in piece cubes + new piece cubes
+g_pRandomItemManager:AddRandomItemGroup( 7399732, 292039, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399733, 307950, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399734, 900473, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399735, 307961, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399736, 321584, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399737, 292095, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399738, 321588, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399739, 296937, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399740, 308063, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399741, 320120, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399742, 900048, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399743, 89370, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399743, 89507, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399744, 89379, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399744, 89516, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399745, 89397, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399745, 89534, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399746, 89415, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399746, 89552, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399747, 89380, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399747, 89517, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399748, 311419, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399749, 89818, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399750, 294878, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399751, 321912, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399752, 900007, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399753, 324333, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399754, 324334, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399755, 316987, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399756, 305668, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399756, 306146, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399757, 901032, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399758, 303225, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399759, 303252, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399760, 303297, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399761, 303333, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399762, 303254, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399763, 310223, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399764, 310232, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399765, 310241, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399766, 310250, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399767, 310259, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399768, 310268, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399769, 310277, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399770, 310286, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399771, 310295, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399772, 310304, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399772, 310313, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399773, 310322, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399774, 310331, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399775, 310340, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399776, 329255, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399777, 311915, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399778, 311903, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399778, 311912, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399779, 327642, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399780, 319255, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399780, 332611, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399781, 319282, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399781, 332638, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399782, 334375, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399783, 335939, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399784, 387392, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399785, 800162, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399786, 800346, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399787, 800522, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399788, 800908, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399789, 313854, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399789, 326314, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399790, 313863, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399790, 326323, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399791, 313872, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399791, 326332, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399792, 313881, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399792, 326341, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399793, 313890, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399793, 326350, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399794, 313899, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399794, 326359, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399795, 313908, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399795, 326368, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399796, 313917, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399796, 326377, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399797, 313926, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399797, 326386, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399798, 313971, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399798, 326431, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399799, 900607, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399800, 316957, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399800, 326440, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399801, 313953, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399801, 326413, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399802, 313962, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399802, 326422, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399803, 313935, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399803, 313944, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399803, 326395, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399803, 326404, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399804, 315179, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399805, 315189, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399806, 315199, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399807, 315209, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399808, 315219, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399809, 315229, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399810, 315239, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399811, 315249, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399812, 315259, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399813, 315309, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399814, 900617, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399815, 317801, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399816, 315289, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399817, 315299, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399818, 315269, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399818, 315279, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399819, 324638, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399819, 389222, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399820, 324647, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399820, 389231, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399821, 324656, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399821, 389240, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399822, 324665, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399822, 389249, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399823, 324674, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399823, 389258, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399824, 324683, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399824, 389267, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399825, 324692, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399825, 389276, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399826, 324701, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399826, 389285, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399827, 324710, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399827, 389294, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399828, 324755, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399828, 389339, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399829, 387928, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399829, 389357, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399830, 324764, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399830, 389348, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399831, 324737, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399831, 389321, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399832, 324746, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399832, 389330, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399833, 324719, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399833, 324728, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399833, 389303, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399833, 389312, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399834, 327117, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399835, 327126, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399836, 327135, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399837, 327144, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399838, 327153, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399839, 327162, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399840, 327171, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399841, 327180, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399842, 327189, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399843, 327234, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399844, 900276, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399845, 327243, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399846, 327216, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399847, 327225, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399848, 327198, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399848, 327207, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8993962,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399789,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399790,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399791,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399792,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399793,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399794,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399795,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399796,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399797,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7399798,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7399799,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7399800,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7399801,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399802,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7399803,
+       },
+}
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8993982,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399804,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399805,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399806,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399807,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399808,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399809,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399810,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399811,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399812,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7399813,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7399814,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7399815,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7399816,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399817,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7399818,
+       },
+}
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8994122,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399819,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399820,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399821,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399822,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399823,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399824,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399825,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399826,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399827,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7399828,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7399829,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7399830,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7399831,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399832,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7399833,
+       },
+}
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8994162,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7399834,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7399835,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7399836,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7399837,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7399838,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7399839,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7399840,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7399841,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7399842,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7399843,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7399844,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7399845,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7399846,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7399847,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7399848,
+       },
+}
+-- IBFILL 2026-12-02 (tools_local\mall_rework\ib_fill.py): set pieces of our 2014 items (Japanese / Korean names) into the piece cubes
+g_pRandomItemManager:AddRandomItemGroup( 7399849, 88543, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399850, 82589, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399851, 88527, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399852, 88551, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399853, 88503, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399854, 88511, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399855, 88519, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399856, 88535, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399857, 88941, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399857, 88950, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399858, 88946, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399858, 88955, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399859, 88942, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399859, 88951, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399860, 88943, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399860, 88952, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399861, 88944, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399861, 88953, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399862, 88945, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399862, 88954, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399863, 85704, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399864, 85709, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399865, 85705, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399866, 85706, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399867, 85707, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399868, 85708, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399869, 82498, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399870, 82503, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399871, 82499, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399872, 82500, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399873, 82501, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399874, 82502, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399875, 82482, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399876, 82487, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399877, 82483, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399878, 82484, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399879, 82485, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399880, 82486, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399881, 81835, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399882, 81836, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399883, 81837, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399884, 81838, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399885, 81839, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399886, 81840, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399887, 81841, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399888, 82490, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399889, 272688, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399890, 81784, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399891, 81794, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399892, 81804, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399893, 81814, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399894, 81824, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399895, 81834, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399896, 81846, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399897, 82495, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399898, 272693, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399899, 81780, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399900, 81790, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399901, 81800, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399902, 81810, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399903, 81820, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399904, 81830, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399905, 81842, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399906, 82491, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399907, 272689, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399908, 81781, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399909, 81791, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399910, 81801, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399911, 81811, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399912, 81821, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399913, 81831, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399914, 81843, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399915, 82492, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399916, 272690, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399917, 81782, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399918, 81792, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399919, 81802, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399920, 81812, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399921, 81822, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399922, 81832, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399923, 81844, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399924, 82493, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399925, 272691, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399926, 81783, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399927, 81793, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399928, 81803, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399929, 81813, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399930, 81823, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399931, 81833, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399932, 81845, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399933, 82494, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399934, 272692, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399935, 82246, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399936, 88334, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399937, 88342, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399938, 88350, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399939, 88358, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399940, 88366, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399941, 88374, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399942, 88382, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399943, 82251, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399944, 88339, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399945, 88347, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399946, 88355, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399947, 88363, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399948, 88371, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399949, 88379, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399950, 88387, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399951, 82247, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399952, 88335, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399953, 88343, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399954, 88351, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399955, 88359, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399956, 88367, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399957, 88375, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399958, 88383, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399959, 82248, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399960, 88336, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399961, 88344, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399962, 88352, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399963, 88360, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399964, 88368, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399965, 88376, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399966, 88384, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399967, 82249, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399968, 88337, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399969, 88345, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399970, 88353, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399971, 88361, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399972, 88369, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399973, 88377, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399974, 88385, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399975, 82250, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399976, 88338, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399977, 88346, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399978, 88354, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399979, 88362, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399980, 88370, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399981, 88378, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399982, 88386, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399983, 88615, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399984, 88623, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399985, 88631, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399986, 88639, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399987, 88647, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399988, 88655, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399989, 88663, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399990, 88671, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399991, 88620, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399992, 88628, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399993, 88636, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399994, 88644, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399995, 88652, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399996, 88660, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399997, 88668, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399998, 88676, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7399999, 88616, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400000, 88624, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400001, 88632, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400002, 88640, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400003, 88648, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400004, 88656, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400005, 88664, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400006, 88672, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400007, 88617, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400008, 88625, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400009, 88633, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400010, 88641, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400011, 88649, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400012, 88657, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400013, 88665, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400014, 88673, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400015, 88618, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400016, 88626, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400017, 88634, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400018, 88642, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400019, 88650, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400020, 88658, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400021, 88666, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400022, 88674, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400023, 88619, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400024, 88627, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400025, 88635, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400026, 88643, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400027, 88651, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400028, 88659, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400029, 88667, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400030, 88675, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400031, 88685, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400032, 88693, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400033, 88701, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400034, 88709, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400035, 88717, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400036, 88725, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400037, 88733, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400038, 88741, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400039, 280827, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400040, 88690, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400041, 88698, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400042, 88706, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400043, 88714, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400044, 88722, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400045, 88730, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400046, 88738, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400047, 88746, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400048, 280832, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400049, 88686, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400050, 88694, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400051, 88702, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400052, 88710, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400053, 88718, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400054, 88726, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400055, 88734, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400056, 88742, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400057, 280828, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400058, 88687, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400059, 88695, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400060, 88703, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400061, 88711, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400062, 88719, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400063, 88727, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400064, 88735, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400065, 88743, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400066, 280829, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400067, 88688, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400068, 88696, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400069, 88704, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400070, 88712, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400071, 88720, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400072, 88728, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400073, 88736, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400074, 88744, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400075, 280830, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400076, 88689, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400077, 88697, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400078, 88705, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400079, 88713, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400080, 88721, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400081, 88729, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400082, 88737, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400083, 88745, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400084, 280831, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400085, 82347, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400086, 82356, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400087, 82365, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400088, 82374, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400089, 82383, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400090, 82392, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400091, 82401, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400092, 82410, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400093, 82352, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400093, 82355, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400094, 82361, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400094, 82364, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400095, 82370, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400095, 82373, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400096, 82379, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400096, 82382, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400097, 82388, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400097, 82391, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400098, 82397, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400098, 82400, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400099, 82406, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400099, 82409, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400100, 82415, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400100, 82418, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400101, 82348, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400102, 82357, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400103, 82366, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400104, 82375, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400105, 82384, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400106, 82393, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400107, 82402, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400108, 82411, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400109, 82349, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400110, 82358, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400111, 82367, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400112, 82376, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400113, 82385, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400114, 82394, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400115, 82403, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400116, 82412, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400117, 82350, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400118, 82359, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400119, 82368, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400120, 82377, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400121, 82386, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400122, 82395, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400123, 82404, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400124, 82413, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400125, 82351, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400126, 82360, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400127, 82369, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400128, 82378, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400129, 82387, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400130, 82396, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400131, 82405, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400132, 82414, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400133, 85753, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400134, 85759, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400135, 85765, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400136, 85771, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400137, 85777, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400138, 85783, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400139, 85789, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400140, 85795, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400141, 85801, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400142, 85752, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400142, 85829, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400143, 85758, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400143, 85830, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400144, 85764, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400144, 85831, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400145, 85770, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400145, 85832, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400146, 85776, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400146, 85833, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400147, 85782, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400147, 85834, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400148, 85788, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400148, 85835, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400149, 85794, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400149, 85836, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400150, 85800, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400150, 85837, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400151, 85748, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400152, 85754, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400153, 85760, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400154, 85766, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400155, 85772, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400156, 85778, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400157, 85784, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400158, 85790, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400159, 85796, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400160, 85749, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400161, 85755, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400162, 85761, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400163, 85767, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400164, 85773, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400165, 85779, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400166, 85785, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400167, 85791, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400168, 85797, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400169, 85750, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400170, 85756, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400171, 85762, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400172, 85768, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400173, 85774, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400174, 85780, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400175, 85786, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400176, 85792, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400177, 85798, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400178, 85751, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400179, 85757, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400180, 85763, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400181, 85769, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400182, 85775, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400183, 85781, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400184, 85787, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400185, 85793, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400186, 85799, 100.00000, 0, 1 )
+-- IBFILL 2026-12-02 (tools_local\mall_rework\ib_fill.py): set pieces of our 2014 items (Japanese / Korean names) into the piece cubes
+g_pRandomItemManager:AddRandomItemGroup( 7400187, 82019, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400188, 82018, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400189, 88965, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400190, 88966, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400191, 88967, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400192, 88962, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400193, 88959, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400194, 88960, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400195, 88961, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400196, 88963, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400197, 88964, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400198, 88549, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400200, 82595, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400201, 88533, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400202, 88557, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400203, 88509, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400204, 88517, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400205, 88525, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400206, 88541, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400207, 88550, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400209, 82596, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400210, 88534, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400211, 88558, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400212, 88510, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400213, 88518, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400214, 88526, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400215, 88542, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400216, 82334, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400217, 82335, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400218, 88395, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400219, 82336, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400220, 88438, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400221, 85745, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400222, 88390, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400223, 88391, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400224, 88392, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400225, 88393, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400226, 88394, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400227, 82443, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400228, 82444, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400229, 85727, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400230, 88402, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400231, 88403, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400232, 88404, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400233, 88405, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400234, 88406, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400235, 88407, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400236, 183232, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400237, 88947, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400237, 88956, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400238, 82090, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400238, 82513, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400239, 85711, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400240, 88912, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400241, 85710, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400242, 88911, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400243, 82504, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400244, 82505, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400245, 88396, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400246, 88397, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400247, 88398, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400248, 88399, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400249, 88400, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400250, 88401, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400251, 81987, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400253, 88897, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400254, 88896, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400254, 88904, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400255, 88968, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400255, 88977, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400256, 88969, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400256, 88978, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400257, 88970, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400257, 88979, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400258, 88971, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400258, 88980, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400259, 88972, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400259, 88981, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400260, 88973, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400260, 88982, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400261, 88974, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400261, 88983, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400262, 88975, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400262, 88984, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400263, 82488, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400264, 82489, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400265, 81450, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400265, 81530, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400265, 85470, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400266, 81451, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400266, 81531, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400266, 85480, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400267, 81452, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400267, 81532, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400267, 85490, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400268, 81453, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400268, 81533, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400268, 85500, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400269, 81454, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400269, 81534, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400269, 85510, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400270, 81455, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400270, 81535, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400270, 85520, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400271, 82177, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400271, 82187, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400272, 82197, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400272, 82207, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400273, 133496, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400273, 133506, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400274, 81456, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400274, 81536, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400274, 85530, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400275, 81457, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400275, 81537, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400275, 85550, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400276, 81458, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400276, 81538, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400276, 85540, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400277, 81459, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400277, 81539, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400277, 85600, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400278, 81460, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400278, 81540, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400278, 85590, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400279, 81461, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400279, 81541, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400279, 85580, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400280, 82178, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400280, 82188, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400281, 82198, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400281, 82208, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400282, 133497, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400282, 133507, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400283, 81462, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400283, 81542, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400283, 85570, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400284, 81463, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400284, 81543, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400284, 85560, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400285, 81464, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400285, 81544, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400285, 85640, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400286, 81465, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400286, 81545, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400286, 85630, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400287, 81466, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400287, 81546, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400287, 85620, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400288, 81467, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400288, 81547, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400288, 85610, 33.33333, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400289, 82179, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400289, 82189, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400290, 82199, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400290, 82209, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400291, 133498, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400291, 133508, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400292, 82142, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400292, 82148, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400293, 82143, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400293, 82149, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400294, 82144, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400294, 82150, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400295, 82145, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400295, 82151, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400296, 82146, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400296, 82152, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400297, 82147, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400297, 82153, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400298, 82219, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400298, 82222, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400299, 82220, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400299, 82223, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400300, 82218, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400300, 82221, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400301, 81630, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400302, 81631, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400303, 81632, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400304, 81633, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400305, 81634, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400306, 81635, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400307, 81970, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400308, 82121, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400309, 88889, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400310, 81620, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400311, 81621, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400312, 81622, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400313, 81623, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400314, 81624, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400315, 81625, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400316, 81969, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400317, 82120, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400318, 88888, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400319, 81855, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400320, 81856, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400321, 81857, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400322, 81858, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400323, 81859, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400324, 81860, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400325, 81861, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400327, 272694, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400328, 81862, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400329, 81863, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400330, 81864, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400331, 81865, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400332, 81866, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400333, 81867, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400334, 81868, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400336, 272695, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400337, 88986, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400338, 88987, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400339, 88988, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400340, 88989, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400341, 88990, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400342, 88991, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400343, 88992, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400344, 88994, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400345, 88993, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400346, 81911, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400347, 81912, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400348, 81913, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400349, 81914, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400349, 88267, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400350, 81915, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400351, 81916, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400352, 81917, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400353, 88880, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400354, 272702, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400355, 81918, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400356, 81919, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400357, 81920, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400358, 81921, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400358, 88274, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400359, 81922, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400360, 81923, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400361, 81924, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400362, 88881, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400363, 272703, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400364, 82230, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400365, 85734, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400366, 88284, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400367, 88292, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400368, 88300, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400369, 88308, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400370, 88316, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400371, 88324, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400372, 88332, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400373, 82231, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400374, 85735, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400375, 88285, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400376, 88293, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400377, 88301, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400378, 88309, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400379, 88317, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400380, 88325, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400381, 88333, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400382, 82252, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400384, 88340, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400385, 88348, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400386, 88356, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400387, 88364, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400388, 88372, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400389, 88380, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400390, 88388, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400391, 82253, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400392, 82459, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400393, 88341, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400394, 88349, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400395, 88357, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400396, 88365, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400397, 88373, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400398, 88381, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400399, 88389, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400400, 88621, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400401, 88629, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400402, 88637, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400403, 88645, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400404, 88653, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400405, 88661, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400406, 88669, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400407, 88677, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400408, 88622, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400409, 88630, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400410, 88638, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400411, 88646, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400412, 88654, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400413, 88662, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400414, 88670, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400415, 88678, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400416, 88691, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400417, 88699, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400418, 88707, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400419, 88715, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400420, 88723, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400421, 88731, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400422, 88739, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400423, 88747, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400424, 280833, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400425, 88692, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400426, 88700, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400427, 88708, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400428, 88716, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400429, 88724, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400430, 88732, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400431, 88740, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400432, 88748, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400433, 280834, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400434, 82026, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400434, 133240, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400435, 82034, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400435, 133241, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400436, 82042, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400436, 133242, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400437, 82050, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400437, 87636, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400437, 133243, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400437, 133306, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400438, 82058, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400438, 133244, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400439, 82066, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400439, 133245, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400440, 82074, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400440, 133515, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400441, 82082, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400441, 82112, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400442, 82090, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400442, 82513, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400443, 82260, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400444, 82268, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400445, 82276, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400446, 82284, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400447, 82292, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400448, 82300, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400449, 82308, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400450, 82316, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400451, 82324, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400452, 82354, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400453, 82363, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400454, 82372, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400455, 82381, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400456, 82390, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400457, 82399, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400458, 82408, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400459, 82417, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400460, 82353, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400461, 82362, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400462, 82371, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400463, 82380, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400464, 82389, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400465, 82398, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400466, 82407, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400467, 82416, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400468, 85820, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400469, 85821, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400470, 85822, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400471, 85823, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400472, 85824, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400473, 85825, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400474, 85826, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400475, 85827, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400476, 85828, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400477, 85802, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400478, 85803, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400479, 85804, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400480, 85805, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400481, 85806, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400482, 85807, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400483, 85808, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400484, 85809, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400485, 85810, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400486, 85811, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400487, 85812, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400488, 85813, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400489, 85814, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400490, 85815, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400491, 85816, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400492, 85817, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400493, 85818, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400494, 85819, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400495, 82026, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400495, 133240, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400496, 82034, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400496, 133241, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400497, 82042, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400497, 133242, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400498, 82050, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400498, 87636, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400498, 133243, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400498, 133306, 25.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400499, 82058, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400499, 133244, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400500, 82066, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400500, 133245, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400501, 82074, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400501, 133515, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400502, 82082, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400502, 82112, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400503, 82090, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400503, 82513, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400504, 82154, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400504, 82162, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400505, 82155, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400505, 82163, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400506, 82156, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400506, 82164, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400507, 82157, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400507, 82165, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400508, 82158, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400508, 82166, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400509, 82159, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400509, 82167, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400510, 82160, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400510, 82168, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400511, 82161, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400511, 82169, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400512, 88948, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400512, 88957, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400513, 88995, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400514, 88996, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400515, 88997, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400516, 88998, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400517, 88999, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400518, 89000, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400519, 89001, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400520, 89002, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400521, 82130, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400522, 82131, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400523, 82132, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400524, 82133, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400525, 82134, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400526, 82135, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400527, 82346, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400528, 89100, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8993129,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400504,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400505,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400506,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400507,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400508,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400509,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400510,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400511,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400512,
+       },
+}
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8993229,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400513,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400514,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400515,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400516,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400517,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400518,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400519,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400520,
+       },
+}
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8993269,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400521,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400522,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400523,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400524,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400525,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400526,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400527,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400528,
+       },
+}
+-- DARKSHADOWS 2026-12-03 (tools_local\mall_rework\ib_darkshadows.py): the Shadow Ice Burner is the Dark Shadows set
+g_pRandomItemManager:AddRandomItemGroup( 7400529, 81715, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400530, 81716, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400531, 81717, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400532, 81718, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400533, 81719, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400534, 81720, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400535, 82232, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400536, 82092, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400537, 82468, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400538, 307082, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400539, 387151, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400540, 318768, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400541, 290700, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400542, 292046, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400543, 288888, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400543, 288896, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400544, 81664, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400545, 81674, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400546, 81684, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400547, 81694, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400548, 81704, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400549, 81714, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400550, 82237, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400551, 82097, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400552, 82473, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400553, 307087, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400554, 387156, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400555, 318773, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400556, 290705, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400557, 292051, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400558, 288893, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400558, 288901, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400559, 81660, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400560, 81670, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400561, 81680, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400562, 81690, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400563, 81700, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400564, 81710, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400565, 82233, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400566, 82093, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400567, 82469, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400568, 307083, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400569, 387152, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400570, 318769, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400571, 290701, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400572, 292047, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400573, 288889, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400573, 288897, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400574, 81661, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400575, 81671, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400576, 81681, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400577, 81691, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400578, 81701, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400579, 81711, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400580, 82234, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400581, 82094, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400582, 82470, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400583, 307084, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400584, 387153, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400585, 318770, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400586, 290702, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400587, 292048, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400588, 288890, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400588, 288898, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400589, 81662, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400590, 81672, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400591, 81682, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400592, 81692, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400593, 81702, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400594, 81712, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400595, 82235, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400596, 82095, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400597, 82471, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400598, 307085, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400599, 387154, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400600, 318771, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400601, 290703, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400602, 292049, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400603, 288891, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400603, 288899, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400604, 81663, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400605, 81673, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400606, 81683, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400607, 81693, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400608, 81703, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400609, 81713, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400610, 82236, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400611, 82096, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400612, 82472, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400613, 307086, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400614, 387155, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400615, 318772, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400616, 290704, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400617, 292050, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400618, 288892, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400618, 288900, 50.00000, 0, 1 )
+-- IBFILL 2026-12-02 (tools_local\mall_rework\ib_fill.py): set pieces of our 2014 items (Japanese / Korean names) into the piece cubes
+g_pRandomItemManager:AddRandomItemGroup( 7400621, 82428, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400622, 82433, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400623, 82429, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400624, 82430, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400625, 82431, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400626, 82432, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400627, 82434, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400628, 82435, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400633, 81722, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400634, 81723, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400635, 81724, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400636, 81725, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400637, 81726, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400638, 81727, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400639, 82238, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400640, 82098, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400641, 82474, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400642, 307088, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400643, 387157, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400644, 318774, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400645, 290706, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400646, 292052, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400647, 288894, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400647, 288902, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400648, 284719, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400649, 284720, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400650, 284721, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400651, 284722, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400652, 284723, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400653, 284724, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400654, 284725, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400655, 284726, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400656, 284727, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400657, 307089, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400658, 387158, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400659, 318775, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400660, 290707, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400661, 292053, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400662, 288895, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400662, 288903, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8993288,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400633,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400634,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400635,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400636,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400637,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400638,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400639,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400640,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400641,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400642,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400643,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7400644,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400645,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400646,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7400647,
+       },
+}
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8993290,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400648,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400649,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400650,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400651,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400652,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400653,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400654,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400655,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400656,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400657,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400658,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7400659,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400660,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400661,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7400662,
+       },
+}
+-- PALETWILIGHT 2026-12-03 (tools_local\mall_rework\ib_newset.py): Ice Burner (Pale/Twilight Shadows)
+g_pRandomItemManager:AddRandomItemGroup( 7400663, 81758, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400664, 81759, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400665, 81760, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400666, 81761, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400667, 81762, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400668, 81763, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400669, 82239, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400670, 82099, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400671, 82475, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400672, 307325, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400673, 387159, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400674, 318806, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400675, 290708, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400676, 292054, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400677, 288904, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400677, 288912, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400678, 81732, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400679, 81737, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400680, 81742, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400681, 81747, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400682, 81752, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400683, 81757, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400684, 82244, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400685, 82104, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400686, 82480, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400687, 307330, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400688, 387164, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400689, 318811, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400690, 290713, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400691, 292059, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400692, 288909, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400692, 288917, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400693, 81728, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400694, 81733, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400695, 81738, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400696, 81743, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400697, 81748, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400698, 81753, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400699, 82240, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400700, 82100, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400701, 82476, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400702, 307326, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400703, 387160, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400704, 318807, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400705, 290709, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400706, 292055, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400707, 288905, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400707, 288913, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400708, 81729, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400709, 81734, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400710, 81739, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400711, 81744, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400712, 81749, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400713, 81754, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400714, 82241, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400715, 82101, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400716, 82477, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400717, 307327, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400718, 387161, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400719, 318808, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400720, 290710, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400721, 292056, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400722, 288906, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400722, 288914, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400723, 81730, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400724, 81735, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400725, 81740, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400726, 81745, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400727, 81750, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400728, 81755, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400729, 82242, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400730, 82102, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400731, 82478, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400732, 307328, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400733, 387162, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400734, 318809, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400735, 290711, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400736, 292057, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400737, 288907, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400737, 288915, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400738, 81731, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400739, 81736, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400740, 81741, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400741, 81746, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400742, 81751, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400743, 81756, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400744, 82243, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400745, 82103, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400746, 82479, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400747, 307329, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400748, 387163, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400749, 318810, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400750, 290712, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400751, 292058, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400752, 288908, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400752, 288916, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400753, 81770, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400754, 81769, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400755, 81768, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400756, 81767, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400757, 81766, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400758, 81765, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400759, 82245, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400760, 82105, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400761, 82481, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400762, 307331, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400763, 387165, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400764, 318812, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400765, 290714, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400766, 292060, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400767, 288910, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400767, 288918, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400768, 284746, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400769, 284747, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400770, 284748, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400771, 284749, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400772, 284750, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400773, 284751, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400774, 284752, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400775, 284753, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400776, 284754, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400777, 307332, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400778, 387166, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400779, 318813, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400780, 290715, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400781, 292061, 100.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400782, 288911, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400782, 288919, 50.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 8994460, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 8994461, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 8994462, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 8994463, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 8994464, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 8994465, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 8994468, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 8994470, 3.75000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 135184, 19.83457, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 163315, 0.01000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 163314, 0.10000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 163313, 1.00000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 117535, 4.13221, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 117534, 4.95864, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 118252, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 118178, 4.95864, 0, 10 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 118206, 4.95864, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 118258, 4.95864, 0, 3 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 118638, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 135888, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 136048, 3.30576, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 136112, 2.47932, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 136181, 2.47932, 0, 5 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 136213, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 136217, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 136221, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 136225, 0.82645, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 163400, 1.54827, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 62217, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 7400783, 62203, 0.20000, 0, 1 )
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8990074,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7400783,
+       },
+}
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8994460,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400663,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400664,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400665,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400666,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400667,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400668,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400669,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400670,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400671,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400672,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400673,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7400674,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400675,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400676,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7400677,
+       },
+}
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8994461,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400678,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400679,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400680,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400681,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400682,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400683,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400684,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400685,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400686,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400687,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400688,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7400689,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400690,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400691,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7400692,
+       },
+}
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8994462,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400693,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400694,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400695,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400696,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400697,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400698,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400699,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400700,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400701,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400702,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400703,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7400704,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400705,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400706,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7400707,
+       },
+}
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8994463,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400708,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400709,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400710,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400711,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400712,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400713,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400714,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400715,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400716,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400717,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400718,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7400719,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400720,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400721,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7400722,
+       },
+}
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8994464,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400723,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400724,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400725,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400726,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400727,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400728,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400729,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400730,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400731,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400732,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400733,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7400734,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400735,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400736,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7400737,
+       },
+}
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8994465,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400738,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400739,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400740,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400741,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400742,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400743,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400744,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400745,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400746,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400747,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400748,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7400749,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400750,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400751,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7400752,
+       },
+}
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8994468,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400753,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400754,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400755,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400756,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400757,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400758,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400759,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400760,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400761,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400762,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400763,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7400764,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400765,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400766,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7400767,
+       },
+}
+g_pRandomItemManager:AddRandomItemTemplet
+{
+       m_ItemID = 8994470,
+       m_bGiveAll = False,
+       m_UseCondition = USE_CONDITION["UC_ANYONE"],
+       m_KeyItemID = 0,
+       m_RequiredKeyCount = 0,
+
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NONE"],
+              m_iItemGroupID = 7200001,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELSWORD_SWORDMAN"],
+              m_iItemGroupID = 7400768,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARME_VIOLET_MAGE"],
+              m_iItemGroupID = 7400769,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LIRE_ELVEN_RANGER"],
+              m_iItemGroupID = 7400770,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_RAVEN_FIGHTER"],
+              m_iItemGroupID = 7400771,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_EVE_NASOD"],
+              m_iItemGroupID = 7400772,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_CHUNG_IRON_CANNON"],
+              m_iItemGroupID = 7400773,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ARA_MARTIAL_ARTIST"],
+              m_iItemGroupID = 7400774,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ELESIS_KNIGHT"],
+              m_iItemGroupID = 7400775,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ADD_NASOD_RULER"],
+              m_iItemGroupID = 7400776,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LABY_FEELING"],
+              m_iItemGroupID = 7400777,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LITHIA_BERYL"],
+              m_iItemGroupID = 7400778,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_NOAH_FROM_DEATH"],
+              m_iItemGroupID = 7400779,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_ROSE_GUNNER"],
+              m_iItemGroupID = 7400780,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_AIN_ANGEL"],
+              m_iItemGroupID = 7400781,
+       },
+       {
+              m_cUnitClass = UNIT_CLASS["UC_LUCIEL_DUO"],
+              m_iItemGroupID = 7400782,
        },
 }

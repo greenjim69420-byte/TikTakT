@@ -1002,9 +1002,9 @@ bool CXSLRandomItemManager::GetResultItem( IN unsigned char cUnitClass, IN const
 		//}}
 		{	// IBBONUS 2026-11-30: Ice Burners - 3 % chance of one more random Ice Burner on top of the item (tools_local\mall_rework\code_ibbonus.py)
 			const int iCube = pRandomItemData->m_ItemID;
-			if( iCube >= 8990001 && iCube <= 8990073 && ( rand() % 10000 ) < 300 )
+			if( iCube >= 8990001 && iCube <= 8990074 && ( rand() % 10000 ) < 300 )	// PALETWILIGHT 2026-12-03: 74 Ice Burners
 			{
-				const int iBonus = 8990001 + ( rand() % 73 );
+				const int iBonus = 8990001 + ( rand() % 74 );
 				const CXSLItem::ItemTemplet* pB = SiCXSLItemManager()->GetItemTemplet( iBonus );
 				if( NULL != pB && mapResultItem.find( iBonus ) == mapResultItem.end() )
 				{

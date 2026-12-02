@@ -795,295 +795,299 @@ g_pItemManager:AddItemExchangeData(40016, 1, 701000, 118252, 1, 100, {
 	m_iSourceQuantity = 5000,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990001, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990001, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990002, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990002, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990003, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990003, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990004, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990004, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990005, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990005, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990006, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990006, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990007, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990007, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990008, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990008, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990009, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990009, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990010, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990010, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990011, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990011, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990012, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990012, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990013, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990013, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990014, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990014, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990015, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990015, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990016, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990016, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990017, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990017, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990018, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990018, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990019, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990019, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990020, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990020, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990021, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990021, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990022, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990022, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990023, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990023, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990024, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990024, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990025, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990025, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990026, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990026, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990027, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990027, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990028, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990028, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990029, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990029, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990030, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990030, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990031, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990031, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990032, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990032, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990033, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990033, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990034, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990034, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990035, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990035, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990036, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990036, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990037, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990037, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990038, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990038, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990039, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990039, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990040, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990040, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990041, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990041, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990042, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990042, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990043, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990043, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990044, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990044, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990045, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990045, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990046, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990046, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990047, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990047, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990048, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990048, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990049, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990049, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990050, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990050, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990051, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990051, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990052, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990052, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990053, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990053, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990054, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990054, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990055, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990055, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990056, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990056, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990057, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990057, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990058, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990058, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990059, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990059, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990060, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990060, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990061, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990061, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990062, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990062, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990063, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990063, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990064, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990064, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990065, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990065, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990066, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990066, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990067, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990067, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990068, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990068, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990069, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990069, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990070, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990070, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990071, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990071, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990072, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990072, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
-g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990073, 1, 1.3699, {
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990073, 1, 1.35135, {
+	m_iSourceQuantity = 30,
+	m_iServerGroupID = -1
+})
+g_pItemManager:AddItemExchangeData(40017, 3, 91610, 8990074, 1, 1.35135, {
 	m_iSourceQuantity = 30,
 	m_iServerGroupID = -1
 })
