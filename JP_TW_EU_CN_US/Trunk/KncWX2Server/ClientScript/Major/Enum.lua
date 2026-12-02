@@ -14231,14 +14231,15 @@ CUSTOM_EVENT_CUSTOM_MSG = {
 	CECM_SPRING_OUT = 110008,
 	CECM_QUESTION_NAIRE_ANSWER_SELECT = 110003
 }
+-- SNDTYPE 2026-12-02 (tools_local\stx_engine\code_sndtype.py): 1000 + type, X2GUUser.cpp tells a type from a play chance
 SOUND_TYPE = {
-	SNDT_NONE = 0,
-	SNDT_HIT = 1,
-	SNDT_CRITICAL_HIT = 2,
-	SNDT_VOICE = 3,
-	SNDT_EPIC_VOICE = 4,
-	SNDT_EFFECT = 5,
-	SNDT_ETC = 6
+	SNDT_NONE = 1000,
+	SNDT_HIT = 1001,
+	SNDT_CRITICAL_HIT = 1002,
+	SNDT_VOICE = 1003,
+	SNDT_EPIC_VOICE = 1004,
+	SNDT_EFFECT = 1005,
+	SNDT_ETC = 1006
 }
 -- ENUMBUFF 2026-11-28 (tools_local\consumables\enum_bufffix.py): tables the buff scripts use
 BUFF_SORT_TYPE_ID = {

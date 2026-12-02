@@ -12917,33 +12917,7 @@ g_pRandomItemManager:AddRandomItemTemplet
        },
 }
 
-g_pRandomItemManager:AddRandomItemTemplet
-{
-       m_ItemID = 132105,
-       m_bGiveAll = True,
-       m_UseCondition = USE_CONDITION["UC_ANYONE"],         --???
-       m_KeyItemID = 0,
-       m_RequiredKeyCount = 0,
-       
-       {
-              m_cUnitClass = UNIT_CLASS["UC_NONE"],
-              m_iItemGroupID = 13079,
-       },
-}
 
-g_pRandomItemManager:AddRandomItemTemplet
-{
-       m_ItemID = 132106,
-       m_bGiveAll = True,
-       m_UseCondition = USE_CONDITION["UC_ANYONE"],         --???
-       m_KeyItemID = 0,
-       m_RequiredKeyCount = 0,
-       
-       {
-              m_cUnitClass = UNIT_CLASS["UC_NONE"],
-              m_iItemGroupID = 13080,
-       },
-}
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -14164,19 +14138,6 @@ g_pRandomItemManager:AddRandomItemTemplet
        },
 }
 
-g_pRandomItemManager:AddRandomItemTemplet
-{
-       m_ItemID = 132714,
-       m_bGiveAll = True,
-       m_UseCondition = USE_CONDITION["UC_ANYONE"],         --???
-       m_KeyItemID = 0,
-       m_RequiredKeyCount = 0,
-       
-       {
-              m_cUnitClass = UNIT_CLASS["UC_NONE"],
-              m_iItemGroupID = 13244,
-       },
-}
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -61839,19 +61800,6 @@ g_pRandomItemManager:AddRandomItemTemplet
        },
 }
 
-g_pRandomItemManager:AddRandomItemTemplet
-{
-       m_ItemID = 67003769,
-       m_bGiveAll = False,
-       m_UseCondition = USE_CONDITION["UC_ANYONE"],         --???
-       m_KeyItemID = 0,
-       m_RequiredKeyCount = 0,
-       
-       {
-              m_cUnitClass = UNIT_CLASS["UC_NONE"],
-              m_iItemGroupID = 102731,
-       },
-}
 
 g_pRandomItemManager:AddRandomItemTemplet
 {
@@ -106943,8 +106891,7 @@ g_pRandomItemManager:AddRandomItemGroup( 12910, 131627, 15, 30, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 12910, 131628, 15, 30, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 12910, 131629, 15, 30, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 12910, 131630, 20, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 12911, 212360, 50, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 12911, 214390, 50, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 12911, 212360, 100.00000, 0, 1  )	-- NOSEAL scaled
 g_pRandomItemManager:AddRandomItemGroup( 12912, 207530, 25, 30, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 12912, 208320, 25, 30, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 12912, 209670, 25, 30, 1 )
@@ -107693,10 +107640,8 @@ g_pRandomItemManager:AddRandomItemGroup( 13066, 131794, 10, 1, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 13066, 131795, 10, 1, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 13066, 131796, 10, 1, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 13066, 131797, 50, 1, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 13067, 131412, 25, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 13067, 131413, 25, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 13067, 214370, 25, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 13067, 214390, 25, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 13067, 131412, 50.00000, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 13067, 131413, 50.00000, 0, 1  )	-- NOSEAL scaled
 g_pRandomItemManager:AddRandomItemGroup( 13068, 200730, 100, 0, 2 )
 g_pRandomItemManager:AddRandomItemGroup( 13069, 212350, 100, 0, 2 )
 g_pRandomItemManager:AddRandomItemGroup( 13070, 212360, 100, 0, 2 )
@@ -107708,8 +107653,6 @@ g_pRandomItemManager:AddRandomItemGroup( 13075, 206880, 100, 0, 2 )
 g_pRandomItemManager:AddRandomItemGroup( 13076, 206890, 100, 0, 2 )
 g_pRandomItemManager:AddRandomItemGroup( 13077, 206900, 100, 0, 2 )
 g_pRandomItemManager:AddRandomItemGroup( 13078, 206910, 100, 0, 2 )
-g_pRandomItemManager:AddRandomItemGroup( 13079, 214370, 100, 0, 2 )
-g_pRandomItemManager:AddRandomItemGroup( 13080, 214390, 100, 0, 2 )
 g_pRandomItemManager:AddRandomItemGroup( 13081, 207500, 100, 0, 2 )
 g_pRandomItemManager:AddRandomItemGroup( 13082, 129725, 100, 30, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 13083, 132190, 100, 3, 1 )
@@ -111489,7 +111432,6 @@ g_pRandomItemManager:AddRandomItemGroup( 13243, 223520, 10, 5, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 13243, 223570, 10, 5, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 13243, 223620, 10, 5, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 13243, 223670, 40, 5, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 13244, 214400, 100, 0, 2 )
 g_pRandomItemManager:AddRandomItemGroup( 13245, 132340, 20, 3, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 13245, 132341, 20, 3, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 13245, 132342, 20, 3, 1 )
@@ -119926,9 +119868,6 @@ g_pRandomItemManager:AddRandomItemGroup( 15116, 207460, 13.4, 1, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 15116, 207470, 13.3, 1, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 15116, 207490, 13.3, 1, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 15116, 207500, 0.01, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 15117, 214370, 50, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 15117, 214390, 50, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 15118, 214370, 100, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 15119, 63000, 1, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 15119, 64000, 1, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 15119, 65000, 1, 0, 1 )
@@ -120172,16 +120111,14 @@ g_pRandomItemManager:AddRandomItemGroup( 15148, 206760, 50, 0, 5 )
 g_pRandomItemManager:AddRandomItemGroup( 15148, 206910, 50, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 15149, 206770, 50, 0, 3 )
 g_pRandomItemManager:AddRandomItemGroup( 15149, 206920, 50, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 15150, 160014, 25, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 15150, 160067, 25, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 15150, 214370, 25, 0, 2 )
-g_pRandomItemManager:AddRandomItemGroup( 15150, 214390, 25, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 15150, 236050, 17, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 15150, 236060, 17, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 15150, 236070, 17, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 15150, 236080, 17, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 15150, 236090, 16, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 15150, 236100, 16, 30, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 15150, 160014, 33.33333, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 15150, 160067, 33.33333, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 15150, 236050, 22.66667, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 15150, 236060, 22.66667, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 15150, 236070, 22.66667, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 15150, 236080, 22.66667, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 15150, 236090, 21.33333, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 15150, 236100, 21.33333, 30, 1  )	-- NOSEAL scaled
 g_pRandomItemManager:AddRandomItemGroup( 15151, 236170, 17, 30, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 15151, 236180, 17, 30, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 15151, 236190, 17, 30, 1 )
@@ -123431,7 +123368,6 @@ g_pRandomItemManager:AddRandomItemGroup( 15710, 127030, 100, 0, 10 )
 g_pRandomItemManager:AddRandomItemGroup( 15711, 206770, 100, 0, 5 )
 g_pRandomItemManager:AddRandomItemGroup( 15712, 207500, 100, 0, 6 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 15713, 160491, 100, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 15714, 214400, 100, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 15715, 77200, 50, 0, 30 )
 g_pRandomItemManager:AddRandomItemGroup( 15715, 130165, 50, 0, 30 )
 g_pRandomItemManager:AddRandomItemGroup( 15716, 500040, 100, 0, 20 )
@@ -136077,9 +136013,6 @@ g_pRandomItemManager:AddRandomItemGroup( 101202, 130047, 20, 0, 10 )
 g_pRandomItemManager:AddRandomItemGroup( 101202, 131762, 20, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 101202, 200880, 20, 14, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 101202, 65000485, 20, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 101203, 214370, 100, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101204, 214380, 100, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101205, 214390, 100, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 101206, 109945, 30, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 101206, 109950, 15, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 101206, 109955, 10, 0, 1 )
@@ -136423,24 +136356,22 @@ g_pRandomItemManager:AddRandomItemGroup( 101258, 219790, 3, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 101258, 219860, 2.9, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 101258, 237200, 3, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 101258, 70002510, 3, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 129075, 8, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 200720, 6, 1, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 200730, 6, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 200740, 6, 15, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 203800, 1, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 206750, 8, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 206760, 8, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 206770, 7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 206900, 2, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 206910, 2, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 206920, 2, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 207500, 10, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 214390, 2, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 214400, 1, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 215660, 8, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 215670, 8, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 500040, 5, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 101259, 65000023, 10, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 101259, 129075, 8.24742, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 200720, 6.18557, 1, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 200730, 6.18557, 0, 5  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 200740, 6.18557, 15, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 203800, 1.03093, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 206750, 8.24742, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 206760, 8.24742, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 206770, 7.21649, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 206900, 2.06186, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 206910, 2.06186, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 206920, 2.06186, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 207500, 10.30928, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 215660, 8.24742, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 215670, 8.24742, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 500040, 5.15464, 0, 10  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 101259, 65000023, 10.30928, 0, 1  )	-- NOSEAL scaled
 g_pRandomItemManager:AddRandomItemGroup( 101260, 215660, 100, 30, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 101261, 215670, 100, 30, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 101262, 200740, 100, 15, 1 )
@@ -139780,34 +139711,33 @@ g_pRandomItemManager:AddRandomItemGroup( 102341, 65000030, 1, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102371, 67002324, 10, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102371, 67002325, 10, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 102380, 207500, 100, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 200885, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 203800, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 206730, 2.8, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 206740, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 206750, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 206760, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 206770, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 206880, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 206890, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 206900, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 206910, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 206920, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 212350, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 212360, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 214400, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 215660, 2.7, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 215670, 2.7, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 223480, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 223530, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 223580, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 223630, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 500010, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 500020, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 500040, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 500150, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 500450, 2.7, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 102390, 200885, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 203800, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 206730, 2.90356, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 206740, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 206750, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 206760, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 206770, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 206880, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 206890, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 206900, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 206910, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 206920, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 212350, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 212360, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 215660, 2.79986, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 215670, 2.79986, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 223480, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 223530, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 223580, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 223630, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 500010, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 500020, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 500040, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 500150, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102390, 500450, 2.79986, 0, 1  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102390, 65000550, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 70000065, 2.7, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 102390, 70000065, 2.79986, 0, 1  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102390, 70002810, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102390, 70002811, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102390, 70003260, 2.7, 0, 1 )
@@ -139816,35 +139746,34 @@ g_pRandomItemManager:AddRandomItemGroup( 102390, 70000065, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102390, 70003352, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102390, 70003353, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102390, 70003354, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102390, 75000600, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 200885, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 203800, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 206730, 2.8, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 206740, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 206750, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 206760, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 206770, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 206880, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 206890, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 206900, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 206910, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 206920, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 212350, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 212360, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 214400, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 215660, 2.7, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 215670, 2.7, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 223490, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 223540, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 223590, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 223640, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 500010, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 500020, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 500040, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 500150, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 500450, 2.7, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 102390, 75000600, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 200885, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 203800, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 206730, 2.90356, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 206740, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 206750, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 206760, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 206770, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 206880, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 206890, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 206900, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 206910, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 206920, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 212350, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 212360, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 215660, 2.79986, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 215670, 2.79986, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 223490, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 223540, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 223590, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 223640, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 500010, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 500020, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 500040, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 500150, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102391, 500450, 2.79986, 0, 1  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102391, 65000550, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 70000066, 2.7, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 102391, 70000066, 2.79986, 0, 1  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102391, 70002810, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102391, 70002811, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102391, 70003260, 2.7, 0, 1 )
@@ -139853,35 +139782,34 @@ g_pRandomItemManager:AddRandomItemGroup( 102391, 70000066, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102391, 70003352, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102391, 70003353, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102391, 70003354, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102391, 75000600, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 200885, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 203800, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 206730, 2.8, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 206740, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 206750, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 206760, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 206770, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 206880, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 206890, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 206900, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 206910, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 206920, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 212350, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 212360, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 214400, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 215660, 2.7, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 215670, 2.7, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 223500, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 223550, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 223600, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 223650, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 500010, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 500020, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 500040, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 500150, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 500450, 2.7, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 102391, 75000600, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 200885, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 203800, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 206730, 2.90356, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 206740, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 206750, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 206760, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 206770, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 206880, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 206890, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 206900, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 206910, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 206920, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 212350, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 212360, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 215660, 2.79986, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 215670, 2.79986, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 223500, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 223550, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 223600, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 223650, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 500010, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 500020, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 500040, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 500150, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102392, 500450, 2.79986, 0, 1  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102392, 65000550, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 70000067, 2.7, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 102392, 70000067, 2.79986, 0, 1  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102392, 70002810, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102392, 70002811, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102392, 70003260, 2.7, 0, 1 )
@@ -139890,35 +139818,34 @@ g_pRandomItemManager:AddRandomItemGroup( 102392, 70000067, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102392, 70003352, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102392, 70003353, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102392, 70003354, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102392, 75000600, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 200885, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 203800, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 206730, 2.8, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 206740, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 206750, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 206760, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 206770, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 206880, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 206890, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 206900, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 206910, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 206920, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 212350, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 212360, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 214400, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 215660, 2.7, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 215670, 2.7, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 223510, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 223560, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 223610, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 223660, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 500010, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 500020, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 500040, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 500150, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 500450, 2.7, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 102392, 75000600, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 200885, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 203800, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 206730, 2.90356, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 206740, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 206750, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 206760, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 206770, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 206880, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 206890, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 206900, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 206910, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 206920, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 212350, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 212360, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 215660, 2.79986, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 215670, 2.79986, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 223510, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 223560, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 223610, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 223660, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 500010, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 500020, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 500040, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 500150, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102393, 500450, 2.79986, 0, 1  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102393, 65000550, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 70000068, 2.7, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 102393, 70000068, 2.79986, 0, 1  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102393, 70002810, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102393, 70002811, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102393, 70003260, 2.7, 0, 1 )
@@ -139927,33 +139854,32 @@ g_pRandomItemManager:AddRandomItemGroup( 102393, 70000068, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102393, 70003352, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102393, 70003353, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102393, 70003354, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102393, 75000600, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 200885, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 203800, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 206730, 2.8, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 206740, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 206750, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 206760, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 206770, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 206880, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 206890, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 206900, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 206910, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 206920, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 212350, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 212360, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 214400, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 215660, 2.7, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 215670, 2.7, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 223520, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 223570, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 223620, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 223670, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 500010, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 500020, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 500040, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 500150, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 500450, 2.7, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 102393, 75000600, 2.79986, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 200885, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 203800, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 206730, 2.90754, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 206740, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 206750, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 206760, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 206770, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 206880, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 206890, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 206900, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 206910, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 206920, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 212350, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 212360, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 215660, 2.80370, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 215670, 2.80370, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 223520, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 223570, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 223620, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 223670, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 500010, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 500020, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 500040, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 500150, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102394, 500450, 2.80370, 0, 1  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102394, 65000550, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102394, 70000069, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102394, 70002810, 2.7, 0, 1 )
@@ -139964,33 +139890,32 @@ g_pRandomItemManager:AddRandomItemGroup( 102394, 500450, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102394, 70003352, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102394, 70003353, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102394, 70003354, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102394, 75000600, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 200885, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 203800, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 206730, 2.8, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 206740, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 206750, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 206760, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 206770, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 206880, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 206890, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 206900, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 206910, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 206920, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 212350, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 212360, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 214400, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 215660, 2.7, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 215670, 2.7, 30, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 223525, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 223575, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 223625, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 223675, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 500010, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 500020, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 500040, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 500150, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 500450, 2.7, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 102394, 75000600, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 200885, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 203800, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 206730, 2.90754, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 206740, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 206750, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 206760, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 206770, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 206880, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 206890, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 206900, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 206910, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 206920, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 212350, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 212360, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 215660, 2.80370, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 215670, 2.80370, 30, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 223525, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 223575, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 223625, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 223675, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 500010, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 500020, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 500040, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 500150, 2.80370, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102395, 500450, 2.80370, 0, 1  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102395, 65000550, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102395, 70001800, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102395, 70002810, 2.7, 0, 1 )
@@ -140001,7 +139926,7 @@ g_pRandomItemManager:AddRandomItemGroup( 102395, 500450, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102395, 70003352, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102395, 70003353, 2.7, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102395, 70003354, 2.7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102395, 75000600, 2.7, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 102395, 75000600, 2.80370, 0, 1  )	-- NOSEAL scaled
 g_pRandomItemManager:AddRandomItemGroup( 102400, 207500, 25, 0, 5 )
 g_pRandomItemManager:AddRandomItemGroup( 102400, 500040, 25, 0, 10 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102400, 67002431, 25, 0, 1 )
@@ -140026,41 +139951,17 @@ g_pRandomItemManager:AddRandomItemGroup( 102405, 207500, 25, 0, 5 )
 g_pRandomItemManager:AddRandomItemGroup( 102405, 500040, 25, 0, 10 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102405, 67002431, 25, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102405, 70001800, 25, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102410, 214370, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102410, 214380, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102410, 214390, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102410, 214400, 16, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102410, 500040, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102410, 70000065, 16, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102411, 214370, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102411, 214380, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102411, 214390, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102411, 214400, 16, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102411, 500040, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102411, 70000066, 16, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102412, 214370, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102412, 214380, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102412, 214390, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102412, 214400, 16, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102412, 500040, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102412, 70000067, 16, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102413, 214370, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102413, 214380, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102413, 214390, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102413, 214400, 16, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102413, 500040, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102413, 70000068, 16, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102414, 214370, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102414, 214380, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102414, 214390, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102414, 214400, 16, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102414, 500040, 17, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 102410, 500040, 51.51515, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102410, 70000065, 48.48485, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102411, 500040, 51.51515, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102411, 70000066, 48.48485, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102412, 500040, 51.51515, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102412, 70000067, 48.48485, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102413, 500040, 51.51515, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102413, 70000068, 48.48485, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 102414, 500040, 84.00000, 0, 1  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102414, 70000069, 16, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102415, 214370, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102415, 214380, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102415, 214390, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102415, 214400, 16, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102415, 500040, 17, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 102415, 500040, 84.00000, 0, 1  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 102415, 70001800, 16, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 102420, 90001150, 20, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 102420, 90001151, 20, 0, 1 )
@@ -140356,9 +140257,6 @@ g_pRandomItemManager:AddRandomItemGroup( 102482, 70000126, 0.56, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 102730, 206750, 34, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 102730, 206760, 33, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 102730, 206770, 33, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102731, 214370, 34, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102731, 214380, 33, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 102731, 214390, 33, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 102732, 215660, 20, 30, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 102732, 67003750, 20, 0, 6 )
 g_pRandomItemManager:AddRandomItemGroup( 102732, 67003763, 20, 0, 1 )
@@ -149092,9 +148990,6 @@ g_pRandomItemManager:AddRandomItemGroup( 213184, 132093, 10, 7, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 213184, 132211, 10, 7, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 213190, 78150, 50, 0, 3 )
 g_pRandomItemManager:AddRandomItemGroup( 213190, 78250, 50, 0, 3 )
-g_pRandomItemManager:AddRandomItemGroup( 213200, 214380, 45, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 213200, 214390, 45, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 213200, 214400, 10, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 213201, 130047, 50, 0, 5 )
 g_pRandomItemManager:AddRandomItemGroup( 213201, 500040, 50, 0, 5 )
 g_pRandomItemManager:AddRandomItemGroup( 213202, 109955, 50, 0, 5 )
@@ -149608,35 +149503,29 @@ g_pRandomItemManager:AddRandomItemGroup( 213244, 130165, 60, 0, 5 )
 g_pRandomItemManager:AddRandomItemGroup( 213244, 212350, 10, 0, 10 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 213244, 60002050, 10, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 213244, 75000303, 10, 0, 2 )
-g_pRandomItemManager:AddRandomItemGroup( 213245, 130047, 10, 0, 35 )
-g_pRandomItemManager:AddRandomItemGroup( 213245, 130165, 50, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 213245, 212350, 10, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 213245, 214390, 10, 0, 2 )
+g_pRandomItemManager:AddRandomItemGroup( 213245, 130047, 11.42857, 0, 35  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 213245, 130165, 57.14286, 0, 5  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 213245, 212350, 11.42857, 0, 10  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 213245, 60002050, 10, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 213245, 75000303, 10, 0, 2 )
-g_pRandomItemManager:AddRandomItemGroup( 213246, 130047, 10, 0, 35 )
-g_pRandomItemManager:AddRandomItemGroup( 213246, 130165, 40, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 213246, 206760, 10, 0, 2 )
-g_pRandomItemManager:AddRandomItemGroup( 213246, 212350, 10, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 213246, 214390, 10, 0, 2 )
+g_pRandomItemManager:AddRandomItemGroup( 213246, 130047, 11.42857, 0, 35  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 213246, 130165, 45.71429, 0, 5  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 213246, 206760, 11.42857, 0, 2  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 213246, 212350, 11.42857, 0, 10  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 213246, 60002050, 10, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 213246, 75000303, 10, 0, 2 )
-g_pRandomItemManager:AddRandomItemGroup( 213247, 130047, 10, 0, 35 )
-g_pRandomItemManager:AddRandomItemGroup( 213247, 130165, 30, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 213247, 206760, 10, 0, 2 )
-g_pRandomItemManager:AddRandomItemGroup( 213247, 212350, 10, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 213247, 214390, 10, 0, 2 )
-g_pRandomItemManager:AddRandomItemGroup( 213247, 214400, 10, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 213247, 130047, 13.33333, 0, 35  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 213247, 130165, 40.00000, 0, 5  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 213247, 206760, 13.33333, 0, 2  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 213247, 212350, 13.33333, 0, 10  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 213247, 60002050, 10, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 213247, 75000303, 10, 0, 2 )
-g_pRandomItemManager:AddRandomItemGroup( 213248, 130047, 10, 0, 35 )
-g_pRandomItemManager:AddRandomItemGroup( 213248, 130165, 20, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 213248, 206760, 10, 0, 2 )
-g_pRandomItemManager:AddRandomItemGroup( 213248, 212350, 10, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 213248, 214390, 10, 0, 2 )
-g_pRandomItemManager:AddRandomItemGroup( 213248, 214400, 10, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 213248, 130047, 13.33333, 0, 35  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 213248, 130165, 26.66667, 0, 5  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 213248, 206760, 13.33333, 0, 2  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 213248, 212350, 13.33333, 0, 10  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 213248, 60002050, 10, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 213248, 75000000, 10, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 213248, 75000000, 13.33333, 0, 1  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 213248, 75000303, 10, 0, 2 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 213250, 60001964, 80, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 213250, 60002060, 10, 0, 1 )
@@ -152219,7 +152108,6 @@ g_pRandomItemManager:AddRandomItemGroup( 232113, 130165, 20, 0, 10 )
 g_pRandomItemManager:AddRandomItemGroup( 232113, 200880, 20, 14, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 232113, 60001665, 20, 14, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 232113, 60003388, 20, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 232114, 214390, 100, 1, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 232115, 109955, 100, 0, 15 )
 g_pRandomItemManager:AddRandomItemGroup( 232116, 75000600, 100, 7, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 232117, 130808, 100, 0, 1 )
@@ -155020,9 +154908,6 @@ g_pRandomItemManager:AddRandomItemGroup( 232530, 206920, 9, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 232531, 75000312, 45, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 232531, 75000313, 25, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 232531, 75000314, 15, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 232532, 214370, 40, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 232532, 214380, 30, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 232532, 214390, 30, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 232533, 128037, 20, 15, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 232533, 128038, 20, 15, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 232533, 128039, 20, 15, 1 )
@@ -155455,15 +155340,11 @@ g_pRandomItemManager:AddRandomItemGroup( 232599, 500040, 100, 0, 10 )
 g_pRandomItemManager:AddRandomItemGroup( 232602, 109945, 85, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 232602, 109955, 14, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 232602, 60004085, 1, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 232603, 200720, 15.5, 1, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 232603, 200730, 11, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 232603, 200740, 8, 7, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 232603, 212350, 10, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 232603, 212360, 5, 0, 10 )
-g_pRandomItemManager:AddRandomItemGroup( 232603, 214370, 12, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 232603, 214380, 12, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 232603, 214390, 11, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 232603, 214400, 2.5, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 232603, 200720, 27.24242, 1, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 232603, 200730, 19.33333, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 232603, 200740, 14.06061, 7, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 232603, 212350, 17.57576, 0, 10  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 232603, 212360, 8.78788, 0, 10  )	-- NOSEAL scaled
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 232603, 60004076, 0.5, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 232603, 60004077, 0.5, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 232603, 60004078, 0.5, 0, 1 )
@@ -157546,9 +157427,6 @@ g_pRandomItemManager:AddRandomItemGroup( 232953, 206920, 10, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 232953, 75000312, 15, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 232953, 75000313, 15, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 232953, 75000314, 15, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 232954, 214370, 34, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 232954, 214380, 33, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 232954, 214390, 33, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 232955, 60004554, 50, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 232955, 60004555, 50, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 232960, 128037, 20, 15, 1 )
@@ -158956,13 +158834,9 @@ g_pRandomItemManager:AddRandomItemGroup( 233123, 133257, 2, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 233123, 133471, 0.4, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 233123, 60001911, 20.46, 0, 1 )
 -- [AUG-DEL] g_pRandomItemManager:AddRandomItemGroup( 233130, 60004820, 100, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 233140, 206760, 20, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 233140, 206770, 15, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 233140, 214370, 25, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 233140, 214380, 17, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 233140, 214390, 13, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 233140, 214400, 5, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 233140, 75000000, 5, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 233140, 206760, 50.00000, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 233140, 206770, 37.50000, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 233140, 75000000, 12.50000, 0, 1  )	-- NOSEAL scaled
 g_pRandomItemManager:AddRandomItemGroup( 233150, 109955, 100, 0, 5 )
 g_pRandomItemManager:AddRandomItemGroup( 233151, 109955, 50, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 233151, 132496, 50, 0, 1 )
@@ -172393,9 +172267,8 @@ g_pRandomItemManager:AddRandomItemGroup( 401041, 230220, 10, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 401050, 130047, 30, 0, 10 )
 g_pRandomItemManager:AddRandomItemGroup( 401050, 130633, 40, 7, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 401050, 180161, 30, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 401070, 130165, 40, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 401070, 131412, 30, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 401070, 214370, 30, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 401070, 130165, 57.14286, 0, 5  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 401070, 131412, 42.85714, 0, 1  )	-- NOSEAL scaled
 g_pRandomItemManager:AddRandomItemGroup( 401080, 132469, 25, 0, 10 )
 g_pRandomItemManager:AddRandomItemGroup( 401080, 215660, 25, 15, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 401080, 85002068, 25, 0, 5 )
@@ -175076,19 +174949,16 @@ g_pRandomItemManager:AddRandomItemGroup( 500391, 90000484, 40, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 500391, 90000485, 22, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 500391, 90000486, 11, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 500391, 90000487, 7, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500392, 200730, 7, 0, 5 )
-g_pRandomItemManager:AddRandomItemGroup( 500392, 203800, 2, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500392, 212360, 11, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500392, 214370, 11, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500392, 214380, 10, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500392, 214390, 9, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500392, 90000488, 10, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500392, 90000489, 3, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500392, 90000490, 1, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500392, 90000498, 10, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500392, 90000499, 10, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500392, 90000500, 9, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500392, 90000501, 7, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 500392, 200730, 10.00000, 0, 5  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500392, 203800, 2.85714, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500392, 212360, 15.71429, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500392, 90000488, 14.28571, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500392, 90000489, 4.28571, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500392, 90000490, 1.42857, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500392, 90000498, 14.28571, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500392, 90000499, 14.28571, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500392, 90000500, 12.85714, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500392, 90000501, 10.00000, 0, 1  )	-- NOSEAL scaled
 g_pRandomItemManager:AddRandomItemGroup( 500393, 90000491, 66, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 500393, 90000492, 18, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 500393, 90000493, 9, 0, 1 )
@@ -175263,21 +175133,19 @@ g_pRandomItemManager:AddRandomItemGroup( 500456, 109965, 20, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 500456, 110833, 20, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 500456, 110834, 20, 0, 1 )
 g_pRandomItemManager:AddRandomItemGroup( 500456, 130047, 20, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 109945, 31, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 109950, 10, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 109955, 3.2, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 109965, 20, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 110833, 14, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 110834, 14, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 130047, 1.5, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 130165, 5, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 132495, 0.5, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 132496, 0.03, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 132497, 0.01, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 206750, 0.1, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 206760, 0.01, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 214370, 0.5, 0, 1 )
-g_pRandomItemManager:AddRandomItemGroup( 500460, 214380, 0.15, 0, 1 )
+g_pRandomItemManager:AddRandomItemGroup( 500460, 109945, 31.20282, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500460, 109950, 10.06543, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500460, 109955, 3.22094, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500460, 109965, 20.13085, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500460, 110833, 14.09160, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500460, 110834, 14.09160, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500460, 130047, 1.50981, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500460, 130165, 5.03271, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500460, 132495, 0.50327, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500460, 132496, 0.03020, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500460, 132497, 0.01007, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500460, 206750, 0.10065, 0, 1  )	-- NOSEAL scaled
+g_pRandomItemManager:AddRandomItemGroup( 500460, 206760, 0.01007, 0, 1  )	-- NOSEAL scaled
 g_pRandomItemManager:AddRandomItemGroup( 500461, 78340, 12.5, 0, 10 )
 g_pRandomItemManager:AddRandomItemGroup( 500461, 78350, 12.5, 0, 10 )
 g_pRandomItemManager:AddRandomItemGroup( 500461, 78360, 12.5, 0, 5 )

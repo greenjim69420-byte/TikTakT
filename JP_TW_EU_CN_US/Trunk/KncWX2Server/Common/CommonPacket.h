@@ -561,7 +561,7 @@ DECL_DATA( KItemInfo )
 	}
 
     //{{ 2009. 8. 26  ??????	?к?
-	bool IsSealedItem() const	{ return ( m_ucSealData >= 100 ); } // 100?̻??̸? ?к??? ?????Դϴ?.
+	bool IsSealedItem() const	{ return false; }	// NOSEAL 2026-12-02 (was m_ucSealData >= 100) // 100?̻??̸? ?к??? ?????Դϴ?.
 	void UnsealItem()			{ m_ucSealData -= 100; }			// 100?? ???? ?к? ???? ???·? ?ٲ۴?.
 	unsigned char GetSealCount() const
 	{
@@ -5856,7 +5856,7 @@ DECL_DATA( KPostItemInfo )
 	//}}
 
 	//{{ 2009. 8. 26  ??????	?к?
-	bool IsSealedItem() const { return ( m_ucSealData >= 100 ); }
+	bool IsSealedItem() const { return false; }	// NOSEAL 2026-12-02
 	unsigned char GetSealCount() const
 	{
 		if( m_ucSealData >= 100 )

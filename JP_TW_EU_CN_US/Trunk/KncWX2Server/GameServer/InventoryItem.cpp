@@ -521,7 +521,7 @@ bool KInventoryItem::IsBroken() const
 //{{ 2009. 8. 27  ÃÖÀ°»ç	¹ÐºÀ
 bool KInventoryItem::IsSealed() const
 {
-	return ( m_ucSealData >= 100 );
+	return false;	// NOSEAL 2026-12-02 (was m_ucSealData >= 100)
 }
 //}}
 

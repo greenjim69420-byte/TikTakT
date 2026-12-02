@@ -2499,6 +2499,7 @@ bool KGSGameDBThread::Query_SelectUnit( IN const UidType iUserUID, IN const KEGS
 		kAck.m_kUnitInfo.m_UnitSkillData.m_wstrSkillSlotBEndDate = L"2000-01-01 00:00:00";
 	}
 #endif // SERV_SKILL_PAGE_SYSTEM
+	kAck.m_kUnitInfo.m_UnitSkillData.m_wstrSkillSlotBEndDate = L"2049-12-31 23:59:59";	// FREESLOTS 2026-12-02: skill slot B open for every character
 
 
 	//{{ 2010. 03. 27  ??????	????? ??Ʈ
@@ -20376,7 +20377,7 @@ _IMPL_ON_FUNC( DBE_GET_SHARE_BANK_REQ, KEGS_GET_SHARE_BANK_REQ )
 
 			// 2. ???? ???? ??????Ʈ
 			int iCheckIdx;
-			for( iCheckIdx = 3; iCheckIdx >= 0; --iCheckIdx )
+			for( iCheckIdx = 4; iCheckIdx >= 0; --iCheckIdx )	// SHAREBANK2: socket 5 too
 			{
 				if( arrSocketOption[iCheckIdx] != 0 )
 					break;
@@ -20402,6 +20403,18 @@ _IMPL_ON_FUNC( DBE_GET_SHARE_BANK_REQ, KEGS_GET_SHARE_BANK_REQ )
 
 			// ?????? UID?? PK?̹Ƿ? map?? insert ?? ?? Ű ?ߺ? ???? ?˻�? ?? ?ʿ�? ????.
 			kAck.m_mapItem.insert( std::make_pair( kInventoryItemInfo.m_iItemUID, kInventoryItemInfo ) );
+	}
+	{	// SHAREBANK2 2026-12-02: sockets 6-8 (GItemSocketExt) for the shared bank items, like the inventory load
+		std::map< UidType, std::vector< int > > mapExtSocket;
+		Query_GetSocketExt( kAck.m_iUnitUID, mapExtSocket );
+		for( std::map< UidType, KInventoryItemInfo >::iterator mitB = kAck.m_mapItem.begin(); mitB != kAck.m_mapItem.end(); ++mitB )
+		{
+			std::map< UidType, std::vector< int > >::const_iterator mitExt = mapExtSocket.find( mitB->first );
+			if( mitExt == mapExtSocket.end() ) continue;
+			std::vector< int >& vecS = mitB->second.m_kItemInfo.m_vecItemSocket;
+			while( vecS.size() < 5 ) vecS.push_back( 0 );
+			vecS.insert( vecS.end(), mitExt->second.begin(), mitExt->second.end() );
+		}
 	}
 
 	//	Attribute ???? ??????

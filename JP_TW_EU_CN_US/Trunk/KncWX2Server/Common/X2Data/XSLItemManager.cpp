@@ -183,7 +183,7 @@ bool CXSLItemManager::AddItemTemplet_LUA()
 	//{{ 2009. 9. 2  √÷¿∞ªÁ		π–∫¿
 	int iMaxSealCount = 0;
 	LUA_GET_VALUE(			luaManager, L"m_ucMaxSealCount",		iMaxSealCount,								0 );
-	kItemTemplet.m_ucMaxSealCount = static_cast<BYTE>( iMaxSealCount );
+	kItemTemplet.m_ucMaxSealCount = 0;	// NOSEAL 2026-12-02 (was iMaxSealCount)
 	//}}
 
 	//{{ 2009. 11. 17  √÷¿∞ªÁ	º”º∫ ∞≠»≠ ∞°¥… ∞πºˆ

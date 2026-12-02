@@ -15684,6 +15684,7 @@ bool KInventory::CheckCanMoveShareItem( IN UidType iItemUID, OUT KDBE_SEAL_ITEM_
 		return false;
 	}
 
+	return true;	// NOSEAL 2026-12-02: no seals - bound items move to / from the shared bank freely
 	if( pItemTemplet->m_bVested == true )
 	{
 		if( SiCXSLItemManager()->IsCanSealForCashItem( iItemID ) )

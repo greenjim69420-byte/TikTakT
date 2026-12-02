@@ -1,9 +1,10 @@
+Bank 0.0818 0.0361
 BuffBox 0.0168 0.8201
-CharInfo 0.0406 0.1296
+CharInfo 0.0302 0.0787
 CoboExpress 0.5594 0.3861
-Inventory 0.4490 0.0870
+Inventory 0.4901 0.0750
 QuickSlot 0.2717 0.8407
-RiftBar2 0.3617 0.9648
+RiftBar2 0.3669 0.9602
 SkillSlot 0.5315 0.9667
 drag:STX_UI_ElResonance.ElResonancePanel 0.0161 0.0009
 drag:STX_UI_Quest.QuestMainPanel 0.1063 -0.0676
