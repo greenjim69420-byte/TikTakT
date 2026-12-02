@@ -377,7 +377,7 @@ void KChannelServer::Tick()
 #endif SERVER_GROUP_UI_ADVANCED
 
 	//{{ 2009. 1. 16  최육사	채널 리스트 업데이트
-	if( m_kChannelListRefreshTimer.elapsed() > 60.f )
+	if( m_kChannelListRefreshTimer.elapsed() > 5.f )	// CHFAST 2026-12-02: was 60 s - the GameServer starts after us, so its channel showed closed for up to a minute
 	{
 		RefreshChannelList();
 

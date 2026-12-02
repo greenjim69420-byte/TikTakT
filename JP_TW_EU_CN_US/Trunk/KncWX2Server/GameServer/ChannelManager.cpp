@@ -63,7 +63,9 @@ void KChannelManager::Tick()
 	}
 
 	//{{ 2009. 2. 13  최육사	채널리스트
-	if( m_kChannelListRefreshTimer.elapsed() > 60.0 )
+	// CHFAST2 2026-12-02 (user could not get in after start_game.bat): the first list came only 60 s after start, so the client
+	// saw no channel for a minute; now every 2 s while the list is empty (the first one right away), then every 60 s
+	if( m_kChannelListRefreshTimer.elapsed() > 60.0 || ( m_mapChannelList.empty() && m_kChannelListRefreshTimer.elapsed() > 2.0 ) )
 	{
 		KDBE_CHANNEL_LIST_REQ kPacketToDB;
 		kPacketToDB.m_iServerGroupID = m_iServerGroupID;
